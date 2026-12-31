@@ -16,6 +16,7 @@ SMBIOS = uuid.UUID("daf4bf89-ce71-4917-b522-c89d32fbc59f")          # AMI's stat
 Module = collections.namedtuple("Module", "guid name body")
 # one line of the hardware monitor page. input: where LibreHardwareMonitor has it (None: it doesn't read it), factor: for voltages
 Sensor = collections.namedtuple("Sensor", "kind name input factor note", defaults=(None, ""))
+TABLES = (b"DSDT", b"SSDT")                                          # ACPI tables, see modules()
 KINDS = ("voltage", "temperature", "fan", "control")
 
 
@@ -42,6 +43,8 @@ def _sections(data, at, end, guid, name, out):
             name = body.decode("utf-16-le", "ignore").rstrip("\0")
         elif kind in (0x10, 0x12) or kind == 0x18 and guid == SMBIOS:
             bodies.append(body)
+        elif kind == 0x19 and body[:4] in TABLES:
+            out.append(Module(guid, body[:4].decode(), body))
         elif kind == 0x17:
             _volumes(body, out)
         elif kind == 0x01 and len(body) > 5:                        # unpacked size, method, data
@@ -94,7 +97,8 @@ def image_of(blob):
     return blob
 
 
-def modules(blob):
+def modules(blob, tables=False):
+    """The modules of the image; with tables also the ACPI tables in it, as modules named DSDT and SSDT."""
     image, out = image_of(blob), []
     _volumes(image, out)
     for hit in re.finditer(rb"\x78[\x01\x5e\x9c\xda]", image):         # AMD boards: the first volume that runs is packed with zlib
@@ -105,7 +109,7 @@ def modules(blob):
                 continue
             if b"_FVH" in volume:
                 _volumes(volume, out)
-    return list(dict.fromkeys(out))
+    return [m for m in dict.fromkeys(out) if tables or m.name.encode() not in TABLES or m.body[:4] != m.name.encode()]
 
 
 def texts(setup):
