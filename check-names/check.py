@@ -82,7 +82,13 @@ def compare(maker, chip, sensors, shown, board):
     built_in, supplies = maker.BUILT_IN.get(chip, {}), maker.SUPPLIES.get(chip, {})
     names = {kind: [s.name for s in sensors if s.kind == kind] for kind in bios.KINDS}
     names["control"] = names["fan"]                                             # Pump Fan #1 stays #1 if #2 can't be controlled
-    also = {x: word for word, numbers in getattr(maker, "ALSO", {}).items() for x in numbers if any(s.input == word for s in sensors) and word not in [k[1] for k in shown]}
+    plain = getattr(maker, "plain", str)
+    also = {}                                                                   # places by number: the one with the right name, otherwise the first
+    for s in sensors:
+        if s.kind == "temperature" and s.input in getattr(maker, "ALSO", {}) and (s.kind, s.input) not in shown:
+            at = {x: plain(shown[s.kind, x].name.lower()) for x in maker.ALSO[s.input] if (s.kind, x) in shown}
+            right = plain(maker.in_lhm(s.kind, s.name, names[s.kind], chip).lower())
+            also.update({x: s.input for x in at if at[x] == (right if right in at.values() else next(iter(at.values())))})
     compared = getattr(maker, "COMPARED", bios.KINDS)
     shown = {(kind, also.get(place, place) if kind == "temperature" else place): found for (kind, place), found in shown.items() if kind in compared}
     here = collections.defaultdict(list)
@@ -108,7 +114,7 @@ def compare(maker, chip, sensors, shown, board):
                 result = "same"
             elif len(others) > 1 and (words in others or set(words.split(" / ")) <= others):
                 result = "two names for one input"
-            elif getattr(maker, "plain", str)(words) == getattr(maker, "plain", str)(want.lower()) or getattr(maker, "alike", lambda *a: False)(s.kind, want, words):
+            elif plain(words) == plain(want.lower()) or getattr(maker, "alike", lambda *a: False)(s.kind, want, words):
                 result = "same, other words"
             else:
                 result = "DIFFERENT"

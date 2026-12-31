@@ -95,6 +95,8 @@ class Settings:
     PLACES = {"GetNuvotonPchIndex(superIO)": "pch", "GetNuvotonPeciIndex(superIO)": "peci"}
     SOURCES = {"PECI0": 0, "CPUTIN": 1, "SYSTIN": 2, "AUXTIN0": 3, "AUXTIN1": 4, "AUXTIN2": 5, "AUXTIN3": 6}          # the same on all chips but one
 
+    NCT6796DS = {0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6, 6: 7, 7: "TSENSOR", 8: "SMBUSMASTER0", 9: 0, 10: 24}
+
     def __init__(self, source):
         self.methods = {}
         for m in re.finditer(r"private static (?:void|bool) ((?:Try)?Get\w+)\s*\((?:[^()]|\([^()]*\))*\)\s*(?=\{)", source):
@@ -112,6 +114,8 @@ class Settings:
         self.now = {"superIO.Chip": "Chip." + chip, "manufacturer": "Manufacturer." + maker, "model": "Model." + model}
         self.names, self.out = {}, {}
         self.run(self.methods["GetBoardSpecificConfiguration"], {})
+        if chip == "NCT6796DS":                                                   # its list of temperatures has another order. Here as on the other chips
+            self.out = {(kind, self.NCT6796DS.get(place, place) if kind == "temperature" else place): found for (kind, place), found in self.out.items()}
         return self.out
 
     def true(self, condition):

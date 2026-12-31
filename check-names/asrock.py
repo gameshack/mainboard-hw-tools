@@ -26,10 +26,10 @@ KINDS = {1: "voltage", 3: "fan", 4: "temperature"}
 SUPPLIES = {chip: {2: "AVCC", 3: "+3.3V", 7: "+3V Standby", 8: "CMOS Battery"} for chip in ("NCT679x", "NCT6776F")}
 BUILT_IN = {"NCT6683D": {0: 12, 1: 5, 4: 2}, "NCT6686D": {0: 12, 1: 5, 4: 2}}           # LibreHardwareMonitor multiplies these inputs in Nct677X.cs
 # the names of the chips in LibreHardwareMonitor. NCT679x: one of those that share their settings in SuperIOHardware.cs
-LABELS = {"NCT679x": "NCT6796D", "NCT5585D": "NCT6796DR", "second NCT55xx": "NCT6796DR"}
+LABELS = {"NCT679x": "NCT6796D", "NCT5585D": "NCT6796DR", "second NCT55xx": "NCT6796DR", "its NCT5585D": "NCT5585D"}
 # where LibreHardwareMonitor has these temperatures. The last three depend on the chip
 PLACES = {"PECI0": 0, "CPUTIN": 1, "SYSTIN": 2, "AUXTIN0": 3, "AUXTIN1": 4, "AUXTIN2": 5, "AUXTIN3": 6, "TSENSOR": "TSENSOR", "SMBUSMASTER0": "SMBUSMASTER0"}
-ALSO = {"TSENSOR": (7, 8), "SMBUSMASTER0": (8, 9, 17)}              # their numbers, on boards that LibreHardwareMonitor had before
+ALSO = {"TSENSOR": (24, 7), "SMBUSMASTER0": (8, 9, 17)}             # their numbers, on boards that LibreHardwareMonitor had before. Its "TSENSOR" (8) is AUXTIN4
 SOURCES = {0x490: "SYSTIN", 0x491: "CPUTIN", 0x492: "AUXTIN0", 0x493: "AUXTIN1", 0x494: "AUXTIN2", 0x495: "AUXTIN3", 0x4A2: "TSENSOR",
            0x409: "SMBUSMASTER0"}                                   # 409 is the CPU's own reading, which the chip also has as SMBUSMASTER0
 # registers that pass on what is selected in another one, and the numbers of the sources
@@ -368,9 +368,21 @@ def in_lhm(kind, name, names, chip):
 
 
 def plain(name):
-    name = re.sub(r"^chassis #", "chassis fan #", re.sub(r"^(cpu fan) #1$", r"\1", name.lower()))
-    return {"cpu core": "cpu", "cpu pump": "cpu fan #2", "cpu fan #2 / pump": "cpu fan #2", "cpu i/o": "cpu vccio",
-            "chipset 1.05v": "chipset"}.get(name, name)
+    """The same sensor has several names, depending on who added the board."""
+    name = re.sub(r"^chassis #", "chassis fan #", name.lower())
+    name = re.sub(r"^cpu ?#?(?=\d)", "cpu fan #", name)
+    name = {"vrm mos": "mos", "pump fan": "aio pump", "mos fan #1": "mos fan"}.get(name, name)
+    name = re.sub(r"^(cpu fan|chassis fan|t_sensor) #1$", r"\1", re.sub(r"^thermistor sensor", "t_sensor", name))
+    name = re.sub(r"^\+1\.05v? (?:alw|always-on|standby)$", "+1.05v standby", name)
+    return {"cpu core": "cpu", "cpu pump": "cpu fan #2", "cpu fan #2 / pump": "cpu fan #2", "cpu i/o": "cpu vccio", "chipset 1.05v": "chipset",
+            "soc": "cpu soc", "vcore soc": "cpu soc", "cpu nb/soc": "cpu soc", "cpu misc": "vdd misc", "vcore misc": "vdd misc", "+1.8v": "cpu vdd 1.8v",
+            "southbridge": "chipset", "southbridge fan": "chipset fan", "sb fan": "chipset fan"}.get(name, name)
+
+
+def chip_of(chip, board):
+    """Boards with settings for one chip only. An NCT6683D and an NCT6686D look the same here, and the others are chips that LibreHardwareMonitor knows by the board."""
+    special = {"X570 Phantom Gaming-ITX/TB3": {"NCT6686D": "NCT6683D"}, "B650M-HDV/M.2": {"NCT679x": "NCT6796DS"}, "X870E Nova WiFi": {"NCT679x": "NCT6796DS", "second NCT55xx": "its NCT5585D"}}
+    return special.get(board, {}).get(chip, chip)
 
 
 def on_purpose(sensor, found, chip, board):
