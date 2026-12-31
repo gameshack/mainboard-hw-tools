@@ -166,6 +166,7 @@ VOLTAGES = {
     "CPU Core": "Vcore", "VDDCR CPU": "Vcore", "CPU Core0": "Vcore #1", "CPU Core1": "Vcore #2", "12V": "+12V", "5V": "+5V", "3.3V": "+3.3V",
     "DRAM": "DIMM", "DRAM Voltage AB": "DIMM A/B", "DRAM Voltage CD": "DIMM C/D", "Memory Controller": "CPU Memory Controller",
     "CPU VDDIO / MC": "CPU VDDIO Memory", "CHIPSET Standby": "Chipset Standby", "CPU SOC": "CPU SoC", "CPU VSOC": "CPU SoC",
+    "VCCIO Mem OC": "VCCIO Memory OC",
     "CPU System Agent/CPU VCCIO": "CPU System Agent / VCCIO", "CHIPSET1 1.0V": "Chipset #1 1.0V", "VDD_11_S3 / MC": "VDD 1.1V S3 / MC",
     "1.8V_RUN": "1.8V", "Vcore 1.8V IN": "CPU Input 1.8V", "VCCD HV0 1.14V IN / MC": "VCCD HV0", "VCCD HV1 1.14V IN / MC": "VCCD HV1"}
 FAN_NAMES = {"AIO PUMP": "AIO Pump", "AIO_PUMP": "AIO Pump", "Water Pump+": "Water Pump", "W_PUMP+": "Water Pump"}
@@ -185,7 +186,7 @@ def explained(kind, place, found, chip):
 
 
 ALSO = {"peci": (21, 22)}                                                   # its number, on boards that LibreHardwareMonitor had before
-WORDS = {"vrm thermistor": "vrm", "vtt": "+3.3v", "cpu termination": "+3.3v", "3vcc": "+3.3v", "imc vdd": "memory controller", "cpu core": "cpu package", "pch": "chipset",
+WORDS = {"vrm thermistor": "vrm", "vtt": "+3.3v", "voltage termination": "+3.3v", "cpu termination": "+3.3v", "3vcc": "+3.3v", "imc vdd": "memory controller", "cpu core": "cpu package", "pch": "chipset",
          "thermistor sensor": "t_sensor", "chassis fan 1": "chassis fan", "waterpump": "water pump", "peci 0": "cpu package", "system": "motherboard",
          "cpu calibrated": "cpu", "peci 0 calibrated": "cpu"}                # what owners called the same sensor
 
