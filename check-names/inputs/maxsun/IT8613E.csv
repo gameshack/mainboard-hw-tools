@@ -1,0 +1,139 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,0,CPU VCore,1,Vcore,1,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,1,DIMM Vcore,1,DIMM,1,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,5,NB Vcore,1,CPU SoC,1,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,7,VSB3V,2,+3V Standby,2,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-B550M GAMING WIFI,B1.2G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,0,CPU VCore,1,Vcore,1,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,1,DIMM Vcore,1,DIMM,1,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,5,CPU VCCIO,1,CPU VCCIO,1,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,temperature,1,System,,System,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-B760M GAMING WIFI ACE D4,B1.3G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,0,CPU,1,Vcore,1,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,1,Memory VDDIO,1,DIMM,1,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,5,NB,1,CPU SoC,1,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-B850M I-CAFE,B2.01D,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-B850M I-CAFE,B2.01D,IT8613E,temperature,0,CPU,,CPU,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,temperature,1,System,,System,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-B850M I-CAFE,B2.01D,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,0,CPU VCore,1,Vcore,1,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,1,DIMM Vcore,1,DIMM,1,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,5,NB Vcore,1,CPU SoC,1,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,7,VSB3V,2,+3V Standby,2,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger A520M-K WIFI ARGB,B1.3G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,0,CPU,1,Vcore,1,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,1,Memory VDDIO,1,DIMM,1,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,5,NB,1,CPU SoC,1,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,temperature,1,System,,System,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B650M WIFI ICE,B4.6G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,0,CPU,1,Vcore,1,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,1,Memory VDDIO,1,DIMM,1,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,5,NB,1,CPU SoC,1,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,temperature,1,System,,System,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B650M WIFI ICE,B1.8G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,0,CPU VCore,1,Vcore,1,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,1,DIMM Vcore,1,DIMM,1,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,5,CPU VCCIO,1,CPU VCCIO,1,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-Challenger B760M D4,B1.1G,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-Challenger B760M D4,B1.1G,IT8613E,temperature,0,CPU,,CPU,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,temperature,1,System,,System,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,fan,3,SYS Fan2,,System Fan #2,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-Challenger B760M D4,B1.1G,IT8613E,control,3,SYS Fan2,,System Fan #2,,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,0,CPU,1,Vcore,1,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,1,Memory VDDIO,1,DIMM,1,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,5,NB,1,CPU SoC,1,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-eSport B650ITX,B1.6D,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-eSport B650ITX,B1.6D,IT8613E,temperature,0,CPU,,CPU,,same
+MS-eSport B650ITX,B1.6D,IT8613E,temperature,1,System,,System,,same
+MS-eSport B650ITX,B1.6D,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-eSport B650ITX,B1.6D,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-eSport B650ITX,B1.6D,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-eSport B650ITX,B1.6D,IT8613E,control,2,SYS Fan1,,System Fan #1,,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,0,CPU,1,Vcore,1,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,1,Memory VDDIO,1,DIMM,1,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,2,+12V,6,+12V,6,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,4,5VCC,2.5,+5V,2.5,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,5,NB,1,CPU SoC,1,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-eSport B850ITX,B1.4D,IT8613E,voltage,9,VCC3V,2,+3.3V,2,same
+MS-eSport B850ITX,B1.4D,IT8613E,temperature,0,CPU,,CPU,,same
+MS-eSport B850ITX,B1.4D,IT8613E,temperature,1,System,,System,,same
+MS-eSport B850ITX,B1.4D,IT8613E,fan,1,CPU Fan,,CPU Fan,,same
+MS-eSport B850ITX,B1.4D,IT8613E,fan,2,SYS Fan1,,System Fan #1,,same
+MS-eSport B850ITX,B1.4D,IT8613E,control,1,CPU Fan,,CPU Fan,,same
+MS-eSport B850ITX,B1.4D,IT8613E,control,2,SYS Fan1,,System Fan #1,,same

@@ -4,7 +4,7 @@ Small tools around the hardware monitoring of mainboards: which chip is on the b
 
 | Folder | What it does | Access to your hardware |
 |---|---|---|
-| [check-names](check-names) | compares LibreHardwareMonitor's sensor names for a board with the names in the board's own BIOS. Knows Gigabyte, MSI, ASUS, ASRock, NZXT and Sapphire boards | none, it only reads files |
+| [check-names](check-names) | compares LibreHardwareMonitor's sensor names for a board with the names in the board's own BIOS. Knows Gigabyte, MSI, ASUS, ASRock, NZXT, Sapphire and Maxsun boards | none, it only reads files |
 | [fan-pins](fan-pins) | says which chipset pin switches each fan header of a Gigabyte board between voltage and PWM, and how the BIOS stops the fans | none, it only reads files |
 
 - Every tool has its own folder, and its README says whether it only reads files or also accesses a chip.

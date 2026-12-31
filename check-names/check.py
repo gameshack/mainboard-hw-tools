@@ -12,7 +12,7 @@
   --branch NAME                               a branch of github.com/gameshack/LibreHardwareMonitor instead of LibreHardwareMonitor's master
   --lhm DIR                                   a local checkout of LibreHardwareMonitor instead
 
-Needs Python 3.9 or newer, and for ASRock, NZXT, Sapphire and the voltage factors of Gigabyte the package capstone. Nothing from the BIOS is executed or
+Needs Python 3.9 or newer, and for ASRock, NZXT, Sapphire, Maxsun and the voltage factors of Gigabyte the package capstone. Nothing from the BIOS is executed or
 installed. The file is read in memory.
 
 bios.py unpacks the image, one file per maker (msi.py) finds the names and inputs in it, lhm.py reads LibreHardwareMonitor's source code.
@@ -37,10 +37,11 @@ import asus
 import bios
 import gigabyte
 import lhm
+import maxsun
 import msi
 import sapphire
 
-MAKERS = {"Gigabyte": gigabyte, "ASUS": asus, "MSI": msi, "ASRock": asrock, "NZXT": asrock, "Sapphire": sapphire}
+MAKERS = {"Gigabyte": gigabyte, "ASUS": asus, "MSI": msi, "ASRock": asrock, "NZXT": asrock, "Sapphire": sapphire, "Maxsun": maxsun}
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = "https://raw.githubusercontent.com/{}/LibreHardwareMonitor/{}/"
 FOLDER = "LibreHardwareMonitorLib/Hardware/Motherboard/"
@@ -277,6 +278,10 @@ def main():
             good &= check(f.read(), path, a.board, boards, models, settings)
     for row in rows:
         print(f"\n{row['Board']}, BIOS {row['BIOS']}: {row['Link']}")
+        if getattr(MAKERS[row["Maker"]], "BY_HAND", False):
+            print("  this maker's server refuses scripts. Please open the link in a browser, then: python check.py FILE")
+            good = False
+            continue
         try:
             blob = get(row["Link"])
         except OSError as e:
