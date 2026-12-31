@@ -538,7 +538,7 @@ H670 Steel Legend,17.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 H670 Steel Legend,17.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 H670 Steel Legend,17.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 H670 Steel Legend,17.01,NCT679x,temperature,0,CPU,,CPU,,same
-H670 Steel Legend,17.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+H670 Steel Legend,17.01,NCT679x,temperature,2,M/B,,Motherboard,,same
 H670 Steel Legend,17.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 H670 Steel Legend,17.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H670 Steel Legend,17.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -635,7 +635,7 @@ Z690 Phantom Gaming 4,1.25,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 Z690 Phantom Gaming 4,1.25,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z690 Phantom Gaming 4,1.25,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 Z690 Phantom Gaming 4,1.25,NCT679x,temperature,0,CPU,,CPU,,same
-Z690 Phantom Gaming 4,1.25,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z690 Phantom Gaming 4,1.25,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z690 Phantom Gaming 4,1.25,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z690 Phantom Gaming 4,1.25,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z690 Phantom Gaming 4,1.25,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -717,6 +717,7 @@ Z690M-ITX/ax,14.03,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
 Z690M-ITX/ax,14.03,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z690M-ITX/ax,14.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z690M-ITX/ax,14.03,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,voltage,0,,,Vcore,1,not in the BIOS
 Z790 Lightning WiFi,14.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z790 Lightning WiFi,14.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z790 Lightning WiFi,14.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -729,7 +730,9 @@ Z790 Lightning WiFi,14.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
 Z790 Lightning WiFi,14.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
 Z790 Lightning WiFi,14.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790 Lightning WiFi,14.01,NCT679x,voltage,14,ATX5VSB,3.35,+5V Standby,3.35,same
-Z790 Lightning WiFi,14.01,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+Z790 Lightning WiFi,14.01,NCT679x,temperature,0,,,CPU,,not in the BIOS
+Z790 Lightning WiFi,14.01,NCT679x,temperature,2,,,Motherboard,,not in the BIOS
+Z790 Lightning WiFi,14.01,NCT679x,temperature,4,,,T_Sensor #1,,not in the BIOS
 Z790 Lightning WiFi,14.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 Lightning WiFi,14.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 Lightning WiFi,14.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -758,7 +761,7 @@ Z790 LiveMixer,25.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
 Z790 LiveMixer,25.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
 Z790 LiveMixer,25.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790 LiveMixer,25.01,NCT679x,temperature,0,CPU,,CPU,,same
-Z790 LiveMixer,25.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 LiveMixer,25.01,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z790 LiveMixer,25.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 LiveMixer,25.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 LiveMixer,25.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -788,7 +791,7 @@ Z790 PG Lightning,20.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 Z790 PG Lightning,20.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790 PG Lightning,20.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 Z790 PG Lightning,20.01,NCT679x,temperature,0,CPU,,CPU,,same
-Z790 PG Lightning,20.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 PG Lightning,20.01,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z790 PG Lightning,20.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 PG Lightning,20.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 PG Lightning,20.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -818,7 +821,7 @@ Z790 PG Lightning/D4,19.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 Z790 PG Lightning/D4,19.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790 PG Lightning/D4,19.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 Z790 PG Lightning/D4,19.01,NCT679x,temperature,0,CPU,,CPU,,same
-Z790 PG Lightning/D4,19.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 PG Lightning/D4,19.01,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z790 PG Lightning/D4,19.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 PG Lightning/D4,19.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 PG Lightning/D4,19.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -920,6 +923,7 @@ Z790 Pro RS/D4,18.03,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the pa
 Z790 Pro RS/D4,18.03,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Pro RS/D4,18.03,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Pro RS/D4,18.03,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,voltage,0,,,Vcore,1,not in the BIOS
 Z790 Riptide WiFi,4.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z790 Riptide WiFi,4.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z790 Riptide WiFi,4.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -931,6 +935,8 @@ Z790 Riptide WiFi,4.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 Z790 Riptide WiFi,4.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
 Z790 Riptide WiFi,4.02,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
 Z790 Riptide WiFi,4.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 Riptide WiFi,4.02,NCT679x,temperature,0,,,CPU,,not in the BIOS
+Z790 Riptide WiFi,4.02,NCT679x,temperature,2,,,Motherboard,,not in the BIOS
 Z790 Riptide WiFi,4.02,NCT679x,temperature,4,T_SENSOR1,,T_Sensor #1,,same
 Z790 Riptide WiFi,4.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 Riptide WiFi,4.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -960,7 +966,7 @@ Z790 Steel Legend WiFi,23.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,sam
 Z790 Steel Legend WiFi,23.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
 Z790 Steel Legend WiFi,23.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790 Steel Legend WiFi,23.01,NCT679x,temperature,0,CPU,,CPU,,same
-Z790 Steel Legend WiFi,23.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 Steel Legend WiFi,23.01,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z790 Steel Legend WiFi,23.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790 Steel Legend WiFi,23.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 Steel Legend WiFi,23.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -990,7 +996,7 @@ Z790-C,8.02,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 Z790-C,8.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 Z790-C,8.02,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 Z790-C,8.02,NCT679x,temperature,0,CPU,,CPU,,same
-Z790-C,8.02,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790-C,8.02,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z790-C,8.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z790-C,8.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790-C,8.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same

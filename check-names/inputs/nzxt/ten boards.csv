@@ -14,7 +14,7 @@ N5 Z690,19.03,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 N5 Z690,19.03,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 N5 Z690,19.03,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 N5 Z690,19.03,NCT679x,temperature,0,CPU,,CPU,,same
-N5 Z690,19.03,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+N5 Z690,19.03,NCT679x,temperature,2,M/B,,Motherboard,,same
 N5 Z690,19.03,NCT679x,fan,0,SYS_FAN3,,System Fan #3,,same
 N5 Z690,19.03,NCT679x,fan,1,CPU_FAN,,CPU Fan,,same
 N5 Z690,19.03,NCT679x,fan,2,AIO_PUMP,,AIO Pump,,same
@@ -119,13 +119,13 @@ N7 Z490,1.80,NCT679x,voltage,5,VCCSFR,1,CPU PLL,1,same
 N7 Z490,1.80,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 N7 Z490,1.80,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 N7 Z490,1.80,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
-N7 Z490,1.80,NCT679x,voltage,11,VCCIO,2,CPU I/O,2,same
-N7 Z490,1.80,NCT679x,voltage,12,PCH,1,Chipset 1.05V,1,same
+N7 Z490,1.80,NCT679x,voltage,11,VCCIO,2,CPU VCCIO,2,same
+N7 Z490,1.80,NCT679x,voltage,12,PCH,1,Chipset,1,"same, other words"
 N7 Z490,1.80,NCT679x,voltage,13,VPPM,2,VPPM,2,same
 N7 Z490,1.80,NCT679x,voltage,14,VCCSA,1,CPU System Agent,1,same
 N7 Z490,1.80,NCT679x,temperature,0,CPU,,CPU,,same
+N7 Z490,1.80,NCT679x,temperature,1,VR,,VRM,,same
 N7 Z490,1.80,NCT679x,temperature,2,M/B,,Motherboard,,same
-N7 Z490,1.80,NCT679x,temperature,,VR,,,,"register 670 passes on another input, the BIOS doesn't say which"
 N7 Z490,1.80,NCT679x,fan,0,SYS_FAN3,,System Fan #3,,same
 N7 Z490,1.80,NCT679x,fan,1,CPU_FAN,,CPU Fan,,same
 N7 Z490,1.80,NCT679x,fan,2,AIO_PUMP,,AIO Pump,,same
@@ -150,7 +150,7 @@ N7 Z590,1.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 N7 Z590,1.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 N7 Z590,1.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 N7 Z590,1.50,NCT679x,voltage,10,VCCSA,2,CPU System Agent,2,same
-N7 Z590,1.50,NCT679x,voltage,11,VCCIO,2,CPU I/O,2,same
+N7 Z590,1.50,NCT679x,voltage,11,VCCIO,2,CPU VCCIO,2,same
 N7 Z590,1.50,NCT679x,voltage,12,VCCIN AUX,2,CPU Input Auxiliary,2,same
 N7 Z590,1.50,NCT679x,voltage,13,VPPM,2,VPPM,2,same
 N7 Z590,1.50,NCT679x,temperature,0,CPU,,CPU,,same
@@ -184,7 +184,7 @@ N7 Z690,18.02,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 N7 Z690,18.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 N7 Z690,18.02,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 N7 Z690,18.02,NCT679x,temperature,0,CPU,,CPU,,same
-N7 Z690,18.02,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+N7 Z690,18.02,NCT679x,temperature,2,M/B,,Motherboard,,same
 N7 Z690,18.02,NCT679x,fan,0,SYS_FAN3,,System Fan #3,,same
 N7 Z690,18.02,NCT679x,fan,1,CPU_FAN,,CPU Fan,,same
 N7 Z690,18.02,NCT679x,fan,2,AIO_PUMP,,AIO Pump,,same
@@ -214,7 +214,7 @@ N7 Z790,18.02,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
 N7 Z790,18.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
 N7 Z790,18.02,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
 N7 Z790,18.02,NCT679x,temperature,0,CPU,,CPU,,same
-N7 Z790,18.02,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+N7 Z790,18.02,NCT679x,temperature,2,M/B,,Motherboard,,same
 N7 Z790,18.02,NCT679x,fan,0,SYS_FAN3,,System Fan #3,,same
 N7 Z790,18.02,NCT679x,fan,1,CPU_FAN,,CPU Fan,,same
 N7 Z790,18.02,NCT679x,fan,2,AIO_PUMP,,AIO Pump,,same
@@ -237,7 +237,6 @@ N7 Z890,3.13,NCT6686D,voltage,,VCCSA,1,,,LibreHardwareMonitor doesn't read regis
 N7 Z890,3.13,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
 N7 Z890,3.13,NCT6686D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
 N7 Z890,3.13,NCT6686D,voltage,,CPU Vcore Input,1,,,LibreHardwareMonitor doesn't read register 108
-N7 Z890,3.13,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
 N7 Z890,3.13,NCT6686D,fan,0,CPU Fan 1,,CPU Fan,,"same, other words"
 N7 Z890,3.13,NCT6686D,fan,1,System Fan 3,,System Fan #3,,same
 N7 Z890,3.13,NCT6686D,fan,2,AIO Pump,,AIO Pump,,same
@@ -262,7 +261,6 @@ N9 Z890,3.14,NCT6686D,voltage,,ATX+5VSB,3.321,,,LibreHardwareMonitor doesn't rea
 N9 Z890,3.14,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
 N9 Z890,3.14,NCT6686D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
 N9 Z890,3.14,NCT6686D,voltage,,CPU Vcore Input,1,,,LibreHardwareMonitor doesn't read register 118
-N9 Z890,3.14,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
 N9 Z890,3.14,NCT6686D,fan,0,CPU Fan 1,,CPU Fan,,"same, other words"
 N9 Z890,3.14,NCT6686D,fan,1,MOS FAN,,MOS Fan,,same
 N9 Z890,3.14,NCT6686D,fan,2,AIO Pump,,AIO Pump,,same

@@ -52,62 +52,48 @@ A620I Lightning WiFi,4.70,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 A620I Lightning WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A620I Lightning WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A620I Lightning WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,temperature,0,M/B,,Motherboard,,same
-B550 Taichi,3.40,NCT6683D,temperature,1,CPU,,CPU,,same
-B550 Taichi,3.40,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
-B550 Taichi,3.40,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
-B550 Taichi,3.40,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
-B550 Taichi,3.40,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
-B550 Taichi,3.40,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B550 Taichi,3.40,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
-B550 Taichi,3.40,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
-B550 Taichi,3.40,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi,3.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
-B550 Taichi,3.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
-B550 Taichi,3.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
-B550 Taichi,3.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
-B550 Taichi,3.40,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
-B550 Taichi,3.40,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
-B550 Taichi,3.40,NCT679x,voltage,6,DRAM,1,DIMM,1,same
-B550 Taichi,3.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
-B550 Taichi,3.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
-B550 Taichi,3.40,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-B550 Taichi,3.40,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
-B550 Taichi,3.40,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
-B550 Taichi Razer Edition,3.10,NCT6683D,temperature,0,M/B,,Motherboard,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,temperature,1,CPU,,CPU,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
-B550 Taichi Razer Edition,3.10,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,6,DRAM,1,DIMM,1,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-B550 Taichi Razer Edition,3.10,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
-B550 Taichi Razer Edition,3.10,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+B150M Pro4S/D3,7.10,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,3,VCCSA,1,CPU System Agent,1,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,7,VCCIO,1,CPU VCCIO,1,same
+B150M Pro4S/D3,7.10,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+B150M Pro4S/D3,7.10,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+B150M Pro4S/D3,7.10,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B150M Pro4S/D3,7.10,NCT6683D,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
+B150M Pro4S/D3,7.10,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M Pro4S/D3,7.10,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M Pro4S/D3,7.10,NCT6683D,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Performance,2.30,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+B250M Performance,2.30,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+B250M Performance,2.30,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+B250M Performance,2.30,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+B250M Performance,2.30,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+B250M Performance,2.30,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+B250M Performance,2.30,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+B250M Performance,2.30,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B250M Performance,2.30,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B250M Performance,2.30,NCT6683D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B250M Performance,2.30,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Performance,2.30,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Performance,2.30,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Performance,2.30,NCT6683D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Pro4,2.50,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+B250M Pro4,2.50,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+B250M Pro4,2.50,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+B250M Pro4,2.50,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+B250M Pro4,2.50,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+B250M Pro4,2.50,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+B250M Pro4,2.50,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+B250M Pro4,2.50,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B250M Pro4,2.50,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B250M Pro4,2.50,NCT6683D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B250M Pro4,2.50,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Pro4,2.50,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Pro4,2.50,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M Pro4,2.50,NCT6683D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B650 LiveMixer,3.06,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
 B650 LiveMixer,3.06,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
 B650 LiveMixer,3.06,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
@@ -208,7 +194,6 @@ B660M-STX,12.02,NCT6686D,voltage,,+1.8VSB_SIO,1,,,LibreHardwareMonitor doesn't r
 B660M-STX,12.02,NCT6686D,voltage,,+1.05V_PROC_SIO,1,,,LibreHardwareMonitor doesn't read register 110
 B660M-STX,12.02,NCT6686D,voltage,,VCCM SIO,1,,,LibreHardwareMonitor doesn't read register 112
 B660M-STX,12.02,NCT6686D,voltage,,P10A_SIO,1,,,LibreHardwareMonitor doesn't read register 114
-B660M-STX,12.02,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
 B660M-STX,12.02,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
 B660M-STX,12.02,NCT6686D,fan,1,CPU Fan 2,,CPU Fan #2,,same
 B660M-STX,12.02,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
@@ -220,7 +205,6 @@ B760M-STX,4.01,NCT6686D,voltage,,+1.8VSB_SIO,1,,,LibreHardwareMonitor doesn't re
 B760M-STX,4.01,NCT6686D,voltage,,+1.05V_PROC_SIO,1,,,LibreHardwareMonitor doesn't read register 110
 B760M-STX,4.01,NCT6686D,voltage,,VCCM SIO,1,,,LibreHardwareMonitor doesn't read register 112
 B760M-STX,4.01,NCT6686D,voltage,,P10A_SIO,1,,,LibreHardwareMonitor doesn't read register 114
-B760M-STX,4.01,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
 B760M-STX,4.01,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
 B760M-STX,4.01,NCT6686D,fan,1,CPU Fan 2,,CPU Fan #2,,same
 B760M-STX,4.01,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
@@ -291,6 +275,55 @@ B850 Steel Legend WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the 
 B850 Steel Legend WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B850 Steel Legend WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B850 Steel Legend WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270M Pro4,2.50,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+H270M Pro4,2.50,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+H270M Pro4,2.50,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+H270M Pro4,2.50,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+H270M Pro4,2.50,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+H270M Pro4,2.50,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+H270M Pro4,2.50,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+H270M Pro4,2.50,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H270M Pro4,2.50,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+H270M Pro4,2.50,NCT6683D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+H270M Pro4,2.50,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270M Pro4,2.50,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270M Pro4,2.50,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270M Pro4,2.50,NCT6683D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H470M-STX,2.20,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+H470M-STX,2.20,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+H470M-STX,2.20,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+H470M-STX,2.20,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+H470M-STX,2.20,NCT6683D,voltage,5,PCH,1,Chipset,1,"same, other words"
+H470M-STX,2.20,NCT6683D,temperature,2,M/B,,Motherboard,,same
+H470M-STX,2.20,NCT6683D,temperature,4,CPU,,CPU,,same
+H470M-STX,2.20,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+H470M-STX,2.20,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+H470M-STX,2.20,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H470M-STX,2.20,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,voltage,,CPU VCCIN,2,,,LibreHardwareMonitor doesn't read register 108
+W790 WS,4.04,NCT6686D,voltage,,+ 5V,5,,,LibreHardwareMonitor doesn't read register 10A
+W790 WS,4.04,NCT6686D,voltage,,+ 12V,12,,,LibreHardwareMonitor doesn't read register 10C
+W790 WS,4.04,NCT6686D,voltage,,ATX+5VSB,3,,,LibreHardwareMonitor doesn't read register 10E
+W790 WS,4.04,NCT6686D,voltage,,CPU FIVRA,2,,,LibreHardwareMonitor doesn't read register 110
+W790 WS,4.04,NCT6686D,voltage,,CPU VCCFA_EHV,2,,,LibreHardwareMonitor doesn't read register 112
+W790 WS,4.04,NCT6686D,voltage,,CPU VCCD_HV,1,,,LibreHardwareMonitor doesn't read register 114
+W790 WS,4.04,NCT6686D,voltage,,+ 0.82V PCH,1,,,LibreHardwareMonitor doesn't read register 106
+W790 WS,4.04,NCT6686D,voltage,,+ 3.3V,1,,,LibreHardwareMonitor doesn't read register 116
+W790 WS,4.04,NCT6686D,temperature,0,,,CPU,,not in the BIOS
+W790 WS,4.04,NCT6686D,temperature,1,,,Motherboard,,not in the BIOS
+W790 WS,4.04,NCT6686D,temperature,2,,,MOS,,not in the BIOS
+W790 WS,4.04,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+W790 WS,4.04,NCT6686D,fan,1,Chassis Fan 1,,Chassis Fan #1,,same
+W790 WS,4.04,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+W790 WS,4.04,NCT6686D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+W790 WS,4.04,NCT6686D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+W790 WS,4.04,NCT6686D,fan,5,MOS Fan 1,,MOS Fan,,same
+W790 WS,4.04,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,control,1,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+W790 WS,4.04,NCT6686D,control,5,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 X570 Creator,3.30,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
 X570 Creator,3.30,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
 X570 Creator,3.30,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
@@ -425,19 +458,72 @@ X870 Taichi Creator,4.70,NCT6683D,control,3,,,AIO Pump,,not in the BIOS: the pag
 X870 Taichi Creator,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 X870 Taichi Creator,4.70,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 X870 Taichi Creator,4.70,NCT6683D,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z690 Taichi,18.01,NCT5585D,voltage,0,+1.8V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z690 Taichi,18.01,NCT5585D,voltage,1,+0.82V PCH,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z690 Taichi,18.01,NCT5585D,voltage,3,+ 3.30V,2,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z690 Taichi,18.01,NCT5585D,voltage,4,+1.05V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z690 Taichi,18.01,NCT5585D,voltage,12,+1.05V PCH,1.05,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z690 Taichi,18.01,NCT5585D,fan,6,Chassis Fan 3,,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z270M Pro4,2.50,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+Z270M Pro4,2.50,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+Z270M Pro4,2.50,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+Z270M Pro4,2.50,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+Z270M Pro4,2.50,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+Z270M Pro4,2.50,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+Z270M Pro4,2.50,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z270M Pro4,2.50,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z270M Pro4,2.50,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z270M Pro4,2.50,NCT6683D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+Z270M Pro4,2.50,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270M Pro4,2.50,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270M Pro4,2.50,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270M Pro4,2.50,NCT6683D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370M Pro4,4.20,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+Z370M Pro4,4.20,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+Z370M Pro4,4.20,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+Z370M Pro4,4.20,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+Z370M Pro4,4.20,NCT6683D,voltage,5,PCH +1.0,1,Chipset 1.0V,1,same
+Z370M Pro4,4.20,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+Z370M Pro4,4.20,NCT6683D,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z370M Pro4,4.20,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z370M Pro4,4.20,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z370M Pro4,4.20,NCT6683D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+Z370M Pro4,4.20,NCT6683D,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370M Pro4,4.20,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370M Pro4,4.20,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370M Pro4,4.20,NCT6683D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,3,VCCSA,1,CPU System Agent,1,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,6,VCCIO,1,CPU VCCIO,1,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,7,PCH,1,Chipset,1,"same, other words"
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,temperature,1,CPU,,CPU,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,temperature,2,M/B,,Motherboard,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,1,Chassis Fan 1,,Chassis Fan #1,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,3,VR Fan 1,,VRM Fan,,same
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,control,1,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,control,3,,,VRM Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT5585D,voltage,0,+1.8V PROC,1,CPU 1.8V,1,same
+Z690 Taichi,18.01,NCT5585D,voltage,1,+0.82V PCH,1,Chipset 0.82V,1,same
+Z690 Taichi,18.01,NCT5585D,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690 Taichi,18.01,NCT5585D,voltage,4,+1.05V PROC,1,CPU 1.05V,1,same
+Z690 Taichi,18.01,NCT5585D,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z690 Taichi,18.01,NCT5585D,fan,0,,,Chassis Fan #3,,not in the BIOS
+Z690 Taichi,18.01,NCT5585D,fan,1,,,Chassis Fan #4,,not in the BIOS
+Z690 Taichi,18.01,NCT5585D,fan,6,Chassis Fan 3,,Chassis Fan #2,,on purpose: this reader mixes up the fans of the second chip. ASRock's program and an owner's settings for the Z790 Taichi have it like this
+Z690 Taichi,18.01,NCT5585D,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT5585D,control,1,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT5585D,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z690 Taichi,18.01,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
 Z690 Taichi,18.01,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
 Z690 Taichi,18.01,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
 Z690 Taichi,18.01,NCT6686D,voltage,,VCCSA,1,,,LibreHardwareMonitor doesn't read register 110
 Z690 Taichi,18.01,NCT6686D,voltage,,VCCIN_AUX,2,,,LibreHardwareMonitor doesn't read register 112
 Z690 Taichi,18.01,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
-Z690 Taichi,18.01,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z690 Taichi,18.01,NCT6686D,temperature,0,,,CPU,,not in the BIOS
+Z690 Taichi,18.01,NCT6686D,temperature,1,,,Motherboard,,not in the BIOS
+Z690 Taichi,18.01,NCT6686D,temperature,2,,,MOS,,not in the BIOS
 Z690 Taichi,18.01,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
 Z690 Taichi,18.01,NCT6686D,fan,1,Chassis Fan 1,,Chassis Fan #1,,same
 Z690 Taichi,18.01,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -458,7 +544,8 @@ Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,4,VDD_CPU,1,CPU VDD,1,same
 Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
 Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,7,+1.05V PCH,1,Chipset 1.05V,1,same
 Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,8,+ 3.30V,1,+3.3V,1,same
-Z790 PG-ITX/TB4,19.02,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z790 PG-ITX/TB4,19.02,NCT6686D,temperature,0,,,Motherboard,,not in the BIOS
+Z790 PG-ITX/TB4,19.02,NCT6686D,temperature,2,,,CPU,,not in the BIOS
 Z790 PG-ITX/TB4,19.02,NCT6686D,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z790 PG-ITX/TB4,19.02,NCT6686D,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
 Z790 PG-ITX/TB4,19.02,NCT6686D,fan,4,CPU Fan 2,,CPU Fan #2,,same
@@ -467,19 +554,25 @@ Z790 PG-ITX/TB4,19.02,NCT6686D,control,1,,,CPU Fan #1,,not in the BIOS: the page
 Z790 PG-ITX/TB4,19.02,NCT6686D,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 PG-ITX/TB4,19.02,NCT6686D,control,4,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 PG-ITX/TB4,19.02,NCT6686D,control,6,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z790 Taichi Lite,13.03,NCT5585D,voltage,0,+1.8V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z790 Taichi Lite,13.03,NCT5585D,voltage,1,+0.82V PCH,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z790 Taichi Lite,13.03,NCT5585D,voltage,3,+ 3.30V,2,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z790 Taichi Lite,13.03,NCT5585D,voltage,4,+1.05V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z790 Taichi Lite,13.03,NCT5585D,voltage,12,+1.05V PCH,1.05,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
-Z790 Taichi Lite,13.03,NCT5585D,fan,6,Chassis Fan 5,,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,voltage,0,+1.8V PROC,1,CPU 1.8V,1,same
+Z790 Taichi Lite,13.03,NCT5585D,voltage,1,+0.82V PCH,1,Chipset 0.82V,1,same
+Z790 Taichi Lite,13.03,NCT5585D,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 Taichi Lite,13.03,NCT5585D,voltage,4,+1.05V PROC,1,CPU 1.05V,1,same
+Z790 Taichi Lite,13.03,NCT5585D,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790 Taichi Lite,13.03,NCT5585D,fan,0,,,Chassis Fan #5,,not in the BIOS
+Z790 Taichi Lite,13.03,NCT5585D,fan,1,,,Chassis Fan #6,,not in the BIOS
+Z790 Taichi Lite,13.03,NCT5585D,fan,6,Chassis Fan 5,,Chassis Fan #3,,on purpose: this reader mixes up the fans of the second chip. ASRock's program and an owner's settings for the Z790 Taichi have it like this
+Z790 Taichi Lite,13.03,NCT5585D,control,0,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT5585D,control,1,,,Chassis Fan #6,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT5585D,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,VCCSA,1,,,LibreHardwareMonitor doesn't read register 110
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,VCCIN_AUX,2,,,LibreHardwareMonitor doesn't read register 112
 Z790 Taichi Lite,13.03,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
-Z790 Taichi Lite,13.03,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z790 Taichi Lite,13.03,NCT6686D,temperature,0,,,CPU,,not in the BIOS
+Z790 Taichi Lite,13.03,NCT6686D,temperature,1,,,Motherboard,,not in the BIOS
 Z790 Taichi Lite,13.03,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
 Z790 Taichi Lite,13.03,NCT6686D,fan,1,Chassis Fan 4,,Chassis Fan #4,,same
 Z790 Taichi Lite,13.03,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
@@ -490,3 +583,70 @@ Z790 Taichi Lite,13.03,NCT6686D,control,1,,,Chassis Fan #4,,not in the BIOS: the
 Z790 Taichi Lite,13.03,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Taichi Lite,13.03,NCT6686D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Taichi Lite,13.03,NCT6686D,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT679x,voltage,0,,,Vcore,1,not in the BIOS
+Z890 Taichi,3.40,NCT679x,voltage,5,,,CPU System Agent,1,not in the BIOS
+Z890 Taichi,3.40,NCT679x,voltage,6,,,Chipset 0.82V,1,not in the BIOS
+Z890 Taichi,3.40,NCT679x,voltage,10,,,CPU VNNAON,4,not in the BIOS
+Z890 Taichi,3.40,NCT679x,voltage,11,,,+1.8V,4,not in the BIOS
+Z890 Taichi,3.40,NCT679x,voltage,13,,,CPU VCCIO,2,not in the BIOS
+Z890 Taichi,3.40,NCT679x,fan,1,,,MOS Fan,,not in the BIOS
+Z890 Taichi,3.40,NCT679x,fan,,MOS Fan 1,,,,LibreHardwareMonitor doesn't read a fan at register 480
+Z890 Taichi,3.40,NCT679x,control,1,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,voltage,1,+ 5.00V,5.021,+5V,5,same
+Z890 Taichi,3.40,NCT6686D,voltage,2,+ 12.00V,12,+12V,12,same
+Z890 Taichi,3.40,NCT6686D,voltage,3,,,+5V Standby,3.32,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,voltage,4,VDD2,1,CPU VDD2,1,same
+Z890 Taichi,3.40,NCT6686D,voltage,5,+ 3.30V,1,+3.3V,1,same
+Z890 Taichi,3.40,NCT6686D,temperature,0,,,CPU,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,temperature,1,,,Motherboard,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,temperature,2,,,MOS,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,temperature,3,,,T_Sensor #1,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,temperature,4,,,T_Sensor #2,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,temperature,5,,,T_Sensor #3,,not in the BIOS
+Z890 Taichi,3.40,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+Z890 Taichi,3.40,NCT6686D,fan,1,Chassis Fan 2,,Chassis Fan #2,,same
+Z890 Taichi,3.40,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z890 Taichi,3.40,NCT6686D,fan,3,W_PUMP,,Water Pump,,same
+Z890 Taichi,3.40,NCT6686D,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
+Z890 Taichi,3.40,NCT6686D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+Z890 Taichi,3.40,NCT6686D,fan,6,Chassis Fan 4,,Chassis Fan #4,,same
+Z890 Taichi,3.40,NCT6686D,fan,7,AIO_PUMP,,AIO Pump,,same
+Z890 Taichi,3.40,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,1,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,3,,,Water Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi,3.40,NCT6686D,control,7,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT5585D,voltage,0,,,CPU Input,1,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT5585D,voltage,1,VCCSA,1,CPU System Agent,1,same
+Z890 Taichi AQUA,3.13,NCT5585D,voltage,4,VCCIO,1,CPU VCCIO,1,same
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,0,,,Vcore,1,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,1,+ 5.00V,5.021,+5V,5,same
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,2,+ 12.00V,12,+12V,12,same
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,3,ATX+5VSB,3.321,+5V Standby,3.321,same
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,4,DRAM,1,DIMM,1,same
+Z890 Taichi AQUA,3.13,NCT6686D,voltage,5,+ 3.30V,1,+3.3V,1,same
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,0,,,CPU,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,1,,,Motherboard,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,2,,,MOS,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,3,,,T_Sensor #1,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,4,,,T_Sensor #2,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,temperature,5,,,T_Sensor #3,,not in the BIOS
+Z890 Taichi AQUA,3.13,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,6,W_PUMP,,Water Pump,,same
+Z890 Taichi AQUA,3.13,NCT6686D,fan,7,AIO_PUMP,,AIO Pump,,same
+Z890 Taichi AQUA,3.13,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,6,,,Water Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z890 Taichi AQUA,3.13,NCT6686D,control,7,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input

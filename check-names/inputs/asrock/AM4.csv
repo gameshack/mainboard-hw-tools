@@ -162,6 +162,21 @@ A320M-HDV R3.0,7.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 A320M-HDV R3.0,7.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A320M-HDV R3.0,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A320M-HDV R3.0,7.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A320M-HDV R4.0,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+A320M-HDV R4.0,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+A320M-HDV R4.0,7.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+A320M-HDV R4.0,7.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-HDV R4.0,7.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-HDV R4.0,7.40,NCT679x,voltage,12,+ 12.00V,6.6,+12V,6.6,same
+A320M-HDV R4.0,7.40,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
+A320M-HDV R4.0,7.40,NCT679x,temperature,3,M/B,,Motherboard,,same
+A320M-HDV R4.0,7.40,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+A320M-HDV R4.0,7.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+A320M-HDV R4.0,7.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+A320M-HDV R4.0,7.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+A320M-HDV R4.0,7.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A320M-HDV R4.0,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A320M-HDV R4.0,7.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A320M-ITX,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 A320M-ITX,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 A320M-ITX,7.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -224,7 +239,7 @@ A520M-HDV,3.00,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
 A520M-HDV,3.00,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 A520M-HDV,3.00,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 A520M-HDV,3.00,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-A520M-HDV,3.00,NCT679x,temperature,2,M/B,,Motherboard,,same
+A520M-HDV,3.00,NCT679x,temperature,3,M/B,,Motherboard,,same
 A520M-HDV,3.00,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 A520M-HDV,3.00,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 A520M-HDV,3.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -239,7 +254,7 @@ A520M-HVS,2.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
 A520M-HVS,2.10,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 A520M-HVS,2.10,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 A520M-HVS,2.10,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-A520M-HVS,2.10,NCT679x,temperature,2,M/B,,Motherboard,,same
+A520M-HVS,2.10,NCT679x,temperature,3,M/B,,Motherboard,,same
 A520M-HVS,2.10,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 A520M-HVS,2.10,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 A520M-HVS,2.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -254,7 +269,7 @@ A520M-ITX/ac,3.30,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 A520M-ITX/ac,3.30,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 A520M-ITX/ac,3.30,NCT679x,voltage,12,+ 12.00V,6.6,+12V,6.6,same
 A520M-ITX/ac,3.30,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-A520M-ITX/ac,3.30,NCT679x,temperature,2,M/B,,Motherboard,,same
+A520M-ITX/ac,3.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 A520M-ITX/ac,3.30,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 A520M-ITX/ac,3.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 A520M-ITX/ac,3.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -262,6 +277,68 @@ A520M-ITX/ac,3.30,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 A520M-ITX/ac,3.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A520M-ITX/ac,3.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A520M-ITX/ac,3.30,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350 Gaming K4,6.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+AB350 Gaming K4,6.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+AB350 Gaming K4,6.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+AB350 Gaming K4,6.40,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+AB350 Gaming K4,6.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350 Gaming K4,6.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350 Gaming K4,6.40,NCT679x,voltage,12,+ 5.00V,3,+5V,3,same
+AB350 Gaming K4,6.40,NCT679x,temperature,2,M/B,,Motherboard,,same
+AB350 Gaming K4,6.40,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+AB350 Gaming K4,6.40,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+AB350 Gaming K4,6.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+AB350 Gaming K4,6.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+AB350 Gaming K4,6.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+AB350 Gaming K4,6.40,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350 Gaming K4,6.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350 Gaming K4,6.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350 Gaming K4,6.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M Pro4 R2.0,2.20,NCT679x,voltage,12,+ 5.00V,3,+5V,3,same
+AB350M Pro4 R2.0,2.20,NCT679x,temperature,2,M/B,,Motherboard,,same
+AB350M Pro4 R2.0,2.20,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+AB350M Pro4 R2.0,2.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+AB350M Pro4 R2.0,2.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+AB350M Pro4 R2.0,2.20,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
+AB350M Pro4 R2.0,2.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4 R2.0,2.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4 R2.0,2.20,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4-F,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+AB350M Pro4-F,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+AB350M Pro4-F,7.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+AB350M Pro4-F,7.40,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+AB350M Pro4-F,7.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M Pro4-F,7.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M Pro4-F,7.40,NCT679x,voltage,12,+ 5.00V,3,+5V,3,same
+AB350M Pro4-F,7.40,NCT679x,temperature,2,M/B,,Motherboard,,same
+AB350M Pro4-F,7.40,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+AB350M Pro4-F,7.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+AB350M Pro4-F,7.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+AB350M Pro4-F,7.40,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
+AB350M Pro4-F,7.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4-F,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M Pro4-F,7.40,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M-HDV R3.0,3.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+AB350M-HDV R3.0,3.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+AB350M-HDV R3.0,3.60,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+AB350M-HDV R3.0,3.60,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-HDV R3.0,3.60,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-HDV R3.0,3.60,NCT679x,voltage,12,+ 12.00V,6.6,+12V,6.6,same
+AB350M-HDV R3.0,3.60,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
+AB350M-HDV R3.0,3.60,NCT679x,temperature,3,M/B,,Motherboard,,same
+AB350M-HDV R3.0,3.60,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+AB350M-HDV R3.0,3.60,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+AB350M-HDV R3.0,3.60,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+AB350M-HDV R3.0,3.60,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+AB350M-HDV R3.0,3.60,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M-HDV R3.0,3.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+AB350M-HDV R3.0,3.60,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B450M Pro4-F R2.0,7.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B450M Pro4-F R2.0,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 B450M Pro4-F R2.0,7.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -520,6 +597,62 @@ B550 Steel Legend,3.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the 
 B550 Steel Legend,3.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B550 Steel Legend,3.40,NCT679x,control,5,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 B550 Steel Legend,3.40,NCT679x,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,temperature,0,M/B,,Motherboard,,same
+B550 Taichi,3.40,NCT6683D,temperature,1,CPU,,CPU,,same
+B550 Taichi,3.40,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B550 Taichi,3.40,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+B550 Taichi,3.40,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B550 Taichi,3.40,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B550 Taichi,3.40,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B550 Taichi,3.40,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B550 Taichi,3.40,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B550 Taichi,3.40,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+B550 Taichi,3.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B550 Taichi,3.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B550 Taichi,3.40,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+B550 Taichi,3.40,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
+B550 Taichi,3.40,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B550 Taichi,3.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,11,VPPM,4,VPPM,4,same
+B550 Taichi,3.40,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
+B550 Taichi,3.40,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+B550 Taichi Razer Edition,3.10,NCT6683D,temperature,0,M/B,,Motherboard,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,temperature,1,CPU,,CPU,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,11,VPPM,4,VPPM,4,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
 B550M PG Riptide,1.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B550M PG Riptide,1.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B550M PG Riptide,1.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -640,7 +773,7 @@ B550M-HDV,3.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
 B550M-HDV,3.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 B550M-HDV,3.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 B550M-HDV,3.40,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-B550M-HDV,3.40,NCT679x,temperature,2,M/B,,Motherboard,,same
+B550M-HDV,3.40,NCT679x,temperature,3,M/B,,Motherboard,,same
 B550M-HDV,3.40,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 B550M-HDV,3.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B550M-HDV,3.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -655,7 +788,7 @@ B550M-HVS SE,1.00,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
 B550M-HVS SE,1.00,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 B550M-HVS SE,1.00,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 B550M-HVS SE,1.00,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-B550M-HVS SE,1.00,NCT679x,temperature,2,M/B,,Motherboard,,same
+B550M-HVS SE,1.00,NCT679x,temperature,3,M/B,,Motherboard,,same
 B550M-HVS SE,1.00,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 B550M-HVS SE,1.00,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B550M-HVS SE,1.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -670,7 +803,7 @@ B550M-ITX/ac,3.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 B550M-ITX/ac,3.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 B550M-ITX/ac,3.40,NCT679x,voltage,12,+ 12.00V,6.6,+12V,6.6,same
 B550M-ITX/ac,3.40,NCT679x,voltage,13,+ 5.00V,3,+5V,3,same
-B550M-ITX/ac,3.40,NCT679x,temperature,2,M/B,,Motherboard,,same
+B550M-ITX/ac,3.40,NCT679x,temperature,3,M/B,,Motherboard,,same
 B550M-ITX/ac,3.40,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 B550M-ITX/ac,3.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B550M-ITX/ac,3.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
@@ -1077,6 +1210,7 @@ X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,s
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
@@ -1103,6 +1237,7 @@ X570 Phantom Gaming 4S,4.50,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 Phantom Gaming 4S,4.50,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
@@ -1158,6 +1293,7 @@ X570 Pro4,5.60,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
 X570 Pro4,5.60,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Pro4,5.60,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Pro4,5.60,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 Pro4,5.60,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
 X570 Pro4,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
 X570 Pro4,5.60,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Pro4,5.60,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same

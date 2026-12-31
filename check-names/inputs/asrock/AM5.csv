@@ -221,6 +221,30 @@ A620AM-X WiFi,4.71,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has
 A620AM-X WiFi,4.71,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A620AM-X WiFi,4.71,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A620AM-X WiFi,4.71,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620M Pro RS,3.16,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+A620M Pro RS,3.16,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
+A620M Pro RS,3.16,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+A620M Pro RS,3.16,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+A620M Pro RS,3.16,NCT679x,voltage,4,+ 5.00V,3,+5V,3,same
+A620M Pro RS,3.16,NCT679x,voltage,5,+1.05V_ALW,1,+1.05V Standby,1,same
+A620M Pro RS,3.16,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+A620M Pro RS,3.16,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+A620M Pro RS,3.16,NCT679x,voltage,10,VDDCR_SOC,2,CPU SoC,2,same
+A620M Pro RS,3.16,NCT679x,voltage,11,VDD_MISC,2,VDD Misc,2,same
+A620M Pro RS,3.16,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
+A620M Pro RS,3.16,NCT679x,voltage,14,DRAM,1,DIMM,1,same
+A620M Pro RS,3.16,NCT679x,temperature,2,M/B,,Motherboard,,same
+A620M Pro RS,3.16,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+A620M Pro RS,3.16,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+A620M Pro RS,3.16,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+A620M Pro RS,3.16,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+A620M Pro RS,3.16,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+A620M Pro RS,3.16,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+A620M Pro RS,3.16,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620M Pro RS,3.16,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620M Pro RS,3.16,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620M Pro RS,3.16,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620M Pro RS,3.16,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 A620M Pro RS WiFi,4.60,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 A620M Pro RS WiFi,4.60,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 A620M Pro RS WiFi,4.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -875,6 +899,7 @@ B850 Pro RS,4.70,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
 B850 Pro RS,4.70,NCT679x,voltage,14,DRAM,1,DIMM,1,same
 B850 Pro RS,4.70,NCT679x,temperature,2,M/B,,Motherboard,,same
 B850 Pro RS,4.70,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+B850 Pro RS,4.70,NCT679x,temperature,TSENSOR,,,T_Sensor #1,,not in the BIOS
 B850 Pro RS,4.70,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B850 Pro RS,4.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B850 Pro RS,4.70,NCT679x,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
@@ -903,6 +928,7 @@ B850 Pro RS WiFi,4.70,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
 B850 Pro RS WiFi,4.70,NCT679x,voltage,14,DRAM,1,DIMM,1,same
 B850 Pro RS WiFi,4.70,NCT679x,temperature,2,M/B,,Motherboard,,same
 B850 Pro RS WiFi,4.70,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+B850 Pro RS WiFi,4.70,NCT679x,temperature,TSENSOR,,,T_Sensor #1,,not in the BIOS
 B850 Pro RS WiFi,4.70,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B850 Pro RS WiFi,4.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B850 Pro RS WiFi,4.70,NCT679x,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
@@ -931,6 +957,7 @@ B850 Pro-A,4.70,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
 B850 Pro-A,4.70,NCT679x,voltage,14,DRAM,1,DIMM,1,same
 B850 Pro-A,4.70,NCT679x,temperature,2,M/B,,Motherboard,,same
 B850 Pro-A,4.70,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+B850 Pro-A,4.70,NCT679x,temperature,TSENSOR,,,T_Sensor #1,,not in the BIOS
 B850 Pro-A,4.70,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B850 Pro-A,4.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B850 Pro-A,4.70,NCT679x,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
@@ -959,6 +986,7 @@ B850 Pro-A WiFi,4.70,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
 B850 Pro-A WiFi,4.70,NCT679x,voltage,14,DRAM,1,DIMM,1,same
 B850 Pro-A WiFi,4.70,NCT679x,temperature,2,M/B,,Motherboard,,same
 B850 Pro-A WiFi,4.70,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
+B850 Pro-A WiFi,4.70,NCT679x,temperature,TSENSOR,,,T_Sensor #1,,not in the BIOS
 B850 Pro-A WiFi,4.70,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B850 Pro-A WiFi,4.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B850 Pro-A WiFi,4.70,NCT679x,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
@@ -1419,6 +1447,7 @@ X670E Pro RS,2.10,NCT679x,voltage,11,VDD_MISC,2,VDD Misc,2,same
 X670E Pro RS,2.10,NCT679x,voltage,13,+1.8V,2,+1.8V,2,same
 X670E Pro RS,2.10,NCT679x,voltage,14,DRAM,1,DIMM,1,same
 X670E Pro RS,2.10,NCT679x,temperature,2,M/B,,Motherboard,,same
+X670E Pro RS,2.10,NCT679x,temperature,3,,,VRM,,not in the BIOS
 X670E Pro RS,2.10,NCT679x,temperature,SMBUSMASTER0,CPU,,CPU,,same
 X670E Pro RS,2.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 X670E Pro RS,2.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
