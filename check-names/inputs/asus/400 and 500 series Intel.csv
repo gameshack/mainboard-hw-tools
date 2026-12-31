@@ -936,7 +936,7 @@ PRIME Z490-A,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 PRIME Z490-A,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 PRIME Z490-A,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 PRIME Z490-A,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-PRIME Z490-A,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+PRIME Z490-A,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 PRIME Z490-A,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 PRIME Z490-A,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 PRIME Z490-A,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1042,7 +1042,7 @@ PRIME Z590-A,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 PRIME Z590-A,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 PRIME Z590-A,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 PRIME Z590-A,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-PRIME Z590-A,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Mem OC,2,same
+PRIME Z590-A,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Memory OC,2,same
 PRIME Z590-A,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 PRIME Z590-A,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 PRIME Z590-A,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1344,7 +1344,7 @@ Pro WS W480-ACE,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 Pro WS W480-ACE,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 Pro WS W480-ACE,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 Pro WS W480-ACE,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-Pro WS W480-ACE,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+Pro WS W480-ACE,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 Pro WS W480-ACE,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 Pro WS W480-ACE,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 Pro WS W480-ACE,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1376,7 +1376,7 @@ ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ProArt Z490-CREATOR 10G,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1408,7 +1408,7 @@ ROG MAXIMUS XII APEX,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
-ROG MAXIMUS XII APEX,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XII APEX,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 ROG MAXIMUS XII APEX,3401,NCT679x,voltage,10,DRAM Voltage,2.238,DIMM,2.238,same
@@ -1454,7 +1454,7 @@ ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
-ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 ROG MAXIMUS XII EXTREME,3502,NCT679x,voltage,10,DRAM Voltage,2.238,DIMM,2.238,same
@@ -1504,7 +1504,7 @@ ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
-ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 ROG MAXIMUS XII EXTREME GUNDAM,3401,NCT679x,voltage,10,DRAM Voltage,2.238,DIMM,2.238,same
@@ -1544,7 +1544,7 @@ ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
-ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XII HERO (WI-FI),3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1582,7 +1582,7 @@ ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XIII APEX,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1627,7 +1627,7 @@ ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XIII EXTREME,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1673,7 +1673,7 @@ ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XIII EXTREME GLACIAL,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1718,7 +1718,7 @@ ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG MAXIMUS XIII HERO,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1958,7 +1958,7 @@ ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,7,,,+3V Standby,2,supply insid
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
-ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,14,VCCIO Mem OC Voltage,2,VCCIO Mem OC,2,same
+ROG STRIX B560-I GAMING WIFI,2501,NCT679x,voltage,14,VCCIO Mem OC Voltage,2,VCCIO Memory OC,2,same
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
 ROG STRIX B560-I GAMING WIFI,2501,NCT679x,temperature,8,VRM Thermistor Temperature,,VRM,,same
@@ -1995,7 +1995,7 @@ ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-A GAMING,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2028,7 +2028,7 @@ ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-E GAMING,3402,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2063,7 +2063,7 @@ ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-F GAMING,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2098,7 +2098,7 @@ ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-G GAMING,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2129,7 +2129,7 @@ ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-G GAMING (WI-FI),3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2160,7 +2160,7 @@ ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-H GAMING,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2193,7 +2193,7 @@ ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z490-I GAMING,3401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2221,7 +2221,7 @@ ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Mem OC,2,same
+ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Memory OC,2,same
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z590-A GAMING WIFI,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2254,7 +2254,7 @@ ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Mem OC,2,same
+ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Memory OC,2,same
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z590-A GAMING WIFI II,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2287,7 +2287,7 @@ ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z590-E GAMING WIFI,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2323,7 +2323,7 @@ ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Mem OC,2,same
+ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,2,VCCIO Memory OC,2,same
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z590-F GAMING WIFI,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -2359,7 +2359,7 @@ ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
-ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Mem OC,1,same
+ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,5,VCCIO Mem OC Voltage,1,VCCIO Memory OC,1,same
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 ROG STRIX Z590-I GAMING WIFI,2501,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
