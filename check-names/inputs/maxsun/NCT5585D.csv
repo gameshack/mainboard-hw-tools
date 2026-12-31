@@ -1,0 +1,56 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,1,5V VS,4.9,+5V,4.9,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,2,,,AVCC,2,supply inside the chip
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,3,3VCC,2,+3.3V,2,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,4,12V,12,+12V,12,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,7,3VSB,2,+3V Standby,2,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,9,VccIO,2,CPU VCCIO,2,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,12,5V Dual,4.9,+5V Dual,4.9,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,voltage,14,VDD2,1,CPU VDD2,1,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-eSport B860M WIFI,E1.0G,NCT5585D,temperature,1,Board Temp,,System,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,temperature,,Core Temp,,,,"register 027 passes on another input, the BIOS doesn't say which"
+MS-eSport B860M WIFI,E1.0G,NCT5585D,fan,0,Sys Fan1,,System Fan #1,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,fan,1,CPU Fan,,CPU Fan,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,fan,5,Sys Fan2,,System Fan #2,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,fan,6,Pump Fan,,Pump Fan,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,control,0,Sys Fan1,,System Fan #1,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,control,1,CPU Fan,,CPU Fan,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,control,5,Sys Fan2,,System Fan #2,,same
+MS-eSport B860M WIFI,E1.0G,NCT5585D,control,6,Pump Fan,,Pump Fan,,same
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,1,+5V,4.9,+5V,4.9,same
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,2,,,AVCC,2,supply inside the chip
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,3,,,3VCC,2,supply inside the chip
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,4,+3.3V,3.2,+3.3V,3.2,same
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-H610M ECO X1,E1.1G,NCT5585D,voltage,12,VCCPRIM,1,PCH Primary,1,same
+MS-H610M ECO X1,E1.1G,NCT5585D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-H610M ECO X1,E1.1G,NCT5585D,temperature,,CPU,,,,"register 027 passes on another input, the BIOS doesn't say which"
+MS-H610M ECO X1,E1.1G,NCT5585D,temperature,,SYS,,,,"register 150 passes on another input, the BIOS doesn't say which"
+MS-H610M ECO X1,E1.1G,NCT5585D,fan,0,SYS_FAN,,System Fan,,same
+MS-H610M ECO X1,E1.1G,NCT5585D,fan,1,CPU_FAN,,CPU Fan,,same
+MS-H610M ECO X1,E1.1G,NCT5585D,control,0,SYS_FAN,,System Fan,,same
+MS-H610M ECO X1,E1.1G,NCT5585D,control,1,CPU_FAN,,CPU Fan,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,1,5V VS,4.9,+5V,4.9,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,2,,,AVCC,2,supply inside the chip
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,3,3VCC,2,+3.3V,2,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,4,12V,12,+12V,12,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,7,3VSB,2,+3V Standby,2,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,8,VBAT,2,CMOS Battery,2,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,9,VccIO,2,CPU VCCIO,2,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,12,5V Dual,4.9,+5V Dual,4.9,same
+MS-H810M ECO X2,E1.2G,NCT5585D,voltage,14,VDD2,1,CPU VDD2,1,same
+MS-H810M ECO X2,E1.2G,NCT5585D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-H810M ECO X2,E1.2G,NCT5585D,temperature,1,Board Temp,,System,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,temperature,,Core Temp,,,,"register 027 passes on another input, the BIOS doesn't say which"
+MS-H810M ECO X2,E1.2G,NCT5585D,fan,0,Sys Fan1,,System Fan #1,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,fan,1,CPU Fan,,CPU Fan,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,fan,5,Sys Fan2,,System Fan #2,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,control,0,Sys Fan1,,System Fan #1,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,control,1,CPU Fan,,CPU Fan,,same
+MS-H810M ECO X2,E1.2G,NCT5585D,control,5,Sys Fan2,,System Fan #2,,same

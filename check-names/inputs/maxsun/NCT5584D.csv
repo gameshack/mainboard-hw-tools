@@ -1,0 +1,81 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,1,VDDIO MEM,1,DIMM,1,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,2,,,AVCC,2,supply inside the chip
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,3,3.3,2,+3.3V,2,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,4,SOC,1,CPU SoC,1,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,8,,,CMOS Battery,2,supply inside the chip
+MS-B850M I-CAFE II,E1.5D,NCT5584D,voltage,12,1.8V AM5,1,+1.8V,1,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-B850M I-CAFE II,E1.5D,NCT5584D,temperature,1,Power Temp,,VRM,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,temperature,6,Board Temp,,System,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,temperature,,Core Temp,,,,LibreHardwareMonitor doesn't read register 409
+MS-B850M I-CAFE II,E1.5D,NCT5584D,fan,0,Pump Fan,,Pump Fan,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,fan,1,CPU Fan,,CPU Fan,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,fan,2,Sys Fan1,,System Fan #1,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,fan,6,Sys Fan2,,System Fan #2,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,control,0,Pump Fan,,Pump Fan,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,control,1,CPU Fan,,CPU Fan,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,control,2,Sys Fan1,,System Fan #1,,same
+MS-B850M I-CAFE II,E1.5D,NCT5584D,control,6,Sys Fan2,,System Fan #2,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,1,VDDIO_MEM_S3,1,DIMM,1,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,2,,,AVCC,2,supply inside the chip
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,3,3V,2,+3.3V,2,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,4,SOC_RUN,1,CPU SoC,1,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,8,,,CMOS Battery,2,supply inside the chip
+MS-Challenger B850M-B,E1.9D,NCT5584D,voltage,12,1.8V_ALW,1,+1.8V Standby,1,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-Challenger B850M-B,E1.9D,NCT5584D,temperature,6,Sys Temp,,System,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,temperature,,Core Temp,,,,LibreHardwareMonitor doesn't read register 409
+MS-Challenger B850M-B,E1.9D,NCT5584D,temperature,,Socket Temp,,,,"register 150 passes on another input, the BIOS doesn't say which"
+MS-Challenger B850M-B,E1.9D,NCT5584D,fan,0,Pump Fan,,Pump Fan,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,fan,2,Sys Fan1,,System Fan #1,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,fan,6,Sys Fan2,,System Fan #2,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,control,0,Pump Fan,,Pump Fan,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,control,2,Sys Fan1,,System Fan #1,,same
+MS-Challenger B850M-B,E1.9D,NCT5584D,control,6,Sys Fan2,,System Fan #2,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,1,VDDIO_MEM,1,DIMM,1,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,2,,,AVCC,2,supply inside the chip
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,3,3V,2,+3.3V,2,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,4,SOC_RUN,1,CPU SoC,1,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,8,,,CMOS Battery,2,supply inside the chip
+MS-Challenger B850M-P,E1.6D,NCT5584D,voltage,12,1.8V_ALW,1,+1.8V Standby,1,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-Challenger B850M-P,E1.6D,NCT5584D,temperature,6,Sys Temp,,System,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,temperature,,Core Temp,,,,LibreHardwareMonitor doesn't read register 409
+MS-Challenger B850M-P,E1.6D,NCT5584D,temperature,,Socket Temp,,,,"register 150 passes on another input, the BIOS doesn't say which"
+MS-Challenger B850M-P,E1.6D,NCT5584D,fan,0,Pump Fan,,Pump Fan,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,fan,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,fan,2,Sys Fan1,,System Fan #1,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,fan,6,Sys Fan2,,System Fan #2,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,control,0,Pump Fan,,Pump Fan,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,control,1,CPU Fan,,CPU Fan,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,control,2,Sys Fan1,,System Fan #1,,same
+MS-Challenger B850M-P,E1.6D,NCT5584D,control,6,Sys Fan2,,System Fan #2,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,0,CPU Vcore,1,Vcore,1,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,1,5,5.021,+5V,5.02,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,2,,,AVCC,2,supply inside the chip
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,3,3.3,2,+3.3V,2,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,4,12,11,+12V,11,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,5,VDDIO MEM,1,DIMM,1,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,7,,,+3V Standby,2,supply inside the chip
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,8,,,CMOS Battery,2,supply inside the chip
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,voltage,12,SOC,1,CPU SoC,1,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,temperature,0,,,CPU Core,,not in the BIOS: LibreHardwareMonitor's own name for the reading that the CPU sends to the chip
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,temperature,1,Socket Temp,,CPU Socket,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,temperature,6,Board Temp,,System,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,fan,0,Sys Fan1,,System Fan #1,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,fan,1,CPU Fan,,CPU Fan,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,fan,2,Pump Fan,,Pump Fan,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,fan,6,Sys Fan2,,System Fan #2,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,control,0,Sys Fan1,,System Fan #1,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,control,1,CPU Fan,,CPU Fan,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,control,2,Pump Fan,,Pump Fan,,same
+MS-eSport B850MPRO WIFI6E,E1.3D,NCT5584D,control,6,Sys Fan2,,System Fan #2,,same

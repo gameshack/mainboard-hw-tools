@@ -1,0 +1,47 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,0,CPU Vcore,0.982,Vcore,1,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,1,VDD2,0.982,CPU VDD2,1,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,2,12V,5.909,+12V,5.909,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,3,5V,2.545,+5V,2.545,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,4,1.8V Proc DDR,0.982,CPU 1.8V DDR,1,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,5,SA,0.982,CPU System Agent,1,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,6,VCC1.8V PROC,0.982,CPU 1.8V,1,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,voltage,,3.3V,2.091,,,LibreHardwareMonitor doesn't read register 028
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,temperature,0,Board Temp,,System,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,temperature,1,Power Temp,,VRM,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,temperature,2,Core Temp,,CPU,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,0,CPU Fan,,CPU Fan,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,1,Pump,,Pump Fan,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,2,Sys Fan1,,System Fan #1,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,3,Sys Fan2,,System Fan #2,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,4,Sys Fan3,,System Fan #3,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,fan,5,Sys Fan4,,System Fan #4,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,0,CPU Fan,,CPU Fan,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,1,Pump,,Pump Fan,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,2,Sys Fan1,,System Fan #1,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,3,Sys Fan2,,System Fan #2,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,4,Sys Fan3,,System Fan #3,,same
+MS-iCraft Z890 Vertex Pro,E1.0D,IT8625E,control,5,Sys Fan4,,System Fan #4,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,0,CPU Vcore,0.982,Vcore,1,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,1,VDD2,0.982,CPU VDD2,1,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,2,12V,5.909,+12V,5.909,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,3,5V,2.545,+5V,2.545,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,4,1.8V Proc DDR,0.982,CPU 1.8V DDR,1,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,5,SA,0.982,CPU System Agent,1,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,6,VCC1.8V PROC,0.982,CPU 1.8V,1,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,voltage,,3.3V,2.091,,,LibreHardwareMonitor doesn't read register 028
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,temperature,0,Board Temp,,System,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,temperature,1,Power Temp,,VRM,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,temperature,2,Core Temp,,CPU,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,0,CPU Fan,,CPU Fan,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,1,Pump,,Pump Fan,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,2,Sys Fan1,,System Fan #1,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,3,Sys Fan2,,System Fan #2,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,4,Sys Fan3,,System Fan #3,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,fan,5,Sys Fan4,,System Fan #4,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,0,CPU Fan,,CPU Fan,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,1,Pump,,Pump Fan,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,2,Sys Fan1,,System Fan #1,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,3,Sys Fan2,,System Fan #2,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,4,Sys Fan3,,System Fan #3,,same
+MS-Terminator Z890-C WIFI,E1.0D,IT8625E,control,5,Sys Fan4,,System Fan #4,,same
