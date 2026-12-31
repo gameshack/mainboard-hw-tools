@@ -6,6 +6,8 @@
                                               The board's name is in the BIOS, nothing else is needed
   python check.py "MAG B860 TOMAHAWK WIFI"    downloads that board's BIOS from the maker's server
   python check.py --random 3                  the same for three boards by chance (--maker MSI: only of this maker)
+  python check.py Z690PGVEL.xml --board "Z690 PG Velocita"
+                                              the same with a file from the folder _Conf of ASRock's program (Motherboard Utility)
   --board NAME                                the board's name, if the BIOS doesn't have it (many ASRock boards)
   --branch NAME                               a branch of github.com/gameshack/LibreHardwareMonitor instead of LibreHardwareMonitor's master
   --lhm DIR                                   a local checkout of LibreHardwareMonitor instead
@@ -30,6 +32,7 @@ import urllib.request
 import zipfile
 
 import asrock
+import asrock_tool
 import asus
 import bios
 import gigabyte
@@ -56,7 +59,9 @@ def source(folder, branch, name):
 
 
 def read(blob):
-    """(maker's module, board names, {chip: sensors}) of a BIOS file."""
+    """(maker's module, board names, {chip: sensors}) of a BIOS file, or of a board file of ASRock's program."""
+    if b"<SioHwmSetting" in blob:
+        return asrock, [], asrock_tool.read(blob.decode("utf-8-sig", "replace"))
     mods = bios.modules(blob)
     for maker in MAKERS.values():
         chips = {chip: sensors for chip, sensors in maker.read(mods).items() if sensors}
@@ -185,7 +190,7 @@ def check(blob, path, board, rows, models, settings):
 def settings_for(settings, maker, chip, board, model):
     of = getattr(maker, "maker_of", lambda name: maker.MAKER)(board)
     chip = getattr(maker, "chip_of", lambda chip, board: chip)(chip, board)
-    return settings(maker.LABELS.get(chip, chip), of.replace(" ", ""), model or "-")
+    return settings(maker.LABELS.get(chip, chip), of.replace(" ", ""), model or "-", index=int(chip.startswith("second")))
 
 
 def one_file(job):

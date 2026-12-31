@@ -106,7 +106,9 @@ class Settings:
         end = source.find("\n    }", at)
         return end + 6 if end > 0 else len(source)
 
-    def __call__(self, chip, maker, model):
+    def __call__(self, chip, maker, model, index=0):
+        """index is 1 for the second one of two chips with the same ID."""
+        self.index = index
         self.now = {"superIO.Chip": "Chip." + chip, "manufacturer": "Manufacturer." + maker, "model": "Model." + model}
         self.names, self.out = {}, {}
         self.run(self.methods["GetBoardSpecificConfiguration"], {})
@@ -117,6 +119,8 @@ class Settings:
         several of these with &&. Anything else counts as false."""
         if condition == "true":
             return True
+        if condition == "index != 0":
+            return self.index != 0
         if " && " in condition:
             return all(self.true(part) for part in condition.split(" && "))
         if (m := re.match(r"(TryGet\w+)\(", condition)) and m[1] in self.methods:

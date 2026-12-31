@@ -7,8 +7,10 @@ LibreHardwareMonitor (LHM) needs to know for every board what its sensor chip me
 | Gigabyte | 1,012 | in master since [#2718](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2718) |
 | MSI | 640 | branch [msi-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/msi-board-names) |
 | ASUS | 830 | branch [asus-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asus-board-names) |
-| ASRock | 196 | branch [asrock-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asrock-board-names) |
+| ASRock | 403 | branch [asrock-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asrock-board-names) |
 | NZXT | 10 | branch [nzxt-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/nzxt-board-names) |
+
+For 204 more ASRock boards there is no BIOS file at hand. Their names come from ASRock's own program, see [below](#asrocks-own-program).
 
 Some boards go by two names and are counted twice, so the numbers are a little higher than in the pull requests. For Gigabyte, each revision with its own BIOS file counts.
 
@@ -48,20 +50,32 @@ You need Python 3.9 or newer. For ASRock and NZXT also run `pip install capstone
 | `python check.py FILE --board "B660M Pro RS"` | gives the board's name. Many ASRock BIOS files don't have it |
 | `python check.py FILE --lhm DIR` | compares with a local checkout of LHM |
 
+## ASRock's own program
+ASRock Motherboard Utility has a file for each board, with the names and inputs it shows, in its folder `_Conf`. The script reads these files too. The board's name isn't in them, so please give it:
+
+```
+python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-names
+```
+
+- All 204 boards: [inputs/asrock-program.csv](inputs/asrock-program.csv).
+- 206 boards are in both, the program and a BIOS. 1,677 voltages have the same input and factor in both, 28 don't. 426 temperatures are the same, 6 aren't.
+- On 19 boards the program shows more than the BIOS page (for example Vcore and the CPU temperature of the Z790 Riptide WiFi). LHM has these too, and in the tables they are "not in the BIOS".
+- Boards with a second chip of the same kind (Z490 Taichi, the Velocita boards) are complete only in the program: it says which chip a fan is on.
+
 ## Look it up without running anything
-- [inputs/](inputs) has the result for every input of every board, one table per commit of the pull requests.
-- [boards.csv](boards.csv) lists the 2,499 BIOS files with their download links and SHA-256. The makers remove old versions after a while, so some links will stop working.
+- [inputs/](inputs) has the result for every input of every board, one table per commit of the pull requests. ASRock's program has a table of its own.
+- [boards.csv](boards.csv) lists the 2,704 BIOS files with their download links and SHA-256. The makers remove old versions after a while, so some links will stop working.
 
 ## Result for all boards
 | Result | Gigabyte | MSI | ASUS | ASRock | NZXT | Meaning |
 |---|---|---|---|---|---|---|
-| same | 16,850 | 12,510 | 12,777 | 2,857 | 164 | LHM's name and factor are those of the BIOS |
-| supply inside the chip | 2,290 | 3,091 | 2,480 | 519 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
+| same | 16,850 | 12,510 | 12,777 | 5,591 | 168 | LHM's name and factor are those of the BIOS |
+| supply inside the chip | 2,290 | 3,091 | 2,480 | 1,107 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
 | two names for one input | 0 | 47 | 0 | 0 | 0 | the BIOS shows the same input twice, LHM has one of the names or both |
 | not on this chip | 0 | 982 | 2,368 | 0 | 0 | the BIOS reads it from the embedded controller, a DIMM, the CPU, the chipset or a further chip |
-| LHM can't read it | 60 | 0 | 97 | 145 | 19 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
-| not in the BIOS | 3 | 24 | 571 | 1,021 | 73 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed |
-| on purpose | 160 | 7 | 0 | 12 | 0 | the reason is in the table of the board, see also below |
+| LHM can't read it | 60 | 0 | 97 | 166 | 15 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
+| not in the BIOS | 3 | 24 | 571 | 1,852 | 71 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed |
+| on purpose | 160 | 7 | 0 | 2 | 0 | the reason is in the table of the board, see also below |
 | **different, missing** | **0** | **0** | **0** | **0** | **0** | |
 
 "On purpose" are mostly these Gigabyte boards, where the table and other parts of the BIOS disagree:
@@ -83,6 +97,7 @@ You need Python 3.9 or newer. For ASRock and NZXT also run `pip install capstone
 |---|---|
 | [bios.py](bios.py) | takes the BIOS image apart ([lzhuf.py](lzhuf.py) unpacks the older compression) |
 | [gigabyte.py](gigabyte.py), [msi.py](msi.py), [asus.py](asus.py), [asrock.py](asrock.py) | one reader per maker. The top of each file says where that maker's BIOS keeps names, inputs and factors. NZXT's boards have ASRock's BIOS |
+| [asrock_tool.py](asrock_tool.py) | the board files of ASRock's program |
 | [x86.py](x86.py) | follows ASRock's code step by step, against a pretended chip |
 | [lhm.py](lhm.py) | reads LHM's source code: walks through the switches in SuperIOHardware.cs the way the program does |
 | [check.py](check.py) | compares both |
