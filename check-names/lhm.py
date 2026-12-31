@@ -213,6 +213,8 @@ def models(identification):
             for name in waiting:
                 out.setdefault(name, m[1])
             waiting = []
+        elif "return " in line:                                                   # the names of the makers, further up in the file
+            waiting = []
     return out
 
 
