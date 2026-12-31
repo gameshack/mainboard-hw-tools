@@ -174,9 +174,11 @@ def _statements(data, at, end):
 def _always(statements):
     """Whether the condition at the start of statements is always true (True), never (False) or depends on something (None)."""
     stack = []
-    for kind, _, _ in statements:
+    for kind, content, _ in statements:
         if kind in (0x46, 0x47, 0x52, 0x53):                        # true, false, zero, one
             stack.append(kind in (0x46, 0x53))
+        elif 0x42 <= kind <= 0x45:                                  # a number
+            stack.append(any(content))
         elif kind == 0x17 and stack:                                # not
             stack.append(not stack.pop())
         elif kind in (0x15, 0x16) and len(stack) > 1:               # and, or
