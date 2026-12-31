@@ -1,0 +1,176 @@
+# SPDX-License-Identifier: MPL-2.0
+"""The comparison: a made-up BIOS against made-up source code, a BIOS file from the command line to the result, and the tables without a BIOS."""
+import contextlib
+import csv
+import io
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+import support
+
+import bios
+import check
+import gigabyte
+import lhm
+
+MODELS, SETTINGS = lhm.models(support.IDENTIFICATION), lhm.Settings(support.SUPER_IO)
+
+
+def results(image, source=support.SUPER_IO):
+    maker, names, chips = check.read(image)
+    out = {}
+    for chip, sensors in chips.items():
+        shown = check.settings_for(lhm.Settings(source), maker, chip, names[0], lhm.model_of(names, MODELS))
+        out.update({(chip, x.kind, x.input): (x.lhm, x.result) for x in check.compare(maker, chip, sensors, shown, names[0])})
+    return out
+
+
+class ReadABios(unittest.TestCase):
+    def test_sensors(self):
+        maker, names, chips = check.read(support.bios())
+        self.assertEqual((maker, names, list(chips)), (gigabyte, ["EXAMPLE BOARD"], [gigabyte.FIRST, gigabyte.SECOND]))
+        self.assertEqual([(s.kind, s.name, s.input) for s in chips[gigabyte.FIRST]],
+                         [("voltage", "CPU Vcore", 0), ("voltage", "+12V", 2), ("temperature", "CPU", 2), ("temperature", "VRM MOS", 4), ("fan", "CPU_FAN", 0)])
+
+    @unittest.skipUnless(gigabyte.capstone, "needs capstone")
+    def test_factors(self):
+        sensors = tuple((*s[:5], 120) if s[0] == 1 else s for s in support.SENSORS)
+        self.assertEqual([s.factor for s in check.read(support.bios(sensors=sensors))[2][gigabyte.FIRST] if s.kind == "voltage"], [1.0, 1.2])
+
+    def test_nothing_to_read(self):
+        blob = support.volume(support.file("One", b"body"), support.file(None, support.smbios("SOME BOARD"), support.SMBIOS, 0x18))
+        self.assertEqual(check.read(blob), (None, ["SOME BOARD"], {}))
+
+    def test_without_capstone(self):
+        code = "import sys; sys.modules['capstone'] = None; import support, check, gigabyte; print(len(check.read(support.bios())[2][gigabyte.FIRST]))"
+        out = subprocess.run([sys.executable, "-c", code], cwd=os.path.dirname(os.path.abspath(__file__)), capture_output=True, text=True, timeout=60)
+        self.assertEqual(out.stdout.strip(), "5", out.stderr)
+
+
+class Compare(unittest.TestCase):
+    def test_all_right(self):
+        sensors = tuple((*s[:5], 60) if s[0] == 1 else s for s in support.SENSORS)
+        found = results(support.bios(sensors=sensors), support.SUPER_IO.replace('"+12V", 2, 5, 1', '"+12V", 2'))
+        self.assertEqual({v[1] for k, v in found.items() if k != (gigabyte.FIRST, "voltage", 2)}, {"same", "supply inside the chip", "not in the BIOS"})
+        self.assertEqual(found[gigabyte.SECOND, "fan", 1], ("System Fan #5 / Pump", "same"))
+        self.assertEqual(found[gigabyte.FIRST, "fan", 1], ("System Fan #1", "not in the BIOS"))
+
+    @unittest.skipUnless(gigabyte.capstone, "needs capstone")
+    def test_another_factor(self):
+        self.assertEqual(results(support.bios())[gigabyte.FIRST, "voltage", 2], ("+12V", "DIFFERENT FACTOR"))
+
+    def test_wrong_and_missing_names(self):
+        source = support.SUPER_IO.replace('t.Add(new Temperature("CPU", 2));', "").replace('"VRM MOS", 4', '"PCH", 4').replace('"CPU Fan"', '"Fan #1"')
+        found = results(support.bios(), source)
+        self.assertEqual(found[gigabyte.FIRST, "temperature", 2], ("", "MISSING"))
+        self.assertEqual(found[gigabyte.FIRST, "temperature", 4], ("PCH", "DIFFERENT"))
+        self.assertEqual(found[gigabyte.FIRST, "fan", 0], ("Fan #1", "only numbered"))
+
+    def test_a_board_it_does_not_know(self):
+        maker, _, chips = check.read(support.bios())
+        shown = check.settings_for(SETTINGS, maker, gigabyte.FIRST, "NEW BOARD", None)
+        self.assertEqual({x.result for x in check.compare(maker, gigabyte.FIRST, chips[gigabyte.FIRST], shown, "NEW BOARD")}, {"MISSING"})
+
+
+class CommandLine(unittest.TestCase):
+    def run_check(self, *args, image=None, source=support.SUPER_IO):
+        with tempfile.TemporaryDirectory() as d:
+            folder = os.path.join(d, check.FOLDER)
+            os.makedirs(folder)
+            for name, text in (("Identification.cs", support.IDENTIFICATION), ("SuperIOHardware.cs", source)):
+                with open(os.path.join(folder, name), "w", encoding="utf-8-sig") as f:
+                    f.write(text)
+            files = []
+            if image is not None:
+                files = [os.path.join(d, "BOARD.F1")]
+                with open(files[0], "wb") as f:
+                    f.write(image)
+            out = io.StringIO()
+            with mock.patch.object(sys, "argv", ["check.py", *files, "--lhm", d, *args]), contextlib.redirect_stdout(out):
+                code = check.main()
+            return code, out.getvalue()
+
+    def test_a_file(self):
+        good = support.SUPER_IO.replace('"+12V", 2, 5, 1', '"+12V", 2')
+        code, text = self.run_check(image=support.bios(), source=good)
+        self.assertEqual((code, text.count("no differences")), (0, 1), text)
+        self.assertIn("board names in the BIOS: EXAMPLE BOARD", text)
+        code, text = self.run_check(image=support.bios(), source=good.replace('"VRM MOS"', '"PCH"'))
+        self.assertEqual(code, 1)
+        self.assertIn("Result: 1 differences", text)
+
+    def test_a_board_by_name(self):
+        code, text = self.run_check("--board", "NEW BOARD", image=support.bios())
+        self.assertIn("NEW BOARD: not in LibreHardwareMonitor", text)
+
+    def test_files_that_are_no_bios(self):
+        for image in (b"", b"PK\3\4 not a zip", bytes(5000)):
+            code, text = self.run_check(image=image)
+            self.assertEqual(code, 1, text)
+
+    def test_tables(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.write_tables(d, "+12V", "6")
+            code, text = self.run_check("--tables", "--out", d)
+            self.assertEqual((code, text), (0, "Gigabyte:  1 as in the tables, 1 not in LibreHardwareMonitor\n"))
+            code, text = self.run_check("--tables", "--out", d, source=support.SUPER_IO.replace('"+12V", 2', '"+5V", 2'))
+            self.assertEqual(code, 1)
+            self.assertIn("1 wrong or missing names", text)
+            self.assertRegex(text, r"first chip +voltage +2  \+12V +\+12V +now \+5V x 6: DIFFERENT")
+
+    @staticmethod
+    def write_tables(folder, name, factor):
+        os.makedirs(os.path.join(folder, "gigabyte"))
+        with open(os.path.join(folder, "gigabyte", "group.csv"), "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(("Board", "BIOS", "Chip", "Kind", "Input", "Name in the BIOS", "Factor", "Name in LHM", "Factor in LHM", "Result"))
+            for board in ("EXAMPLE BOARD", "UNKNOWN BOARD"):
+                w.writerows(((board, "F1", "first chip", *row) for row in (
+                    ("voltage", 0, "CPU Vcore", 1, "Vcore", 1, "same"), ("voltage", 2, "+12V", 6, name, factor, "same"),
+                    ("voltage", 8, "", "", "CMOS Battery", 1, "supply inside the chip"), ("temperature", 2, "CPU", "", "CPU", "", "same"),
+                    ("temperature", 4, "VRM MOS", "", "VRM MOS", "", "same"), ("fan", 0, "CPU_FAN", "", "CPU Fan", "", "same"),
+                    ("fan", 1, "", "", "System Fan #1", "", "not in the BIOS"), ("fan", "", "SYS_FAN9", "", "", "", "LibreHardwareMonitor doesn't read the third chip"))))
+
+
+class Tables(unittest.TestCase):
+    ROW = {"Kind": "voltage", "Input": "2", "Name in the BIOS": "+12V", "Factor": "6", "Name in LHM": "+12V", "Factor in LHM": "6", "Result": "same, but the BIOS adds 1"}
+
+    def test_the_sensor_of_a_row(self):
+        self.assertEqual(check.sensor_of(self.ROW), bios.Sensor("voltage", "+12V", 2, 6.0, "the BIOS adds 1"))
+        self.assertEqual(check.sensor_of({**self.ROW, "Input": "peci", "Factor": "", "Result": "same"}), bios.Sensor("voltage", "+12V", "peci", None, ""))
+        self.assertEqual(check.sensor_of({**self.ROW, "Input": "", "Result": "in the DIMM"}).note, "in the DIMM")
+
+    def test_what_changed(self):
+        line = check.Line("voltage", 2, "+12V", 6.0, "+12V", 6.0, "same")
+        self.assertEqual(check.changes([self.ROW], [line]), [])
+        other = line._replace(lhm="12 V", result="same, other words")
+        self.assertEqual(check.changes([self.ROW], [other]), [(other, "+12V")])
+        extra = check.Line("fan", 5, "", None, "Fan", None, "not in the BIOS")
+        self.assertEqual(check.changes([self.ROW], [line, extra]), [(extra, "")])
+        gone, = check.changes([self.ROW], [])
+        self.assertEqual((gone[0].result, gone[1]), ("no longer there", "+12V"))
+
+    def test_right_names_in_other_words_are_no_error(self):
+        found = {("MSI", "A"): [("chip", check.Line("fan", 0, "CPU", None, "Cpu", None, "same, other words"), "CPU Fan")], ("MSI", "B"): None, ("ASUS", "C"): []}
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertTrue(check.show_tables(found))
+        self.assertEqual(out.getvalue(), "MSI:       1 other names than in the tables, but right, 1 not in LibreHardwareMonitor\nASUS:      1 as in the tables\n")
+
+
+class Names(unittest.TestCase):
+    def test_boards_by_the_name_of_the_file(self):
+        rows = [{"File": "Z690 Extreme(9.04)ROM.zip", "Board": "Z690 Extreme"}, {"File": "Z690 Extreme WiFi(1.0)ROM.zip", "Board": "Other"}, {"File": "7E40v1AB.zip", "Board": "Third"}]
+        self.assertEqual(check.names_by_file("some/folder/z690 extreme(12.01)ROM.zip", rows), ["Z690 Extreme"])
+        self.assertEqual(check.names_by_file("7E40v1AB.zip", rows), ["Third"])
+
+    def test_numbers(self):
+        self.assertEqual([check.number(x) for x in (None, 1.0, 1.6490, 12.5, 0.0)], ["", "1", "1.649", "12.5", "0"])
+
+
+if __name__ == "__main__":
+    unittest.main()

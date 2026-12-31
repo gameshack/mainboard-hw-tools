@@ -8,6 +8,7 @@
   python check.py --random 3                  the same for three boards by chance (--maker MSI: only of this maker)
   python check.py Z690PGVEL.xml --board "Z690 PG Velocita"
                                               the same with a file from the folder _Conf of ASRock's program (Motherboard Utility)
+  python check.py --tables                    compares the tables in inputs/ with LibreHardwareMonitor's source code: all boards, no BIOS needed
   --board NAME                                the board's name, if the BIOS doesn't have it (many ASRock boards)
   --branch NAME                               a branch of github.com/gameshack/LibreHardwareMonitor instead of LibreHardwareMonitor's master
   --lhm DIR                                   a local checkout of LibreHardwareMonitor instead
@@ -21,6 +22,7 @@ import argparse
 import collections
 import concurrent.futures
 import csv
+import glob
 import hashlib
 import lzma
 import os
@@ -241,6 +243,76 @@ def everything(rows, folder, models, settings, out, workers):
     return counts, bad
 
 
+def published(folder):
+    """{(maker, board, BIOS, chip): rows} of the tables in inputs/."""
+    out = collections.defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(folder, "*", "*.csv"))) + sorted(glob.glob(os.path.join(folder, "*-program.csv"))):
+        word = os.path.basename(path)[:-len("-program.csv")] if path.endswith("-program.csv") else os.path.basename(os.path.dirname(path))
+        maker = next(m for m in MAKERS if m.lower() == word)
+        with open(path, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                r.setdefault("Name in the BIOS", r.get("Name in the program"))
+                out[maker, r["Board"], r.get("BIOS") or "program", r["Chip"]].append(r)
+    return out
+
+
+def sensor_of(row):
+    """The BIOS's side of a row in inputs/, as the maker's module reads it from the BIOS."""
+    place = row["Input"]
+    note = row["Result"] if not place else (re.findall(", but (.*)", row["Result"]) or [""])[0]
+    return bios.Sensor(row["Kind"], row["Name in the BIOS"], int(place) if place.isdigit() else place or None, float(row["Factor"]) if row["Factor"] else None, note)
+
+
+def changes(rows, lines):
+    """[(Line, name in the table)] where LibreHardwareMonitor shows something else than the table says."""
+    def key(kind, place, name):
+        return kind, "" if place is None else str(place), name
+    before = {key(r["Kind"], r["Input"], r["Name in the BIOS"]): (r["Name in LHM"], r["Factor in LHM"]) for r in rows}
+    out, seen = [], set()
+    for x in lines:
+        seen.add(key(x.kind, x.input, x.bios))
+        was = before.get(key(x.kind, x.input, x.bios), ("", ""))
+        if was != (x.lhm, number(x.lhm_factor)):
+            out.append((x, was[0]))
+    return out + [(Line(kind, place, name, None, "", None, "no longer there"), before[kind, place, name][0]) for kind, place, name in before if (kind, place, name) not in seen]
+
+
+def wrong(line):
+    return line.result.isupper() or line.result == "only numbered"
+
+
+def by_tables(tables, models, settings):
+    """{(maker, board): [(chip, Line, name in the table)]} with what is different; None if LibreHardwareMonitor doesn't know the board."""
+    out = {}
+    for (key, board, _, chip), rows in tables.items():
+        maker, model = MAKERS[key], lhm.model_of([board], models)
+        if not model:
+            out[key, board] = None
+            continue
+        sensors = [sensor_of(r) for r in rows if r["Name in the BIOS"] or not r["Input"]]
+        found = out.setdefault((key, board), [])
+        found += [(chip, *x) for x in changes(rows, compare(maker, chip, sensors, settings_for(settings, maker, chip, board, model), board)) if (chip, *x) not in found]
+    return out
+
+
+def show_tables(found, most=20):
+    """Prints the result of by_tables. True if no board has a wrong or missing name."""
+    count = collections.Counter()
+    for (maker, board), lines in found.items():
+        count[maker, "not in LibreHardwareMonitor" if lines is None else "wrong or missing names" if any(wrong(x) for _, x, _ in lines) else
+              "other names than in the tables, but right" if lines else "as in the tables"] += 1
+    for maker in dict.fromkeys(m for m, _ in count):
+        print(f"{maker + ':':10} " + ", ".join(f"{n} {what}" for (m, what), n in count.items() if m == maker))
+    bad = {k: [x for x in v if wrong(x[1])] for k, v in found.items() if v and any(wrong(x) for _, x, _ in v)}
+    for (maker, board), lines in list(bad.items())[:most]:
+        print(f"\n{maker} {board}")
+        for chip, x, was in lines:
+            print(f"  {chip:12} {x.kind:12}{'' if x.input is None else x.input:>12}  {x.bios:28.28} {was or '-':24.24} now {x.lhm or 'nothing'}{' x ' + number(x.lhm_factor) if x.lhm_factor else ''}: {x.result}")
+    if len(bad) > most:
+        print(f"\nand {len(bad) - most} more boards")
+    return not bad
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("what", nargs="*", metavar="FILE or BOARD")
@@ -249,13 +321,14 @@ def main():
     p.add_argument("--board", metavar="NAME", action="append")
     p.add_argument("--branch", metavar="NAME")
     p.add_argument("--lhm", metavar="DIR")
+    p.add_argument("--tables", action="store_true")
     p.add_argument("--folder", help=argparse.SUPPRESS)
     p.add_argument("--out", default=os.path.join(HERE, "inputs"), help=argparse.SUPPRESS)
     p.add_argument("--jobs", type=int, default=os.cpu_count(), help=argparse.SUPPRESS)
     a = p.parse_args()
     with open(os.path.join(HERE, "boards.csv"), encoding="utf-8", newline="") as f:
         boards = [r for r in csv.DictReader(f) if not a.maker or r["Maker"] == a.maker]
-    if not (a.what or a.random or a.folder):
+    if not (a.what or a.random or a.folder or a.tables):
         p.print_help()
         return 2
     files = [w for w in a.what if os.path.isfile(w)]
@@ -267,6 +340,9 @@ def main():
             sys.exit(f"{wanted} is neither a file nor a name in boards.csv." + (f" Similar names: {', '.join(close[:20])}" if close else ""))
         rows += found
     models, settings = lhm.models(source(a.lhm, a.branch, "Identification.cs")), lhm.Settings(source(a.lhm, a.branch, "SuperIOHardware.cs"))
+    if a.tables:
+        tables = {k: v for k, v in published(a.out).items() if not a.maker or k[0] == a.maker}
+        return 0 if show_tables(by_tables(tables, models, settings)) else 1
     if a.folder:
         counts, bad = everything(boards, a.folder, models, settings, a.out, a.jobs)
         print(*(f"{v:6} {k[0]}: {k[1]}" for k, v in sorted(counts.items(), key=lambda x: (x[0][0], -x[1]))), f"{len(bad)} to look at", *bad[:60], sep="\n")

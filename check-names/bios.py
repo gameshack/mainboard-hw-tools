@@ -68,7 +68,7 @@ def _volumes(data, out):
     at = 0
     while (sig := data.find(b"_FVH", at)) >= 0:
         base, at = sig - 0x28, sig + 4
-        if base < 0:
+        if base < 0 or base + 0x48 > len(data):
             continue
         size, head, ext = struct.unpack_from("<Q", data, base + 0x20)[0], *struct.unpack_from("<H2xH", data, base + 0x30)
         if not 0x48 <= head <= size or base + size > len(data):

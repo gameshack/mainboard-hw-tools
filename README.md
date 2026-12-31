@@ -10,6 +10,7 @@ Small tools around the hardware monitoring of mainboards: which chip is on the b
 - Every tool has its own folder, and its README says whether it only reads files or also accesses a chip.
 - There are no BIOS files or other software of the makers in here, only download links and checksums.
 - Not affiliated with LibreHardwareMonitor or any of the makers.
+- `python -m unittest discover -s tests` runs the tests. They use a small made-up BIOS and need no download.
 
 If a board is wrong or missing, please open an issue with the board's name. A reading from the board itself (a screenshot of the BIOS's monitor page or a LibreHardwareMonitor report) beats everything these tools can find out.
 

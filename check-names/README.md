@@ -51,6 +51,7 @@ You need Python 3.9 or newer. For ASRock, NZXT, Sapphire and Maxsun also run `pi
 | `python check.py FILE` | compares with LHM as it is today. For a board that LHM doesn't know, it shows what LHM displays now |
 | `python check.py FILE --board "B660M Pro RS"` | gives the board's name. Many ASRock BIOS files don't have it |
 | `python check.py FILE --lhm DIR` | compares with a local checkout of LHM |
+| `python check.py --tables --lhm DIR` | compares the tables in [inputs/](inputs) with that checkout: all boards in a second, without any BIOS file. Useful after a change in SuperIOHardware.cs. Without `--lhm` it takes LHM's master |
 
 ## ASRock's own program
 ASRock Motherboard Utility has a file for each board, with the names and inputs it shows, in its folder `_Conf`. The script reads these files too. The board's name isn't in them, so please give it:
