@@ -5,6 +5,8 @@ There is no table with the inputs. The page "H/W Monitor" in Setup is filled by 
 - one long function reads all inputs and hands each value to a display routine: value in rcx, kind in dl (1 voltage, 3 fan, 4 temperature, older
   boards 2), number of the text in r8, decimals in r9
 - one small function per sensor. A list has their addresses, and right behind it are 24 bytes per sensor with text (2), kind (2), decimals (8)
+On many boards with a B250, H270, Z270 or X299 chipset the fans are in two tables: 54 bytes per fan, with the two registers of its speed (bank 4) at
+byte 34, and the numbers of the texts in the same order.
 
 This file follows that code (x86.py) against a pretended chip that answers 40 to everything, then 100. The registers read before a value is shown
 are the input, and the two values give the factor. The names are the ones on the page.
@@ -23,6 +25,7 @@ SERVER = "https://download.asrock.com/BIOS/"
 SETUP = "899407d7"
 RECORD, LOADED = 0x10000000, 0x60000000                             # made-up addresses: where a sensor's function puts its value, what pointers in the module point to
 KINDS = {1: "voltage", 3: "fan", 4: "temperature"}
+FAN_ROW = 0x36                                                      # see fan_tables
 SUPPLIES = {chip: {2: "AVCC", 3: "+3.3V", 7: "+3V Standby", 8: "CMOS Battery"} for chip in ("NCT679x", "NCT6776F")}
 BUILT_IN = {"NCT6683D": {0: 12, 1: 5, 4: 2}, "NCT6686D": {0: 12, 1: 5, 4: 2}}           # LibreHardwareMonitor multiplies these inputs in Nct677X.cs
 # the names of the chips in LibreHardwareMonitor. NCT679x: one of those that share their settings in SuperIOHardware.cs
@@ -288,6 +291,27 @@ def place_668x(kind, registers):
     return (last - 0x120 >> 1, "") if 0x120 <= last <= 0x130 else (None, f"LibreHardwareMonitor doesn't read register {last:03X}")
 
 
+def fan_tables(setup, words):
+    """The fans of a page with two tables. [(kind, text, registers, slope, offset)]"""
+    best = []
+    for hit in re.finditer(rb"[\xc0\xc2\xc4\xc6\xc8\xca\xcc\xce](?=[\xc1\xc3\xc5\xc7\xc9\xcb\xcd\xcf])", setup):
+        at, found = hit.start(), []
+        while at + 1 < len(setup) and setup[at] & 0xF1 == 0xC0 and setup[at + 1] == setup[at] + 1 and setup[at] not in found:
+            found.append(setup[at])
+            at += FAN_ROW
+        if len(found) > max(2, len(best)):
+            best = found
+    fans = {number for number, text in words.items() if re.search("(?i)(fan|pump).* speed$", text)}
+    first = re.compile(b"|".join(re.escape(struct.pack("<H", number)) for number in sorted(fans)) or b"(?!)", re.S)
+    lists = []
+    for hit in first.finditer(setup) if best else ():
+        numbers = struct.unpack_from(f"<{len(best)}H", setup, hit.start()) if hit.start() + 2 * len(best) <= len(setup) else ()
+        if numbers and fans.issuperset(numbers) and len(set(numbers)) == len(numbers):
+            lists.append(numbers)
+    return [(3, number, (0x400 | low, 0x401 | low), 0, 0) for number, low in zip(lists[0], best)] if len(set(lists)) == 1 else []
+
+
+
 def read(mods):
     """{chip: [Sensor]}"""
     setup = max((m.body for m in mods if m.guid.hex.startswith(SETUP) and m.body[:2] == b"MZ"), key=len, default=b"")
@@ -297,6 +321,8 @@ def read(mods):
     words = {number: text for number, (text, _) in page.items()}
     rows = long_function(setup, words)
     rows += [r for r in small_functions(setup, words) if r[1] not in {x[1] for x in rows}]
+    if not any(kind == 3 for kind, *_ in rows):
+        rows += fan_tables(setup, words)
     selected = selections(mods)
     intel = not any(m.name.startswith("Amd") for m in mods)
     second = "NCT6686D" if any(m.name.startswith("NCT6686D") for m in mods) else "NCT6683D"

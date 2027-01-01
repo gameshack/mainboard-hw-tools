@@ -72,12 +72,12 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 ## Result for all boards
 | Result | Gigabyte | MSI | ASUS | ASRock | NZXT | Sapphire | Maxsun | Meaning |
 |---|---|---|---|---|---|---|---|---|
-| same | 16,850 | 12,510 | 12,777 | 5,591 | 168 | 415 | 277 | LHM's name and factor are those of the BIOS |
+| same | 16,850 | 12,510 | 12,777 | 5,666 | 168 | 415 | 277 | LHM's name and factor are those of the BIOS |
 | supply inside the chip | 2,290 | 3,091 | 2,480 | 1,107 | 24 | 74 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
 | two names for one input | 0 | 47 | 0 | 0 | 0 | 1 | 0 | the BIOS shows the same input twice, LHM has one of the names or both |
 | not on this chip | 0 | 982 | 2,368 | 0 | 0 | 0 | 0 | the BIOS reads it from the embedded controller, a DIMM, the CPU, the chipset or a further chip |
 | LHM can't read it | 60 | 0 | 97 | 166 | 15 | 21 | 11 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
-| not in the BIOS | 3 | 24 | 571 | 1,852 | 71 | 2 | 7 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed. On Maxsun boards it is the CPU's own temperature, which LHM shows on every board with this chip |
+| not in the BIOS | 3 | 24 | 571 | 1,927 | 71 | 2 | 7 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed. On Maxsun boards it is the CPU's own temperature, which LHM shows on every board with this chip |
 | on purpose | 160 | 7 | 0 | 2 | 0 | 0 | 0 | the reason is in the table of the board, see also below |
 | **different, missing** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | |
 

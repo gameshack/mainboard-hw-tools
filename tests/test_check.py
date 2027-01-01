@@ -4,6 +4,7 @@ import contextlib
 import csv
 import io
 import os
+import struct
 import subprocess
 import sys
 import tempfile
@@ -13,6 +14,7 @@ from unittest import mock
 
 import support
 
+import asrock
 import bios
 import check
 import gigabyte
@@ -234,6 +236,26 @@ class Names(unittest.TestCase):
 
     def test_numbers(self):
         self.assertEqual([check.number(x) for x in (None, 1.0, 1.6490, 12.5, 0.0)], ["", "1", "1.649", "12.5", "0"])
+
+
+class AsrockFanTables(unittest.TestCase):
+    WORDS = {140: "CPU Fan 1 Speed", 142: "CPU Optional Fan Speed", 144: "Chassis Fan 1 Speed", 146: "Chassis Fan 2 Speed", 9: "CPU Temperature"}
+
+    @staticmethod
+    def setup(inputs, texts):
+        rows = b"".join((bytes(0x22) + bytes([0xC0 + 2 * n, 0xC1 + 2 * n])).ljust(asrock.FAN_ROW, b"\0") for n in inputs)
+        return support.pe([(support.CODE, 0x1000, bytes(64)), (support.DATA, 0x2000, rows + bytes(8) + b"".join(struct.pack("<H", n) for n in texts) + bytes(8))])
+
+    def test_rows_and_texts(self):
+        found = asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 146)), self.WORDS)
+        self.assertEqual([(self.WORDS[text], asrock.place_679x("fan", "", registers, {}, True)[0]) for _, text, registers, *_ in found],
+                         [("CPU Fan 1 Speed", 1), ("CPU Optional Fan Speed", 2), ("Chassis Fan 1 Speed", 4), ("Chassis Fan 2 Speed", 3)])
+
+    def test_nothing_certain(self):
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 9)), self.WORDS), [])          # one text isn't a fan's
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2), (140, 142)), self.WORDS), [])                         # two rows can be chance
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4), (140, 142, 144, 0, 142, 140, 144)), self.WORDS), [])          # two lists
+        self.assertEqual(asrock.fan_tables(b"", {}), [])
 
 
 if __name__ == "__main__":
