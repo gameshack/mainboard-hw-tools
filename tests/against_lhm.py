@@ -19,7 +19,7 @@ COMMITS = {
     "ASUS": ("gameshack", "a92441684ac5a7bc31cca03d13eeaa90b298064d"),
     "ASRock": ("gameshack", "1946aa3658d2738fa012342ee0d24fff9c2ed5e7"),
     "NZXT": ("gameshack", "53159ddfd33ebf6fa7dec146070d242041bc4627"),
-    "Sapphire": ("LibreHardwareMonitor", "aec4e92ed21fdf98fcb9f58c47d4c97d053f4cd2"),
+    "Sapphire": ("gameshack", "a8b85b64b071f9aa295d63326c17a17ab84d5833"),
     "Maxsun": ("gameshack", "dbf870389afbbc4e2cf3f576d693078e095fe9c1"),
 }
 

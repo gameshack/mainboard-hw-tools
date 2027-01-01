@@ -9,7 +9,7 @@ LibreHardwareMonitor (LHM) needs to know for every board what its sensor chip me
 | ASUS | 830 | branch [asus-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asus-board-names) |
 | ASRock | 403 | branch [asrock-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asrock-board-names) |
 | NZXT | 10 | branch [nzxt-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/nzxt-board-names) |
-| Sapphire | 21 | in master since [#2753](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2753) |
+| Sapphire | 26 | 21 of them in master since [#2753](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2753). Corrected fan names and five more boards: branch [sapphire-fans](https://github.com/gameshack/LibreHardwareMonitor/tree/sapphire-fans) |
 | Maxsun | 17 | branch [maxsun-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/maxsun-board-names) |
 
 For 204 more ASRock boards there is no BIOS file at hand. Their names come from ASRock's own program, see [below](#asrocks-own-program).
@@ -67,16 +67,16 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 
 ## Look it up without running anything
 - [inputs/](inputs) has the result for every input of every board, one table per commit of the pull requests. ASRock's program has a table of its own.
-- [boards.csv](boards.csv) lists the 2,743 BIOS files with their download links and SHA-256. The makers remove old versions after a while, so some links will stop working. Maxsun's server refuses scripts, and the one with the BIOS of Sapphire's NITRO+ B650I WIFI asks them to stay away. Please open those links in a browser.
+- [boards.csv](boards.csv) lists the 2,748 BIOS files with their download links and SHA-256. The makers remove old versions after a while, so some links will stop working. Maxsun's server refuses scripts, and the one with the BIOS of Sapphire's NITRO+ B650I WIFI asks them to stay away. Please open those links in a browser.
 
 ## Result for all boards
 | Result | Gigabyte | MSI | ASUS | ASRock | NZXT | Sapphire | Maxsun | Meaning |
 |---|---|---|---|---|---|---|---|---|
-| same | 16,850 | 12,510 | 12,777 | 5,591 | 168 | 320 | 277 | LHM's name and factor are those of the BIOS |
-| supply inside the chip | 2,290 | 3,091 | 2,480 | 1,107 | 24 | 60 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
-| two names for one input | 0 | 47 | 0 | 0 | 0 | 0 | 0 | the BIOS shows the same input twice, LHM has one of the names or both |
+| same | 16,850 | 12,510 | 12,777 | 5,591 | 168 | 415 | 277 | LHM's name and factor are those of the BIOS |
+| supply inside the chip | 2,290 | 3,091 | 2,480 | 1,107 | 24 | 74 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
+| two names for one input | 0 | 47 | 0 | 0 | 0 | 1 | 0 | the BIOS shows the same input twice, LHM has one of the names or both |
 | not on this chip | 0 | 982 | 2,368 | 0 | 0 | 0 | 0 | the BIOS reads it from the embedded controller, a DIMM, the CPU, the chipset or a further chip |
-| LHM can't read it | 60 | 0 | 97 | 166 | 15 | 20 | 11 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
+| LHM can't read it | 60 | 0 | 97 | 166 | 15 | 21 | 11 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
 | not in the BIOS | 3 | 24 | 571 | 1,852 | 71 | 2 | 7 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed. On Maxsun boards it is the CPU's own temperature, which LHM shows on every board with this chip |
 | on purpose | 160 | 7 | 0 | 2 | 0 | 0 | 0 | the reason is in the table of the board, see also below |
 | **different, missing** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | |
@@ -94,7 +94,9 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 **Not covered here:**
 - 101 older ASUS boards (100 to 300 series, X299, X399). Their BIOS has no table, and the code behind the monitor page needs a larger emulator than this script has.
 - Maxsun's other boards. There is no file at hand, because the server refuses scripts. `check.py FILE` may still work for them.
-- Sapphire's boards with another chip than the NCT5583D: NITRO+ X870EA PhantomLink (and PE), PULSE B550M, A520M-E, B450M-E and NITRO+ B550I. Some of their BIOS pages contradict themselves. The NITRO+ B650I WIFI, which also has another chip, is covered: in the tables it is 7D771, the name in its BIOS.
+- Sapphire's B450M-E. The text page of its BIOS still has the names of another board. The graphical page has the same inputs as the A520M-E, but it is too different from the newer ones for this script.
+
+**Sapphire:** the BIOS has a text page and a graphical page, and on the AM5 boards they disagree about the fans. The script uses the graphical page, because the fan settings agree with it and because it fits the headers on the boards. [sapphire.py](sapphire.py) has the details. Two boards report other names than on the box: 7D771 is the NITRO+ B650I WIFI, 7D752 the NITRO+ B550I.
 
 **What this can't show:** that a header or a voltage is really wired as the BIOS says. Only a reading on the board does.
 

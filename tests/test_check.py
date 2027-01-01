@@ -18,6 +18,7 @@ import check
 import gigabyte
 import lhm
 import sapphire
+import x86
 
 MODELS, SETTINGS = lhm.models(support.IDENTIFICATION), lhm.Settings(support.SUPER_IO)
 
@@ -159,6 +160,44 @@ class Trixx(unittest.TestCase):
         self.assertEqual(self.outputs(b""), [])
         self.assertEqual(self.outputs(b"\x41\x83\x3a\x01\x75\x7f"), [])                       # jumps out of the module
         self.assertEqual(self.outputs(b"\x41\x83\x3a\x01\x75\x04\x90\x90\xb0\x01"), [])       # another register
+
+
+@unittest.skipUnless(x86.capstone, "needs capstone")
+class GraphicalPage(unittest.TestCase):
+    """Sapphire's graphical page: two functions that get the number of a fan or a voltage, and one that reads the register in dl."""
+    # mov cl,dl; index 4E, bank 4; index cl; in al; movzx eax,al; ret
+    READ = "8aca 66ba250a b04e ee 66ffc2 b004 ee 66ffca 8ac1 ee 66ffc2 ec 0fb6c0 c3"
+    # push rbp; mov rbp,rsp; sub rsp,20h; cmp rcx,5; jne +2; xor eax,eax; lea edx,[rcx*2+C0h]; call READ; add rsp,20h; pop rbp; ret
+    FAN = "55 488bec 4883ec20 4883f905 7502 33c0 8d144dc0000000 e8{} 4883c420 5d c3"
+    # cmp rbx,9; ja, je: to the next instruction; lea edx,[rbx+80h]; call READ; shl eax,4; split into volts and millivolts; call (writes the number)
+    VOLTAGE = "4883fb09 0f8700000000 0f8400000000 8d9380000000 e8{} c1e004 33d2 b9e8030000 f7f1 448bc2 8bd0 e8{} c3"
+
+    def page(self):
+        code, calls = bytearray(0x300), ((0x100, self.FAN), (0x200, self.VOLTAGE))
+        read = bytes.fromhex(self.READ)
+        code[:len(read)] = read
+        for start, text in calls:
+            while "{}" in text:
+                end = start + len(bytes.fromhex(text[:text.index("{}")])) + 4
+                text = text.replace("{}", (-end).to_bytes(4, "little", signed=True).hex(), 1)
+            part = bytes.fromhex(text)
+            code[start:start + len(part)] = part
+        return support.pe([(support.CODE, 0x1000, bytes(code))])
+
+    def test_fans_and_voltages(self):
+        found = sapphire.graphical([types.SimpleNamespace(name="AMITSE", body=self.page()), types.SimpleNamespace(name="Setup", body=b"MZ")])
+        self.assertEqual([(s.name, s.input) for s in found if s.kind == "fan"], [("CPU_FAN", 0), ("AIO_PUMP", 1), ("CHA_FAN1", 2), ("CHA_FAN2", 3), ("CHA_FAN3", 4)])
+        self.assertEqual([(s.name, s.input, s.factor) for s in found if s.kind == "voltage"],
+                         [("+12V", 1, 2), ("+5V", 2, 2), ("Memory Voltage", 4, 2), ("+3.3V", 5, 2), ("CPU Vcore", 9, 2)])
+
+    def test_no_such_page(self):
+        self.assertEqual(sapphire.graphical([types.SimpleNamespace(name="AMITSE", body=support.pe([(support.CODE, 0x1000, bytes(64))]))]), [])
+
+    def test_outputs_in_setup(self):
+        # mov r12b,1; mov r13d,2; then several times each: mov al,4Eh; out dx,al; in al,dx; and al,F0h; or al,r12b (r13b); out dx,al
+        code = lambda times: bytes.fromhex("cccc 41b401 41bd02000000" + "b04e ee ec 24f0 410ac4 ee" * times + "b04e ee ec 24f0 410ac5 ee" * times)
+        self.assertEqual(sapphire.setup_outputs(code(30)), [0, 1])
+        self.assertEqual(sapphire.setup_outputs(code(2)), [])                                  # a few accesses are the monitor page, not the fan settings
 
 
 class Tables(unittest.TestCase):

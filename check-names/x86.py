@@ -39,14 +39,19 @@ def sections(body):
     return [struct.unpack_from("<4I", body, first + 40 * i + 8) for i in range(count)]
 
 
+def decoder(bits):
+    """Turns bytes into instructions."""
+    if not capstone:
+        raise SystemExit("Following the code of this BIOS needs capstone: python -m pip install capstone")
+    return capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_64 if bits == 64 else capstone.CS_MODE_32)
+
+
 class Machine:
     """chip(register) gives the byte that the pretended chip has there. For an NCT679x the register is bank << 8 | index, for an NCT668x
     SECOND_CHIP | page << 8 | index. reads collects the registers the program asked for."""
     def __init__(self, body, chip):
-        if not capstone:
-            raise SystemExit("Following the code of this BIOS needs capstone: python -m pip install capstone")
         self.body, self.chip, self.sections = body, chip, sections(body)
-        self.decoder = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_64)
+        self.decoder = decoder(64)
         self.decoder.detail = True
         self.known, self.clock, self.timer = {}, 0, 0
         self.reset()
@@ -135,6 +140,10 @@ class Machine:
         """Follows a function and the functions it calls until it returns."""
         self.reset()
         self.registers[2] = argument
+        self.run(address, limit)
+
+    def run(self, address, limit=3000):
+        """The same with the registers and the memory as they are."""
         back = []
         for _ in range(limit):
             i = self.instruction(address)
