@@ -1,4 +1,26 @@
 Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+7D771,D910G064,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+7D771,D910G064,NCT679x,voltage,1,+12V,12,+12V,12,same
+7D771,D910G064,NCT679x,voltage,2,+3.3VSB,2,+3.3V Standby,2,same
+7D771,D910G064,NCT679x,voltage,3,VCC3V,2,+3.3V,2,same
+7D771,D910G064,NCT679x,voltage,4,+5V,5.021,+5V,5,same
+7D771,D910G064,NCT679x,voltage,5,B650 Voltage,1,Chipset,1,same
+7D771,D910G064,NCT679x,voltage,6,CPU SoC Voltage,1,CPU SoC,1,same
+7D771,D910G064,NCT679x,voltage,7,VSB3V,2,+3V Standby,2,same
+7D771,D910G064,NCT679x,voltage,8,VBAT,2,CMOS Battery,2,same
+7D771,D910G064,NCT679x,voltage,9,+1.8V,2,+1.8V,2,same
+7D771,D910G064,NCT679x,voltage,12,CPU VDDIO MEM Voltage,1,CPU VDDIO Memory,1,same
+7D771,D910G064,NCT679x,voltage,13,+5VSB,5.021,+5V Standby,5,same
+7D771,D910G064,NCT679x,voltage,14,CPU MISC Voltage,1,CPU Misc,1,same
+7D771,D910G064,NCT679x,temperature,1,CPU Package 1,,CPU Package #1,,same
+7D771,D910G064,NCT679x,temperature,2,System,,System,,same
+7D771,D910G064,NCT679x,temperature,4,CPU Package 2,,CPU Package #2,,same
+7D771,D910G064,NCT679x,temperature,9,CPU,,CPU,,same
+7D771,D910G064,NCT679x,temperature,24,VREG,,VRM,,same
+7D771,D910G064,NCT679x,fan,0,SYSFAN,,System Fan,,same
+7D771,D910G064,NCT679x,fan,1,CPUFAN,,CPU Fan,,same
+7D771,D910G064,NCT679x,control,0,SYSFAN,,System Fan,,same
+7D771,D910G064,NCT679x,control,1,CPUFAN,,CPU Fan,,same
 SAPPHIRE B650M E,AM50D301R28,NCT5583D,voltage,0,CPU Vcore,1,Vcore,1,same
 SAPPHIRE B650M E,AM50D301R28,NCT5583D,voltage,1,+5V,5,+5V,5,same
 SAPPHIRE B650M E,AM50D301R28,NCT5583D,voltage,2,,,AVCC,2,supply inside the chip

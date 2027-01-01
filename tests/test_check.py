@@ -7,6 +7,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from unittest import mock
 
@@ -16,6 +17,7 @@ import bios
 import check
 import gigabyte
 import lhm
+import sapphire
 
 MODELS, SETTINGS = lhm.models(support.IDENTIFICATION), lhm.Settings(support.SUPER_IO)
 
@@ -107,6 +109,12 @@ class CommandLine(unittest.TestCase):
         code, text = self.run_check("--board", "NEW BOARD", image=support.bios())
         self.assertIn("NEW BOARD: not in LibreHardwareMonitor", text)
 
+    def test_a_board_whose_bios_only_a_browser_can_get(self):
+        with mock.patch.object(check, "get", side_effect=AssertionError("must not download")):
+            code, text = self.run_check("7D771")
+        self.assertEqual(code, 1)
+        self.assertIn("Please open the link in a browser", text)
+
     def test_files_that_are_no_bios(self):
         for image in (b"", b"PK\3\4 not a zip", bytes(5000)):
             code, text = self.run_check(image=image)
@@ -134,6 +142,23 @@ class CommandLine(unittest.TestCase):
                     ("voltage", 8, "", "", "CMOS Battery", 1, "supply inside the chip"), ("temperature", 2, "CPU", "", "CPU", "", "same"),
                     ("temperature", 4, "VRM MOS", "", "VRM MOS", "", "same"), ("fan", 0, "CPU_FAN", "", "CPU Fan", "", "same"),
                     ("fan", 1, "", "", "System Fan #1", "", "not in the BIOS"), ("fan", "", "SYS_FAN9", "", "", "", "LibreHardwareMonitor doesn't read the third chip"))))
+
+
+class Trixx(unittest.TestCase):
+    """The fan outputs of Sapphire's NITRO+ B650I WIFI."""
+    def outputs(self, code):
+        return sapphire.trixx_outputs([types.SimpleNamespace(name="TrixxMSmm", body=code)])
+
+    def test_outputs(self):
+        part = lambda fan, bank: b"\x41\x83\x3a" + bytes([fan]) + b"\x75\x06" + b"\x90" * 4 + b"\xb1" + bytes([bank])
+        far = b"\x41\x83\x3a\x03\x0f\x85\xc8\0\0\0" + b"\x90" * 198 + b"\xb1\x08"
+        self.assertEqual(self.outputs(part(1, 1) + part(2, 2)), [0, 1])
+        self.assertEqual(self.outputs(part(1, 1) + far), [0, 3])
+
+    def test_something_else(self):
+        self.assertEqual(self.outputs(b""), [])
+        self.assertEqual(self.outputs(b"\x41\x83\x3a\x01\x75\x7f"), [])                       # jumps out of the module
+        self.assertEqual(self.outputs(b"\x41\x83\x3a\x01\x75\x04\x90\x90\xb0\x01"), [])       # another register
 
 
 class Tables(unittest.TestCase):

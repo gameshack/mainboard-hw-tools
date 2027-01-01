@@ -354,8 +354,8 @@ def main():
             good &= check(f.read(), path, a.board, boards, models, settings)
     for row in rows:
         print(f"\n{row['Board']}, BIOS {row['BIOS']}: {row['Link']}")
-        if getattr(MAKERS[row["Maker"]], "BY_HAND", False):
-            print("  this maker's server refuses scripts. Please open the link in a browser, then: python check.py FILE")
+        if row["Link"].startswith(getattr(MAKERS[row["Maker"]], "BY_HAND", ())):
+            print("  this server doesn't allow scripts. Please open the link in a browser, then: python check.py FILE")
             good = False
             continue
         try:

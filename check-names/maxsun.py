@@ -19,7 +19,7 @@ import maxsun_ui
 from bios import Sensor, lines, texts
 
 MAKER = "Maxsun"
-BY_HAND = True                                                      # the server refuses scripts, so check.py only shows the links
+BY_HAND = "https://download.maxsun.com.cn:8443/"                     # this server refuses scripts
 SETUPS = {"IT8613PEIINIT": "IT8613E", "IT8625PEIINIT": "IT8625E", "NCT5584DPEIINIT": "NCT5584D", "NCT5585DPEIINIT": "NCT5585D"}
 STEP = {"IT8613E": 11, "IT8625E": 11, "NCT5584D": 8, "NCT5585D": 8}  # mV
 SUPPLIES = {"IT8613E": {7: "+3V Standby", 8: "CMOS Battery", 9: "+3.3V"},

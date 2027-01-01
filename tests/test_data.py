@@ -12,7 +12,7 @@ import support
 import check
 
 SERVERS = {"Gigabyte": "https://mb.download.gigabyte.com/FileList/BIOS/", "ASRock": "https://download.asrock.com/", "ASUS": "https://dlcdnets.asus.com/", "MSI": "https://download.msi.com/bos_exe/mb/",
-           "NZXT": "https://cdn-g.nzxt.com/", "Sapphire": "https://cdn.sapphiretech.", "Maxsun": "https://download.maxsun.com.cn:8443/"}
+           "NZXT": "https://cdn-g.nzxt.com/", "Sapphire": ("https://cdn.sapphiretech.", "https://media.cdn.sapphiretech.com.cn/"), "Maxsun": "https://download.maxsun.com.cn:8443/"}
 # the lines of the README's result table and the results that belong to them
 NOT_HERE = ("on the embedded controller", "in the DIMM", "in the CPU", "in the chipset", "on another chip", "on another chip or not linked to an input")
 SAME, UNREADABLE = "same", "LHM can't read it"
