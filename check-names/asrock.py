@@ -17,6 +17,7 @@ Many boards from AM4 and LGA1700 and most older ones don't have their own name i
 import re
 import struct
 
+import asrock_ui
 import x86
 from bios import Sensor, lines, texts
 
@@ -209,6 +210,26 @@ def small_functions(setup, words):
     return rows
 
 
+def fan_tables(setup, words):
+    """The fans of a page with two tables. [(kind, text, registers, slope, offset)]"""
+    best = []
+    for hit in re.finditer(rb"[\xc0\xc2\xc4\xc6\xc8\xca\xcc\xce](?=[\xc1\xc3\xc5\xc7\xc9\xcb\xcd\xcf])", setup):
+        at, found = hit.start(), []
+        while at + 1 < len(setup) and setup[at] & 0xF1 == 0xC0 and setup[at + 1] == setup[at] + 1 and setup[at] not in found:
+            found.append(setup[at])
+            at += FAN_ROW
+        if len(found) > max(2, len(best)):
+            best = found
+    fans = {number for number, text in words.items() if re.search("(?i)(fan|pump).* speed$", text)}
+    first = re.compile(b"|".join(re.escape(struct.pack("<H", number)) for number in sorted(fans)) or b"(?!)", re.S)
+    lists = []
+    for hit in first.finditer(setup) if best else ():
+        numbers = struct.unpack_from(f"<{len(best)}H", setup, hit.start()) if hit.start() + 2 * len(best) <= len(setup) else ()
+        if numbers and fans.issuperset(numbers) and len(set(numbers)) == len(numbers):
+            lists.append(numbers)
+    return [(3, number, (0x400 | low, 0x401 | low), 0, 0) for number, low in zip(lists[0], best)] if len(set(lists)) == 1 else []
+
+
 def from_table(body):
     """AM5, Intel 600 series and newer: mov al,[esi+table] ... cmp esi,length. Entries are [index, and, or], index 4E is the bank."""
     shift, bank = struct.unpack_from("<Q", body, 16)[0] + struct.unpack_from("<H", body, 6)[0] - 40, 0
@@ -291,25 +312,11 @@ def place_668x(kind, registers):
     return (last - 0x120 >> 1, "") if 0x120 <= last <= 0x130 else (None, f"LibreHardwareMonitor doesn't read register {last:03X}")
 
 
-def fan_tables(setup, words):
-    """The fans of a page with two tables. [(kind, text, registers, slope, offset)]"""
-    best = []
-    for hit in re.finditer(rb"[\xc0\xc2\xc4\xc6\xc8\xca\xcc\xce](?=[\xc1\xc3\xc5\xc7\xc9\xcb\xcd\xcf])", setup):
-        at, found = hit.start(), []
-        while at + 1 < len(setup) and setup[at] & 0xF1 == 0xC0 and setup[at + 1] == setup[at] + 1 and setup[at] not in found:
-            found.append(setup[at])
-            at += FAN_ROW
-        if len(found) > max(2, len(best)):
-            best = found
-    fans = {number for number, text in words.items() if re.search("(?i)(fan|pump).* speed$", text)}
-    first = re.compile(b"|".join(re.escape(struct.pack("<H", number)) for number in sorted(fans)) or b"(?!)", re.S)
-    lists = []
-    for hit in first.finditer(setup) if best else ():
-        numbers = struct.unpack_from(f"<{len(best)}H", setup, hit.start()) if hit.start() + 2 * len(best) <= len(setup) else ()
-        if numbers and fans.issuperset(numbers) and len(set(numbers)) == len(numbers):
-            lists.append(numbers)
-    return [(3, number, (0x400 | low, 0x401 | low), 0, 0) for number, low in zip(lists[0], best)] if len(set(lists)) == 1 else []
-
+def chips_of(mods):
+    """(the NCT679x or similar, the NCT668x), by the modules that set them up. Boards have one of them or both."""
+    main = next((name for name, start in (("NCT679x", "NCT679"), ("NCT5585D", "NCT5585D"), ("NCT6776F", ("NCT5573", "NCT6776")))
+                 if any(m.name.startswith(start) for m in mods)), "NCT679x")
+    return main, "NCT6686D" if any(m.name.startswith("NCT6686D") for m in mods) else "NCT6683D"
 
 
 def read(mods):
@@ -325,9 +332,7 @@ def read(mods):
         rows += fan_tables(setup, words)
     selected = selections(mods)
     intel = not any(m.name.startswith("Amd") for m in mods)
-    second = "NCT6686D" if any(m.name.startswith("NCT6686D") for m in mods) else "NCT6683D"
-    main = next((name for name, start in (("NCT679x", "NCT679"), ("NCT5585D", "NCT5585D"), ("NCT6776F", ("NCT5573", "NCT6776")))
-                 if any(m.name.startswith(start) for m in mods)), "NCT679x")
+    main, second = chips_of(mods)
     unnamed = [r for r in rows if r[0] == 3 and [x & 0xFFFF for x in r[2][:2]] == [0x4C2, 0x4C3] and len(r[2]) == 4 and r[2][0] < x86.SECOND_CHIP]
     out = {}
     if unnamed and not any(words[r[1]].startswith("CPU Fan 1") for r in rows):          # small AM4 boards: its text wasn't followed
@@ -351,6 +356,22 @@ def read(mods):
                 where, note = None, f"the BIOS adds {offset / 10:g} degrees, LibreHardwareMonitor can't"
         out.setdefault(which, []).append(Sensor(kind, name, where, factor if kind == "voltage" else None, note))
     return out
+
+
+def pages(mods):
+    """{chip: (sensors of the text page, sensors of the graphical page)}, or why there is nothing to compare. Only the fans: the graphical page's
+    temperatures and voltages aren't read."""
+    (main, second), drawn = chips_of(mods), {}
+    for name, register in asrock_ui.fans(mods):
+        if register >= x86.SECOND_CHIP:
+            drawn.setdefault(second, []).append(Sensor("fan", name, (register & 0xFFFF) - 0x140 >> 1))
+        else:
+            number = register - (0x656 if register >= 0x656 else 0x4C0) >> 1
+            drawn.setdefault(main, []).append(Sensor("fan", name, 6 if number == 7 else number))
+    if not drawn:
+        return "The script can't read the graphical page of this BIOS."
+    written = read(mods)
+    return {chip: ([s for s in written.get(chip, []) if s.kind == "fan"], sensors) for chip, sensors in drawn.items()}
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words
@@ -413,6 +434,8 @@ def chip_of(chip, board):
 
 def on_purpose(sensor, found, chip, board):
     if chip == "NCT5585D":
+        if sensor.kind == "fan":
+            return "this reader mixes up the fans of the second chip. The graphical page, ASRock's program and an owner's settings for the Z790 Taichi have it like this"
         return "this reader mixes up the fans of the second chip. ASRock's program and an owner's settings for the Z790 Taichi have it like this"
     if chip == "NCT679x" and sensor.name == "+12V" and board in ("A520M TW", "A520M/ac"):
         return "ASRock's program has it here, but for the A520M-HDV and B550M-HDV it differs from the BIOS"

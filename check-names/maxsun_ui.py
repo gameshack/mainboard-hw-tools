@@ -12,7 +12,7 @@ import re
 import struct
 
 import x86
-from bios import texts
+from bios import graphical_modules, texts
 
 UI = "a2df5376-c2ed-49c0-90ff-8b173b0fd066"
 FAN_NUMBERS = {0x9C6D: 1, 0x9C6E: 3, 0x9C6F: 4, 0x9C70: 5, 0x9C71: 6, 0x9C72: 2}          # message: fan number
@@ -111,7 +111,7 @@ class Machine(x86.Machine):
 class Interface:
     def __init__(self, mods):
         self.body = next((m.body for m in mods if str(m.guid) == UI), b"")
-        words = texts(next((m.body for m in mods if m.name == "AMITSE"), b"")) if self.body else {}
+        words = texts(next(iter(graphical_modules(mods)), b"")) if self.body else {}
         (size, self.code_at, raw, at), (_, _, data_size, data_at) = x86.sections(self.body)[:2] if self.body else ((0,) * 4,) * 2
         self.code, self.data = self.body[at:at + min(size, raw)], self.body[data_at:data_at + data_size]
         self.fields = []                                            # (field, line, text or None)

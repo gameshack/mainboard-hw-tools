@@ -511,7 +511,7 @@ Z690 Taichi,18.01,NCT5585D,voltage,4,+1.05V PROC,1,CPU 1.05V,1,same
 Z690 Taichi,18.01,NCT5585D,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
 Z690 Taichi,18.01,NCT5585D,fan,0,,,Chassis Fan #3,,not in the BIOS
 Z690 Taichi,18.01,NCT5585D,fan,1,,,Chassis Fan #4,,not in the BIOS
-Z690 Taichi,18.01,NCT5585D,fan,6,Chassis Fan 3,,Chassis Fan #2,,on purpose: this reader mixes up the fans of the second chip. ASRock's program and an owner's settings for the Z790 Taichi have it like this
+Z690 Taichi,18.01,NCT5585D,fan,6,Chassis Fan 3,,Chassis Fan #2,,on purpose: this reader mixes up the fans of the second chip. The graphical page, ASRock's program and an owner's settings for the Z790 Taichi have it like this
 Z690 Taichi,18.01,NCT5585D,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z690 Taichi,18.01,NCT5585D,control,1,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z690 Taichi,18.01,NCT5585D,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
@@ -561,7 +561,7 @@ Z790 Taichi Lite,13.03,NCT5585D,voltage,4,+1.05V PROC,1,CPU 1.05V,1,same
 Z790 Taichi Lite,13.03,NCT5585D,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
 Z790 Taichi Lite,13.03,NCT5585D,fan,0,,,Chassis Fan #5,,not in the BIOS
 Z790 Taichi Lite,13.03,NCT5585D,fan,1,,,Chassis Fan #6,,not in the BIOS
-Z790 Taichi Lite,13.03,NCT5585D,fan,6,Chassis Fan 5,,Chassis Fan #3,,on purpose: this reader mixes up the fans of the second chip. ASRock's program and an owner's settings for the Z790 Taichi have it like this
+Z790 Taichi Lite,13.03,NCT5585D,fan,6,Chassis Fan 5,,Chassis Fan #3,,on purpose: this reader mixes up the fans of the second chip. The graphical page, ASRock's program and an owner's settings for the Z790 Taichi have it like this
 Z790 Taichi Lite,13.03,NCT5585D,control,0,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Taichi Lite,13.03,NCT5585D,control,1,,,Chassis Fan #6,,not in the BIOS: the page has no outputs. An output has the number of its fan input
 Z790 Taichi Lite,13.03,NCT5585D,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input

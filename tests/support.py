@@ -56,6 +56,16 @@ def strings(*texts):
     return (0x34 + len(blocks)).to_bytes(3, "little") + head.ljust(0x2B, b"\0") + b"en-US\0" + blocks
 
 
+def forms(*pages):
+    """A UEFI form package. pages: [(number, number of the title, [(number of the text on the left, number of the text on the right, hidden)])]"""
+    def line(left, right, hidden):
+        text = struct.pack("<BB3H", 3, 8, left, left, right)
+        return b"\x0a\x82\x46\x02" + text + b"\x29\x02" if hidden else text            # hide if true ... end
+    body = b"\x0e\x97" + bytes(21) + b"".join(struct.pack("<BBHH", 1, 0x86, number, title) + b"".join(line(*x) for x in lines) + b"\x29\x02"
+                                            for number, title, lines in pages) + b"\x29\x02"
+    return (len(body) + 4).to_bytes(3, "little") + b"\x02" + body
+
+
 def smbios(name):
     """A table with one mainboard of this name."""
     text = b"Example Inc.\0" + name.encode() + b"\0\0"
@@ -86,10 +96,11 @@ SENSORS = ((0, 1, 1, 0, 1, 100), (1, 1, 1, 2, 2, 100), (2, 1, 2, 2, 3, 0), (3, 1
 TEXTS = ("CPU Vcore", "+12V", "CPU", "VRM MOS", "CPU_FAN", "SYS_FAN5_PUMP")
 
 
-def bios(board="EXAMPLE BOARD", sensors=SENSORS, texts=TEXTS):
-    """An image with one volume: the sensor table, the texts and the board's name."""
-    return b"\xff" * 0x100 + volume(file("GenericComponentSmmEntry", gigabyte_table(sensors)), file("Setup", pe([(DATA, 0x1000, strings(*texts))])),
-                                    file(None, smbios(board), SMBIOS, 0x18))
+def bios(board="EXAMPLE BOARD", sensors=SENSORS, texts=TEXTS, pages=b"", drawn=()):
+    """An image with one volume: the sensor table, the texts and the board's name. pages: from forms(), drawn: the numbers of those on the graphical page."""
+    graphical = (file("CoolSetupDataDxe", struct.pack(f"<{len(drawn)}H", *drawn)),) if drawn else ()
+    return b"\xff" * 0x100 + volume(file("GenericComponentSmmEntry", gigabyte_table(sensors)), file("Setup", pe([(DATA, 0x1000, strings(*texts) + pages)])),
+                                    file(None, smbios(board), SMBIOS, 0x18), *graphical)
 
 
 IDENTIFICATION = '''

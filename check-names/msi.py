@@ -15,13 +15,15 @@ Both use the same sensor number:
 """
 import re
 import struct
+import uuid
 
-from bios import Sensor, texts
+from bios import Sensor, graphical_modules, texts
 
 MAKER = "MSI"
 BRANCH = "msi-board-names"                                          # LibreHardwareMonitor with these names, until they are merged
 SERVER = "https://download.msi.com/bos_exe/mb/"
 SIO = "3a19c267-0170-4de3-9d2d-45b248ea14cd"
+PROTOCOLS = ("a9d5e1df-07f6-516a-ac54-a9a279400256", "66ec78cc-491d-4638-b57c-4f6d3ca55856")       # how other modules ask SioProtocol or HardwareMonitorCoreDxe
 FANS = re.compile(r"(PUMP|System|JAF|W Flow|Chipset|MOS) \d")
 LEA = re.compile(rb"\x48\x8d[\x05\x0d\x15\x1d\x35\x3d](....)", re.S)     # lea reg, [table]
 
@@ -331,6 +333,13 @@ def read(mods):
             place = temps.get(number)
             out.append(Sensor("temperature", name, place, note="" if place is not None else "on another chip or not linked to an input"))
     return {chip: out}
+
+
+def pages(mods):
+    """Why there is nothing to compare."""
+    if any(uuid.UUID(protocol).bytes_le in body for body in graphical_modules(mods) for protocol in PROTOCOLS):
+        return "The graphical page asks the same module for its values and only has general names, like SYS Fan Speed without a number."
+    return "The graphical page of this BIOS has no sensors besides the CPU's."
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words

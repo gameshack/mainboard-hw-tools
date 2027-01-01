@@ -10,7 +10,7 @@ import collections
 import re
 import struct
 
-from bios import SMBIOS, Sensor, texts
+from bios import SMBIOS, Sensor, page_lines, texts
 
 try:
     import capstone                                                 # only for the voltage factors
@@ -26,6 +26,8 @@ FIRST, SECOND = "first chip", "second chip"
 LABELS = {FIRST: "IT8689E", SECOND: "IT8792E"}                      # one of the chips that share their settings in SuperIOHardware.cs
 SUPPLIES = {FIRST: {7: "+3V Standby", 8: "CMOS Battery", 9: "AVCC3"}, SECOND: {7: "+3V Standby", 8: "CMOS Battery", 9: "AVCC3"}}
 BUILT_IN = {}
+FIRST_SIDE = "sensor table"
+FAN_SPEED = ("Fan Speed", "Speed")                                 # the line on a fan's own page; the page's title has the name
 
 
 def _names(table):
@@ -145,8 +147,8 @@ def board_names(mods):
     return [n for m in mods if m.guid == SMBIOS for n in _names(m.body)]
 
 
-def read(mods):
-    """{chip: [Sensor]}"""
+def table(mods):
+    """[(sensor number, chip, kind, input, number of the name, millivolts)] of the sensor table, and the texts of the module Setup."""
     for module in mods:
         if module.name != "GenericComponentSmmEntry":
             continue
@@ -166,23 +168,70 @@ def read(mods):
                 if kind := KINDS.get(v[1] >> 4 & 15):
                     convert = m.pointer(m.pointer(functions) + 8) if kind == "voltage" else None
                     rows.append((number, v[1] & 15, kind, v[0], text, millivolts(m, convert) if convert and capstone else None))
-        words = max((texts(s.body) for s in mods if s.name == "Setup"), key=lambda t: sum(r[4] in t for r in rows), default={})
-        core = next(r for r in rows if r[0] == 0)                   # sensor 0 is the CPU core voltage: it is on the first chip
-        out, seen = collections.defaultdict(list), set()
-        for _, chip, kind, n, text, mv in sorted(rows, key=lambda r: r[0]):
-            if (chip, kind, n) in seen:
-                continue
-            seen.add((chip, kind, n))
-            step = core[5] if chip == core[1] else 1_100_000        # the second chip counts in steps of 11 mV
-            name = re.sub(" Temperature$" if kind == "temperature" else " Speed$" if kind == "fan" else "$^", "", words.get(text, f"text {text}"))
-            note = ""
-            if chip != core[1] and kind == "fan" and n > 2:
-                note = "LibreHardwareMonitor doesn't read the third chip"
-            elif kind == "voltage" and n > 9:
-                note = "LibreHardwareMonitor doesn't read this input"
-            out[FIRST if chip == core[1] else SECOND].append(Sensor(kind, name, None if note else n, round(mv / step, 3) if mv and step else None, note))
-        return out
-    return {}
+        return rows, *max(((texts(s.body), s.body) for s in mods if s.name == "Setup"), key=lambda t: sum(r[4] in t[0] for r in rows), default=({}, b""))
+    return [], {}, b""
+
+
+def sensors(mods):
+    """[(chip, Sensor, number of the name)]"""
+    rows, words, _ = table(mods)
+    core = next((r for r in rows if r[0] == 0), None)               # sensor 0 is the CPU core voltage: it is on the first chip
+    out, seen = [], set()
+    for _, chip, kind, n, text, mv in sorted(rows, key=lambda r: r[0]):
+        if (chip, kind, n) in seen:
+            continue
+        seen.add((chip, kind, n))
+        step = core[5] if chip == core[1] else 1_100_000            # the second chip counts in steps of 11 mV
+        name = re.sub(" Temperature$" if kind == "temperature" else " Speed$" if kind == "fan" else "$^", "", words.get(text, f"text {text}"))
+        note = ""
+        if chip != core[1] and kind == "fan" and n > 2:
+            note = "LibreHardwareMonitor doesn't read the third chip"
+        elif kind == "voltage" and n > 9:
+            note = "LibreHardwareMonitor doesn't read this input"
+        out.append((FIRST if chip == core[1] else SECOND, Sensor(kind, name, None if note else n, round(mv / step, 3) if mv and step else None, note), text))
+    return out
+
+
+def read(mods):
+    """{chip: [Sensor]}"""
+    out = collections.defaultdict(list)
+    for chip, sensor, _ in sensors(mods):
+        out[chip].append(sensor)
+    return out
+
+
+def pages(mods):
+    """{chip: (names in the sensor table, names on the graphical page)}, or why there is nothing to compare.
+
+    The graphical page shows pages of the module Setup: one per fan, a list of the fans and an overview. CoolSetupDataDxe has the numbers of these
+    pages. Setup writes a sensor's value into the text that follows the sensor's name, so this text tells which sensor a line is about."""
+    drawn = next((m.body for m in mods if m.name == "CoolSetupDataDxe"), None)
+    if drawn is None:
+        return "This BIOS has only one page with sensors."
+    drawn = set(struct.unpack_from(f"<{len(drawn) // 2}H", drawn))
+    _, words, setup = table(mods)
+    shown, out, fan_pages = collections.defaultdict(list), {}, set()
+    for line in page_lines(setup, words):
+        if not line.hidden[0]:
+            shown[line.right].append(line)
+        if line.left in FAN_SPEED:
+            fan_pages.add(line.page)
+    for chip, sensor, text in sensors(mods):
+        left, right = out.setdefault(chip, ([], []))
+        left.append(sensor)
+        for line in shown[text + 1]:
+            name = line.left
+            if line.page in fan_pages:
+                if sensor.kind != "fan":                            # the temperature that controls this fan
+                    continue
+                name = line.title
+            elif name in ("Temperature", "Voltage"):
+                name = f"{line.heading} {name}".strip()
+            if line.page in drawn:
+                right.append(sensor._replace(name=name))
+            elif not one_thing(sensor.kind, name, sensor.name):     # the text page has another word than the table
+                left.append(sensor._replace(name=name))
+    return out
 
 
 VOLTAGES = {
@@ -204,6 +253,10 @@ ON_PURPOSE = {
     ("SYS_FAN2", "PCH Fan"): "Setup calls this header PCH_FAN",
     ("CPU VRIN", "CPU System Agent"): "CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V",
     ("CPU Vcore", "CPU VRIN"): "VRIN with all CPUs of the X299 but two"}
+# short words on the graphical page
+SHORT = {
+    "CPU Voltage": "CPU Vcore", "Internal CPU Vcore": "CPU Vcore", "P-core/E-core Voltage": "CPU Vcore", "P/E Core Volt.": "CPU Vcore", "VCCIN": "CPU Vcore",
+    "Vcore 0": "CPU Vcore0", "CPU Vcore 0": "CPU Vcore0", "Vcore 1": "CPU Vcore1", "CPU Vcore 1": "CPU Vcore1", "OPT": "CPU OPT", "CPU OPT/Pump": "CPU OPT"}
 REVISIONS = {"X570 AORUS XTREME", "A620M GAMING X", "B650M H", "B650M S2H"}
 # words that LibreHardwareMonitor uses on boards it has known for longer: what they are called on the new ones
 OLD_WORDS = {
@@ -238,6 +291,15 @@ def plain(name):
     """One word for each meaning, for boards that LibreHardwareMonitor has known for longer."""
     text = re.sub(r" / pump$", "", name.lower())
     return OLD_WORDS.get(text, text).lower()
+
+
+def one_thing(kind, a, b):
+    """Whether two names in the BIOS mean the same sensor: the overview has short words."""
+    def word(name):
+        name = re.sub(" (Temperature|Temp\\.)$" if kind == "temperature" else " Speed$" if kind == "fan" else "$^", "", name)
+        name = re.sub(r"^Ch (\S+) Volt$", r"DRAM Channel \1 Voltage", SHORT.get(name, name))
+        return plain(translate(kind, name if kind != "fan" or "FAN" in name.upper() else name + " Fan"))
+    return word(a) == word(b)
 
 
 def in_lhm(kind, name, names, chip):

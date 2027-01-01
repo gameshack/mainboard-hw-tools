@@ -13,9 +13,13 @@ import lzhuf
 
 LZMA = {uuid.UUID("ee4e5898-3914-4259-9d6e-dc7bd79403cf"), uuid.UUID("bd9921ea-ed91-404a-8b2f-b4d724747c8c")}
 SMBIOS = uuid.UUID("daf4bf89-ce71-4917-b522-c89d32fbc59f")          # AMI's static SMBIOS table
+AMITSE = uuid.UUID("b1da0adf-4f77-4070-a88e-bffe1c60529a")          # the program behind the graphical page
 Module = collections.namedtuple("Module", "guid name body")
 # one line of the hardware monitor page. input: where LibreHardwareMonitor has it (None: it doesn't read it), factor: for voltages
 Sensor = collections.namedtuple("Sensor", "kind name input factor note", defaults=(None, ""))
+# a line on one of Setup's pages. right: the number of the text on the right, where Setup writes the value. hidden: how many conditions
+# around the line hide it always, and how many may do so
+Entry = collections.namedtuple("Entry", "page title heading left right hidden")
 TABLES = (b"DSDT", b"SSDT")                                          # ACPI tables, see modules()
 KINDS = ("voltage", "temperature", "fan", "control")
 
@@ -112,6 +116,11 @@ def modules(blob, tables=False):
     return [m for m in dict.fromkeys(out) if tables or m.name.encode() not in TABLES or m.body[:4] != m.name.encode()]
 
 
+def graphical_modules(mods):
+    """The modules AMITSE; older images only have the GUID, not the name."""
+    return [m.body for m in mods if (m.name == "AMITSE" or m.guid == AMITSE) and m.body[:2] == b"MZ"]
+
+
 def texts(setup):
     """{number: text} of the English texts in the module Setup (UEFI string package)."""
     best = {}
@@ -191,23 +200,35 @@ def _always(statements):
     return stack[0] if len(stack) == 1 else None
 
 
-def lines(setup, words):
-    """{number of the text on the right: (text on the left, shown)} of Setup's pages. A line that is always hidden has shown = False."""
-    out = {}
+def page_lines(setup, words):
+    """[Entry] of Setup's pages: every line with a text on the left and one on the right."""
+    out = []
     for hit in re.finditer(rb"(?=\x02\x0e[\x97\xa7\xb7\xc7])", setup):
         at = hit.start() - 3
         size = u24(setup, at) if at >= 0 else 0
         statements = _statements(setup, at + 4, at + size) if 30 <= size <= len(setup) - at else None
-        blocks = []
+        blocks, page, heading = [], (0, ""), ""
         for n, (kind, content, opens) in enumerate(statements or ()):
-            if kind == 0x03 and len(content) >= 6:                  # a line of text
+            if kind == 0x01 and len(content) >= 4:                  # a page: its number and title
+                number, title = struct.unpack_from("<HH", content)
+                page, heading = (number, words.get(title, "").strip()), ""
+            elif kind == 0x02 and len(content) >= 2:                # a heading on the page
+                heading = words.get(struct.unpack_from("<H", content)[0], "").strip()
+            elif kind == 0x03 and len(content) >= 6:                # a line of text
                 left, _, right = struct.unpack_from("<3H", content)
                 if left in words and right in words and left != right:
-                    hidden = blocks.count(True), blocks.count(None)
-                    if right not in out or hidden < out[right][1]:
-                        out[right] = (words[left].strip(), hidden)
+                    out.append(Entry(*page, heading, words[left].strip(), right, (blocks.count(True), blocks.count(None))))
             if opens:
-                blocks.append(_always(statements[n + 1:]) if kind in (0x0A, 0x1E) else False)       # hide if, disable if
+                blocks.append(_always(statements[n + 1:]) if kind in (0x0A, 0x1E) else False)           # hide if, disable if
             if kind == 0x29 and blocks:
                 blocks.pop()
+    return out
+
+
+def lines(setup, words):
+    """{number of the text on the right: (text on the left, shown)} of Setup's pages. A line that is always hidden has shown = False."""
+    out = {}
+    for x in page_lines(setup, words):
+        if x.right not in out or x.hidden < out[x.right][1]:
+            out[x.right] = (x.left, x.hidden)
     return {number: (text, not hidden[0]) for number, (text, hidden) in out.items()}

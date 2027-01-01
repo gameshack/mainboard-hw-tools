@@ -10,11 +10,14 @@ import sys
 import tempfile
 import types
 import unittest
+import uuid
 from unittest import mock
 
 import support
 
 import asrock
+import asrock_ui
+import asus
 import bios
 import check
 import gigabyte
@@ -108,6 +111,28 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("Result: 1 differences", text)
 
+    def test_views(self):
+        good = support.SUPER_IO.replace('"+12V", 2, 5, 1', '"+12V", 2')
+        with mock.patch.object(check, "source", side_effect=AssertionError("LibreHardwareMonitor isn't needed here")):
+            code, text = self.run_check("--show", "names", image=support.bios())
+            self.assertEqual(code, 0)
+            self.assertRegex(text, r"fan +0  CPU_FAN +CPU Fan +reworded")
+            self.assertRegex(text, r"voltage +2  \+12V")
+            code, less = self.run_check("--show", "names", "--only-differences", image=support.bios())
+            self.assertRegex(less, r"fan +0  CPU_FAN +CPU Fan +reworded")
+            self.assertNotRegex(less, r"voltage +2  \+12V")
+            code, text = self.run_check("--show", "pages", image=support.bios())
+            self.assertEqual(code, 0)
+            self.assertIn("This BIOS has only one page with sensors", text)
+        code, text = self.run_check("--show", "all", image=support.bios(), source=good)
+        self.assertEqual(code, 0)
+        for part in ("names are reworded", "only one page with sensors", "Result: no differences"):
+            self.assertIn(part, text)
+        code, text = self.run_check("--only-differences", image=support.bios(), source=good.replace('"VRM MOS"', '"PCH"'))
+        self.assertEqual(code, 1)
+        self.assertIn("DIFFERENT", text)
+        self.assertNotRegex(text, r"fan +0  CPU_FAN")
+
     def test_a_board_by_name(self):
         code, text = self.run_check("--board", "NEW BOARD", image=support.bios())
         self.assertIn("NEW BOARD: not in LibreHardwareMonitor", text)
@@ -187,19 +212,132 @@ class GraphicalPage(unittest.TestCase):
         return support.pe([(support.CODE, 0x1000, bytes(code))])
 
     def test_fans_and_voltages(self):
-        found = sapphire.graphical([types.SimpleNamespace(name="AMITSE", body=self.page()), types.SimpleNamespace(name="Setup", body=b"MZ")])
+        found = sapphire.graphical([types.SimpleNamespace(name="", guid=bios.AMITSE, body=self.page()), types.SimpleNamespace(name="Setup", guid=None, body=b"MZ")])
         self.assertEqual([(s.name, s.input) for s in found if s.kind == "fan"], [("CPU_FAN", 0), ("AIO_PUMP", 1), ("CHA_FAN1", 2), ("CHA_FAN2", 3), ("CHA_FAN3", 4)])
         self.assertEqual([(s.name, s.input, s.factor) for s in found if s.kind == "voltage"],
                          [("+12V", 1, 2), ("+5V", 2, 2), ("Memory Voltage", 4, 2), ("+3.3V", 5, 2), ("CPU Vcore", 9, 2)])
 
     def test_no_such_page(self):
-        self.assertEqual(sapphire.graphical([types.SimpleNamespace(name="AMITSE", body=support.pe([(support.CODE, 0x1000, bytes(64))]))]), [])
+        self.assertEqual(sapphire.graphical([types.SimpleNamespace(name="AMITSE", guid=None, body=support.pe([(support.CODE, 0x1000, bytes(64))]))]), [])
 
     def test_outputs_in_setup(self):
         # mov r12b,1; mov r13d,2; then several times each: mov al,4Eh; out dx,al; in al,dx; and al,F0h; or al,r12b (r13b); out dx,al
         code = lambda times: bytes.fromhex("cccc 41b401 41bd02000000" + "b04e ee ec 24f0 410ac4 ee" * times + "b04e ee ec 24f0 410ac5 ee" * times)
         self.assertEqual(sapphire.setup_outputs(code(30)), [0, 1])
         self.assertEqual(sapphire.setup_outputs(code(2)), [])                                  # a few accesses are the monitor page, not the fan settings
+
+
+@unittest.skipUnless(x86.capstone, "needs capstone")
+class AsrockGraphicalPage(unittest.TestCase):
+    """The table of the fans, and the two ways from a fan's number to its register. Number n is at register 4C0 + 2n here."""
+    SPEED = "8d144dc0000000 e8{read} c3"                                                       # lea edx,[rcx*2+C0h]; call READ; ret
+    BY_FUNCTION = "488d15{table} ff1500000000 8bc8 e8{speed} c3"                                # lea rdx,[table]; call [pointer]; mov ecx,eax; call SPEED; ret
+    IN_THE_CODE = "488d15{table} 0fb60cc2 8d144dc0000000 e8{read} c3"                           # the same with movzx ecx,byte ptr [rdx+rax*8]; lea edx,...; call READ
+    WITHOUT_LEA = "33d2 0fb68cc2{place} 8d144dc0000000 e8{read} c3"                             # xor edx,edx; movzx ecx,byte ptr [rdx+rax*8+table]; ...
+
+    def module(self, code, rows=((1, 1), (0, 2), (6, 3))):
+        image, at, table = bytearray(b"\xcc" * 0x300), {"read": 0x1000, "speed": 0x1100, "table": 0x2000}, 0x2000
+        read = bytes.fromhex(GraphicalPage.READ)
+        image[:len(read)] = read
+        for start, text in ((0x100, self.SPEED), (0x200, code)):
+            while "{" in text:
+                name = text[text.index("{") + 1:text.index("}")]
+                end = 0x1000 + start + len(bytes.fromhex(text[:text.index("{")])) + 4
+                value = table if name == "place" else at[name] - end
+                text = text.replace("{" + name + "}", value.to_bytes(4, "little", signed=True).hex(), 1)
+            part = bytes.fromhex(text)
+            image[start:start + len(part)] = part
+        data = b"".join(struct.pack("<IHH", number, name, 0) for number, name in rows) + b"\xff" * 8
+        return types.SimpleNamespace(name="AMITSE", guid=uuid.uuid4(), body=support.pe([(support.CODE, 0x1000, bytes(image)), (support.DATA, table, data),
+                                                                     (support.DATA, 0x3000, support.strings("CPU_FAN1:", "CHA_FAN1:", "CHA_FAN2:", "Other"))]))
+
+    def test_all_ways(self):
+        for code in (self.BY_FUNCTION, self.IN_THE_CODE, self.WITHOUT_LEA):
+            self.assertEqual(asrock_ui.fans([self.module(code)]), [("CPU_FAN1", 0x4C2), ("CHA_FAN1", 0x4C0), ("CHA_FAN2", 0x4CC)], code)
+
+    def test_nothing_to_find(self):
+        self.assertEqual(asrock_ui.fans([self.module("c3")]), [])                              # no code uses the table
+        self.assertEqual(asrock_ui.fans([self.module(self.IN_THE_CODE, ((1, 4), (0, 4)))]), [])  # no names of fans
+        self.assertIsInstance(asrock.pages([self.module("c3")]), str)
+
+    def test_input_and_chip(self):
+        found = asrock.pages([self.module(self.IN_THE_CODE)])
+        self.assertEqual([(s.name, s.input) for s in found["NCT679x"][1]], [("CPU_FAN1", 1), ("CHA_FAN1", 0), ("CHA_FAN2", 6)])
+
+
+class AsrockFanTables(unittest.TestCase):
+    WORDS = {140: "CPU Fan 1 Speed", 142: "CPU Optional Fan Speed", 144: "Chassis Fan 1 Speed", 146: "Chassis Fan 2 Speed", 9: "CPU Temperature"}
+
+    @staticmethod
+    def setup(inputs, texts):
+        rows = b"".join((bytes(0x22) + bytes([0xC0 + 2 * n, 0xC1 + 2 * n])).ljust(asrock.FAN_ROW, b"\0") for n in inputs)
+        return support.pe([(support.CODE, 0x1000, bytes(64)), (support.DATA, 0x2000, rows + bytes(8) + b"".join(struct.pack("<H", n) for n in texts) + bytes(8))])
+
+    def test_rows_and_texts(self):
+        found = asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 146)), self.WORDS)
+        self.assertEqual([(self.WORDS[text], asrock.place_679x("fan", "", registers, {}, True)[0]) for _, text, registers, *_ in found],
+                         [("CPU Fan 1 Speed", 1), ("CPU Optional Fan Speed", 2), ("Chassis Fan 1 Speed", 4), ("Chassis Fan 2 Speed", 3)])
+
+    def test_nothing_certain(self):
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 9)), self.WORDS), [])          # one text isn't a fan's
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2), (140, 142)), self.WORDS), [])                         # two rows can be chance
+        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4), (140, 142, 144, 0, 142, 140, 144)), self.WORDS), [])          # two lists
+        self.assertEqual(asrock.fan_tables(b"", {}), [])
+
+
+class GigabyteGraphicalPage(unittest.TestCase):
+    TEXTS = ("CPU Vcore", "-", "CPU_FAN Speed", "-", "SYS_FAN3 Speed", "-", "System 2 Temperature", "-",                # 1 to 8: names and values
+             "PC Health", "CPU Voltage", "CPU_FAN", "Fan Speed", "PCH_FAN", "Temperature", "Smart Fan 6", "+12V", "-")   # 9 to 17
+    SENSORS = ((0, 1, 1, 0, 1, 100), (1, 1, 3, 0, 3, 0), (2, 1, 3, 3, 5, 0), (3, 1, 2, 1, 7, 0), (4, 1, 1, 2, 16, 100))
+    PAGES = support.forms((500, 9, [(1, 2, False), (16, 17, False)]), (501, 9, [(10, 2, False)]), (502, 11, [(14, 8, False), (12, 4, False)]),
+                          (503, 13, [(12, 6, False)]), (504, 15, [(11, 4, False), (13, 6, False), (3, 6, True)]))
+
+    def pages(self, **more):
+        return check.pages_of(gigabyte, support.bios(sensors=self.SENSORS, texts=self.TEXTS, pages=self.PAGES, **more))
+
+    def test_the_names_of_one_value(self):
+        found = self.pages(drawn=(501, 502, 503, 504))[gigabyte.FIRST]
+        self.assertEqual([tuple(x) for x in found], [
+            ("voltage", 0, "CPU Vcore", "CPU Voltage", "same"), ("voltage", 2, "+12V", "", "only in the sensor table"),         # +12V is on the other page
+            ("fan", 0, "CPU_FAN", "CPU_FAN", "same"), ("fan", 3, "SYS_FAN3", "PCH_FAN", "DIFFERENT")])
+        # no temperature: the CPU fan's page shows the one that controls this fan, which says nothing about its name
+
+    def test_no_graphical_page(self):
+        self.assertEqual(self.pages(), "This BIOS has only one page with sensors.")
+
+    def test_short_words(self):
+        for kind, a, b in (("fan", "OPT", "CPU OPT Fan Speed"), ("fan", "System FAN", "System 1 Fan Speed"), ("fan", "4rd System", "4th System Fan Speed"), ("fan", "SYS_FAN5_PUMP", "System FAN 5 Pump"),
+                           ("temperature", "CPU Temp.", "CPU"), ("temperature", "System Temp.", "System 1 Temperature"), ("voltage", "CPU Voltage", "Internal CPU Vcore"), ("voltage", "Ch C/D Volt", "DRAM Channel C/D Voltage")):
+            self.assertTrue(gigabyte.one_thing(kind, a, b), (a, b))
+        for kind, a, b in (("fan", "PCH_FAN", "SYS_FAN3"), ("fan", "SYS_FAN2", "SYS_FAN2A"), ("temperature", "System 1", "System 2"), ("voltage", "CPU Voltage", "DDRVpp A/B")):
+            self.assertFalse(gigabyte.one_thing(kind, a, b), (a, b))
+
+
+class Views(unittest.TestCase):
+    """--show names and --show pages"""
+    def test_names_of_the_same_header(self):
+        for a, b in (("CPU Fan 1", "CPU_FAN1"), ("CPU_FAN", "CPU Fan 1"), ("Chassis Fan 2", "CHA_FAN2"), ("CPU Optional Fan", "CPU_FAN2"), ("AIO_PUMP Fan", "AIO_PUMP"), ("System Fan 3", "SYS_FAN3"),
+                     ("CPU Fan 2(M.2 Fan)", "CPU_FAN2")):
+            self.assertEqual(check.bare(a), check.bare(b))
+        for a, b in (("CPU Fan 1", "CPU Fan 2"), ("CHA_FAN1", "CPU_FAN1"), ("+5V", "5V")):
+            self.assertNotEqual(check.bare(a), check.bare(b))
+
+    def test_both_pages(self):
+        fan = lambda name, place: bios.Sensor("fan", name, place)
+        text = [fan("CPU Fan 1", 1), fan("CPU Fan 2", 0), fan("Chassis Fan 1", 3), fan("Other", None), bios.Sensor("temperature", "CPU", 0)]
+        pairs = check.both_pages(asrock, "NCT679x", text, [fan("CPU_FAN1", 1), fan("CHA_FAN3", 0), fan("AIO_PUMP", 6)])
+        self.assertEqual([tuple(x) for x in pairs], [
+            ("fan", 0, "CPU Fan 2", "CHA_FAN3", "DIFFERENT"), ("fan", 1, "CPU Fan 1", "CPU_FAN1", "same"),
+            ("fan", 3, "Chassis Fan 1", "", "only on the text page"), ("fan", 6, "", "AIO_PUMP", "only on the graphical page")])
+
+    def test_names_in_both_words(self):
+        pairs = check.in_both_words(asrock, "NCT679x", [bios.Sensor("voltage", "PREM_VDDCR_SOC", 5, 1.0), bios.Sensor("voltage", "+12V", 4, 6.6), bios.Sensor("voltage", "VPPM", None, None, "why")])
+        self.assertEqual([tuple(x)[2:] for x in pairs], [("+12V  x 6.6", "+12V", "same"), ("PREM_VDDCR_SOC  x 1", "Auxiliary SoC", "reworded"), ("VPPM", "VPPM", "why")])
+
+    def test_makers_with_one_list_of_names(self):
+        asks = types.SimpleNamespace(name="AMITSE", guid=uuid.uuid4(), body=b"MZ" + uuid.UUID(asus.PROTOCOLS[0]).bytes_le)
+        self.assertIn("the same table", asus.pages([asks]))
+        self.assertIn("no graphical page", asus.pages([types.SimpleNamespace(name="AMITSE", guid=asks.guid, body=b"")]))
 
 
 class Tables(unittest.TestCase):
@@ -236,26 +374,6 @@ class Names(unittest.TestCase):
 
     def test_numbers(self):
         self.assertEqual([check.number(x) for x in (None, 1.0, 1.6490, 12.5, 0.0)], ["", "1", "1.649", "12.5", "0"])
-
-
-class AsrockFanTables(unittest.TestCase):
-    WORDS = {140: "CPU Fan 1 Speed", 142: "CPU Optional Fan Speed", 144: "Chassis Fan 1 Speed", 146: "Chassis Fan 2 Speed", 9: "CPU Temperature"}
-
-    @staticmethod
-    def setup(inputs, texts):
-        rows = b"".join((bytes(0x22) + bytes([0xC0 + 2 * n, 0xC1 + 2 * n])).ljust(asrock.FAN_ROW, b"\0") for n in inputs)
-        return support.pe([(support.CODE, 0x1000, bytes(64)), (support.DATA, 0x2000, rows + bytes(8) + b"".join(struct.pack("<H", n) for n in texts) + bytes(8))])
-
-    def test_rows_and_texts(self):
-        found = asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 146)), self.WORDS)
-        self.assertEqual([(self.WORDS[text], asrock.place_679x("fan", "", registers, {}, True)[0]) for _, text, registers, *_ in found],
-                         [("CPU Fan 1 Speed", 1), ("CPU Optional Fan Speed", 2), ("Chassis Fan 1 Speed", 4), ("Chassis Fan 2 Speed", 3)])
-
-    def test_nothing_certain(self):
-        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4, 3), (140, 142, 144, 9)), self.WORDS), [])          # one text isn't a fan's
-        self.assertEqual(asrock.fan_tables(self.setup((1, 2), (140, 142)), self.WORDS), [])                         # two rows can be chance
-        self.assertEqual(asrock.fan_tables(self.setup((1, 2, 4), (140, 142, 144, 0, 142, 140, 144)), self.WORDS), [])          # two lists
-        self.assertEqual(asrock.fan_tables(b"", {}), [])
 
 
 if __name__ == "__main__":

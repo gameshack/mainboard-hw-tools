@@ -10,13 +10,15 @@ The question's own text is the sensor's name. Where a board has no such question
 The boards whose names come from program code instead of these tables are not read here (100 to 300 series and X299, about 100 boards)."""
 import re
 import struct
+import uuid
 
-from bios import Sensor, texts
+from bios import Sensor, graphical_modules, texts
 
 MAKER = "ASUS"
 BRANCH = "asus-board-names"
 SERVER = "https://dlcdnets.asus.com/pub/ASUS/mb/BIOS/"
 PROVIDER, SETUP, FANS = "062a6204", "899407d7", "1bde79a3"
+PROTOCOLS = ("78039142-4378-48ef-bb5d-f63bf2c5deb5", "9e5f5210-5706-41a6-9663-30669f2b2ff4")       # how other modules ask the sensor table, newer and older boards
 KINDS = {1: "temperature", 2: "fan", 3: "voltage"}
 ELSEWHERE = {2: "on the embedded controller", 3: "on the embedded controller", 5: "in the DIMM", 6: "in the chipset", 7: "in the CPU", 9: "in the DIMM", 10: "in the DIMM"}
 COOLER = 4                                                          # ROG RYUJIN on USB: in the table of 426 boards, but not a part of the board
@@ -159,6 +161,12 @@ def read(mods):
     if not ite and outputs(mods) == order:
         out += [Sensor("control", n, p) for n, p in controlled]
     return {chip: out}
+
+
+def pages(mods):
+    """Why there is nothing to compare: the graphical page (module AMITSE) asks the same module for a value by the number of Setup's text."""
+    asks = any(uuid.UUID(protocol).bytes_le in body for body in graphical_modules(mods) for protocol in PROTOCOLS)
+    return "The graphical page asks the same table for its values, so it can't have other names." if asks else "This BIOS has no graphical page that asks the sensor table."
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words

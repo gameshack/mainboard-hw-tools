@@ -88,6 +88,18 @@ class Data(unittest.TestCase):
         for what in sorted({k for k, _ in counts}):
             self.assertEqual(self.row(what)[:-1], [str(counts[what, m]) for m in makers], what)
 
+    def test_both_pages(self):
+        rows = read(os.path.join(support.CHECK, "inputs", "pages.csv"))
+        compared = {(r["Maker"], r["Board"], r["BIOS"]) for r in rows}
+        self.assertLessEqual(compared, {(r["Maker"], r["Board"], r["BIOS"]) for r in self.boards})
+        for r in rows:
+            self.assertEqual(r["Result"].startswith("only "), not (r["Text page or sensor table"] and r["Graphical page"]), r)
+        makers = self.row("On both pages")
+        self.assertEqual(makers, list(check.BOTH_PAGES))
+        self.assertEqual(self.row("boards compared"), [str(sum(r["Maker"] == m and (m, r["Board"], r["BIOS"]) in compared for r in self.boards)) for m in makers])
+        for what, result in (("same name", "same"), ("different names", "DIFFERENT"), ("input only on the text page, or in the table", "only on the text page only in the sensor table"), ("input only on the graphical page", "only on the graphical page")):
+            self.assertEqual(self.row(what), [str(sum(r["Maker"] == m and r["Result"] in result for r in rows)) for m in makers], what)
+
     def test_files_named_in_the_readmes_exist(self):
         for name in ("README.md", "check-names/README.md", "fan-pins/README.md"):
             with open(os.path.join(support.ROOT, name), encoding="utf-8") as f:

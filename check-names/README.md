@@ -53,6 +53,44 @@ You need Python 3.9 or newer. For ASRock, NZXT, Sapphire and Maxsun also run `pi
 | `python check.py FILE --lhm DIR` | compares with a local checkout of LHM |
 | `python check.py --tables --lhm DIR` | compares the tables in [inputs/](inputs) with that checkout: all boards in a second, without any BIOS file. Useful after a change in SuperIOHardware.cs. Without `--lhm` it takes LHM's master |
 
+## More views
+| Option | What you see |
+|---|---|
+| none, or `--show compare` | the BIOS's names next to LHM's, as above |
+| `--show names` | everything the script read, as the BIOS writes it, next to the same name as LHM writes it: `PREM_VDDCR_SOC` is "Auxiliary SoC" there. LHM's source code isn't needed for this |
+| `--show pages` | the names on the BIOS's text page next to those on its graphical page |
+| `--show all` | all three |
+| `--only-differences` | with any of these: leaves out the lines where both sides are the same |
+
+```
+python check.py "B360M Pro4(4.20)ROM.zip" --show pages
+
+                  text page                     graphical page
+fan            0  CPU Fan 2                     CHA_FAN3                      DIFFERENT
+fan            1  CPU Fan 1                     CPU_FAN1                      same
+fan            3  Chassis Fan 1                 CHA_FAN1                      same
+fan            4  Chassis Fan 2                 CHA_FAN2                      same
+```
+
+## Two pages with sensors
+Many BIOSes show the sensors in two places: on a **text page**, the classic list in the advanced menus, and on a **graphical page**, the overview with dials and pictures that many makers call "EZ Mode". The names can come from two different lists then, and sometimes the lists don't agree:
+
+| On both pages | Gigabyte | ASRock | NZXT | Sapphire | Maxsun |
+|---|---|---|---|---|---|
+| boards compared | 973 | 290 | 7 | 22 | 12 |
+| same name | 11,730 | 1,336 | 45 | 170 | 42 |
+| different names | 21 | 12 | 0 | 44 | 11 |
+| input only on the text page, or in the table | 4,554 | 0 | 5 | 16 | 9 |
+| input only on the graphical page | 0 | 5 | 0 | 50 | 87 |
+
+- All boards: [inputs/pages.csv](inputs/pages.csv). For ASRock and NZXT only the fans are compared, the script doesn't read the other sensors of their graphical page. On the remaining boards it can't read the page, or there is none.
+- **ASRock, NZXT, Sapphire, Maxsun:** each page is a program of its own, with its own list of names.
+- **Gigabyte:** the names for LHM are from the sensor table, which serves all pages. The graphical page has a page per fan and an overview, with texts of their own, and the script compares those with the table. The differences: the chipset's fan is SYS_FAN3 in the table and PCH_FAN on the page (X570, TRX40; LHM has "PCH Fan"), SYS_FAN2A is called SYS_FAN2 on the page of the Z690 UD and B660 DS3H boards, and one voltage on the X299 AORUS Gaming.
+- **Neither page is always right.** On Sapphire's AM5 boards it is the graphical one: the fan settings and the number of headers fit it. On ASRock's B360M Pro4, H310CM-HDV and H310CM-DVS it is the text page: their manuals ([B360M Pro4](https://www.manualslib.es/manual/648318/Asrock-B360M-Pro4.html), [H310CM](https://www.mediaexpert.pl/products/files/19/1905607/ASROCK_H310CM-HDV.pdf)) have no header CHA_FAN3. If the pages disagree about your board, look at the names printed next to the headers.
+- On the Z690 Taichi and Z790 Taichi Lite the script mixes up the fans of the second chip on the text page. Their graphical page has the same names as LHM.
+- On Maxsun's MS-eSport B860M WIFI and MS-H810M ECO X2 nobody adapted the text page to the board, so the script takes the names from the graphical one.
+- **ASUS:** both pages ask the same table, so there can't be a difference. **MSI:** both pages ask the same module, and the graphical one only has general names like "SYS Fan Speed". The script checks this in the file.
+
 ## ASRock's own program
 ASRock Motherboard Utility has a file for each board, with the names and inputs it shows, in its folder `_Conf`. The script reads these files too. The board's name isn't in them, so please give it:
 
@@ -96,7 +134,7 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 - Maxsun's other boards. There is no file at hand, because the server refuses scripts. `check.py FILE` may still work for them.
 - Sapphire's B450M-E. The text page of its BIOS still has the names of another board. The graphical page has the same inputs as the A520M-E, but it is too different from the newer ones for this script.
 
-**Sapphire:** the BIOS has a text page and a graphical page, and on the AM5 boards they disagree about the fans. The script uses the graphical page, because the fan settings agree with it and because it fits the headers on the boards. [sapphire.py](sapphire.py) has the details. Two boards report other names than on the box: 7D771 is the NITRO+ B650I WIFI, 7D752 the NITRO+ B550I.
+**Sapphire:** the names are from the [graphical page](#two-pages-with-sensors), if the script can read it. [sapphire.py](sapphire.py) has the details. Two boards report other names than on the box: 7D771 is the NITRO+ B650I WIFI, 7D752 the NITRO+ B550I.
 
 **What this can't show:** that a header or a voltage is really wired as the BIOS says. Only a reading on the board does.
 
@@ -105,6 +143,7 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 |---|---|
 | [bios.py](bios.py) | takes the BIOS image apart ([lzhuf.py](lzhuf.py) unpacks the older compression) |
 | [gigabyte.py](gigabyte.py), [msi.py](msi.py), [asus.py](asus.py), [asrock.py](asrock.py), [sapphire.py](sapphire.py), [maxsun.py](maxsun.py) | one reader per maker. The top of each file says where that maker's BIOS keeps names, inputs and factors. NZXT's boards have ASRock's BIOS |
+| [asrock_ui.py](asrock_ui.py) | the fans on ASRock's and NZXT's graphical page |
 | [asrock_tool.py](asrock_tool.py) | the board files of ASRock's program |
 | [ami.py](ami.py) | the monitor page that Sapphire and Maxsun share |
 | [maxsun_ui.py](maxsun_ui.py) | the BIOS interface of Maxsun's newer boards, which reads the chip itself |

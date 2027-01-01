@@ -64,34 +64,65 @@ def note(register):
     return f"LibreHardwareMonitor doesn't read register {register:03X}"
 
 
-def read(mods):
-    """{chip: [Sensor]}"""
-    chip = next((SETUPS[m.name.upper()] for m in mods if m.name.upper() in SETUPS), None)
-    if not chip or not board_names(mods):
-        return {}
-    interface = None if chip == "IT8613E" else maxsun_ui.Interface(mods)
-    bank = (0x06,) if chip.startswith("IT") else ()                 # an ITE chip's register for the bank, not a reading
-    if interface and interface.fields and interface.messages:
-        fans, found = interface.fans(mods, bank), interface.values(bank)
-        found += [("fan", name, registers, 0) for name, registers, _ in fans]
-        controls = [next(r for r in registers if r in PLACES[chip]["control"]) for _, _, registers in fans]
-    else:
-        setup = ami.setup_of(mods)
-        if not setup:
-            return {}
-        page = lines(setup, texts(setup))
-        found = [(kind, page[text][0], registers, slope) for kind, text, registers, slope in ami.functions(setup, page) if page[text][1]]
-        controls = outputs(mods)
+def interface_of(mods):
+    """Maxsun's own interface, or None."""
+    interface = maxsun_ui.Interface(mods)
+    return interface if interface.fields and interface.messages else None
+
+
+def drawn(mods, chip, interface):
+    """([Sensor], [output]) of Maxsun's own interface."""
+    fans = interface.fans(mods, bank_of(chip))
+    found = interface.values(bank_of(chip)) + [("fan", name, registers, 0) for name, registers, _ in fans]
+    return sensors_of(chip, found), [next(r for r in registers if r in PLACES[chip]["control"]) for _, _, registers in fans]
+
+
+def written(mods, chip):
+    """([Sensor], [output]) of AMI's page."""
+    if not (setup := ami.setup_of(mods)):
+        return [], []
+    page = lines(setup, texts(setup))
+    return sensors_of(chip, [(kind, page[text][0], registers, slope) for kind, text, registers, slope in ami.functions(setup, page) if page[text][1]]), outputs(mods)
+
+
+def bank_of(chip):
+    return (0x06,) if chip.startswith("IT") else ()                 # an ITE chip's register for the bank, not a reading
+
+
+def sensors_of(chip, found):
+    """[(kind, name, registers, slope)] as [Sensor]"""
     out = {}
     for kind, name, registers, slope in found:
         places = PLACES[chip][kind]
-        register = next((r for r in registers if r in places), next(r for r in registers if r not in bank))
+        register = next((r for r in registers if r in places), next(r for r in registers if r not in bank_of(chip)))
         where = places.get(register)
         name = re.sub(r"(?<=\w) (Speed|Voltage|temperature)$", "", name)
         factor = slope / STEP[chip] if kind == "voltage" else None
         out.setdefault((kind, register), Sensor(kind, name, where, factor, "" if where is not None else note(register)))
-    names = {s.input: s.name for s in out.values() if s.kind == "fan"}
-    return {chip: [*out.values(), *(Sensor("control", names[n], n) for n in (PLACES[chip]["control"][r] for r in controls) if n in names)]}
+    return list(out.values())
+
+
+def chip_in(mods):
+    return next((SETUPS[m.name.upper()] for m in mods if m.name.upper() in SETUPS), None)
+
+
+def read(mods):
+    """{chip: [Sensor]}"""
+    chip = chip_in(mods)
+    if not chip or not board_names(mods):
+        return {}
+    interface = None if chip == "IT8613E" else interface_of(mods)
+    sensors, controls = drawn(mods, chip, interface) if interface else written(mods, chip)
+    names = {s.input: s.name for s in sensors if s.kind == "fan"}
+    return {chip: [*sensors, *(Sensor("control", names[n], n) for n in (PLACES[chip]["control"][r] for r in controls) if n in names)]} if sensors else {}
+
+
+def pages(mods):
+    """{chip: (sensors of AMI's page, sensors of Maxsun's own interface)}, or why there is nothing to compare."""
+    chip, interface = chip_in(mods), interface_of(mods)
+    if not interface:
+        return "This BIOS has no graphical page that the script knows."
+    return {chip: (written(mods, chip)[0], drawn(mods, chip, interface)[0])}
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words

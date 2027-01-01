@@ -10,6 +10,10 @@
                                               the same with a file from the folder _Conf of ASRock's program (Motherboard Utility)
   python check.py --tables                    compares the tables in inputs/ with LibreHardwareMonitor's source code: all boards, no BIOS needed
   --board NAME                                the board's name, if the BIOS doesn't have it (many ASRock boards)
+  --show names                                what the BIOS says, next to the same names in LibreHardwareMonitor's words
+  --show pages                                the names on the BIOS's text page next to those on its graphical page
+  --show all                                  both, and the comparison with LibreHardwareMonitor, which is what you get without --show
+  --only-differences                          leaves out the lines where both sides are the same
   --branch NAME                               a branch of github.com/gameshack/LibreHardwareMonitor instead of LibreHardwareMonitor's master
   --lhm DIR                                   a local checkout of LibreHardwareMonitor instead
 
@@ -44,10 +48,13 @@ import msi
 import sapphire
 
 MAKERS = {"Gigabyte": gigabyte, "ASUS": asus, "MSI": msi, "ASRock": asrock, "NZXT": asrock, "Sapphire": sapphire, "Maxsun": maxsun}
+BOTH_PAGES = ("Gigabyte", "ASRock", "NZXT", "Sapphire", "Maxsun")   # makers whose graphical page has names of its own
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = "https://raw.githubusercontent.com/{}/LibreHardwareMonitor/{}/"
 FOLDER = "LibreHardwareMonitorLib/Hardware/Motherboard/"
+VIEWS = ("names", "pages", "compare")
 Line = collections.namedtuple("Line", "kind input bios factor lhm lhm_factor result")
+Pair = collections.namedtuple("Pair", "kind input left right result")
 
 
 def get(url):
@@ -81,11 +88,64 @@ def names_by_file(path, rows):
     return sorted({r["Board"] for r in rows if start(r["File"]) == start(path)})
 
 
+def names_of(sensors):
+    """{kind: names}. Some names depend on the others: Pump Fan is Pump Fan #1 if there is a second one."""
+    names = {kind: [s.name for s in sensors if s.kind == kind] for kind in bios.KINDS}
+    return {**names, "control": names["fan"]}                                   # and it stays #1 if #2 can't be controlled
+
+
+def in_order(pairs):
+    return sorted(pairs, key=lambda x: (bios.KINDS.index(x.kind), x.input is None, str(x.input).rjust(3)))
+
+
+def in_both_words(maker, chip, sensors):
+    """[Pair] of the names in the BIOS and the same names as LibreHardwareMonitor writes them."""
+    names, out = names_of(sensors), []
+    for s in sensors:
+        want = maker.in_lhm(s.kind, s.name, names[s.kind], chip)
+        factor = f"  x {number(s.factor)}" if s.factor and s.input is not None else ""
+        out.append(Pair(s.kind, s.input, s.name + factor, want, s.note if s.input is None else "same" if want == s.name else "reworded"))
+    return in_order(out)
+
+
+def bare(name):
+    """What is left to compare of a name: CPU Fan 1, CPU_FAN and CPU_FAN1 are the same header, and so are CPU Optional Fan, CPU Fan 2(M.2 Fan) and CPU_FAN2."""
+    name = re.sub(r"\(.*\)|[^A-Z0-9+.]", "", name.upper())
+    for long, short in (("CHASSIS", "CHA"), ("SYSTEM", "SYS"), ("PUMPFAN", "PUMP"), ("OPTIONAL", "OPT"), ("CPUOPTFAN", "CPUFAN2")):
+        name = name.replace(long, short)
+    return re.sub(r"(?<=FAN)1$", "", name)
+
+
+def first_side(maker):
+    """Where the first list of names is from: Gigabyte's BIOS has them in a table for all pages."""
+    return getattr(maker, "FIRST_SIDE", "text page")
+
+
+def both_pages(maker, chip, text, drawn):
+    """[Pair] of the names on the text page and on the graphical page."""
+    here, kinds = collections.defaultdict(lambda: ([], [])), {s.kind for s in drawn}
+    alike = getattr(maker, "one_thing", lambda kind, a, b: False)
+    for side, sensors in enumerate((text, drawn)):
+        for s in sensors:
+            if s.kind in kinds and s.input is not None and s.name not in here[s.kind, s.input][side]:
+                here[s.kind, s.input][side].append(s.name)
+    out = []
+    for (kind, place), (left, right) in here.items():
+        said = [{bare(n) for n in names} | {maker.in_lhm(kind, n, names, chip).lower() for n in names} for names in (left, right)]
+        if not right:
+            result = f"only {'in' if 'table' in first_side(maker) else 'on'} the {first_side(maker)}"
+        elif not left:
+            result = "only on the graphical page"
+        else:
+            result = "same" if said[0] & said[1] or any(alike(kind, a, b) for a in left for b in right) else "DIFFERENT"
+        out.append(Pair(kind, place, " / ".join(left), " / ".join(right), result))
+    return in_order(out)
+
+
 def compare(maker, chip, sensors, shown, board):
     """[Line]. shown is what lhm.Settings gives for this board."""
     built_in, supplies = maker.BUILT_IN.get(chip, {}), maker.SUPPLIES.get(chip, {})
-    names = {kind: [s.name for s in sensors if s.kind == kind] for kind in bios.KINDS}
-    names["control"] = names["fan"]                                             # Pump Fan #1 stays #1 if #2 can't be controlled
+    names = names_of(sensors)
     plain = getattr(maker, "plain", str)
     also = {}                                                                   # places by number: the one with the right name, otherwise the first
     for s in sensors:
@@ -135,16 +195,31 @@ def compare(maker, chip, sensors, shown, board):
         why = getattr(maker, "explained", lambda *a: "")(kind, place, found, chip)
         lines.append(Line(kind, place, "", None, found.name, found.factor * built_in.get(place, 1) if kind == "voltage" else None,
                           "supply inside the chip" if kind == "voltage" and place in supplies else f"not in the BIOS: {why}" if why else "not in the BIOS"))
-    return sorted(lines, key=lambda x: (bios.KINDS.index(x.kind), x.input is None, str(x.input).rjust(3)))
+    return in_order(lines)
 
 
 def number(x):
     return "" if x is None else f"{x:.3f}".rstrip("0").rstrip(".")
 
 
-def show(lines):
+def differs(result):
+    return not result.startswith(("same", "supply inside the chip"))
+
+
+def show_pairs(pairs, left, right, only=False):
+    """Prints two names per input. Returns the number of each result."""
+    print(f"\n    {'':18}{left:30}{right}")
+    for x in pairs:
+        if differs(x.result) or not only:
+            print(f"    {x.kind:12}{'' if x.input is None else x.input:>4}  {x.left:28.28}  {x.right:28.28}  {x.result}")
+    return collections.Counter(x.result for x in pairs)
+
+
+def show(lines, only=False):
     print(f"\n    {'':18}{'BIOS':30}{'LibreHardwareMonitor':30}")
     for x in lines:
+        if only and not differs(x.result):
+            continue
         left = f"{x.bios:18.18} {'x ' + number(x.factor) if x.factor and x.input is not None else '':9}"
         right = f"{x.lhm:21} {'x ' + number(x.lhm_factor) if x.lhm_factor else '':8}"
         print(f"    {x.kind:12}{'' if x.input is None else x.input:>4}  {left}  {right}{x.result}")
@@ -153,8 +228,40 @@ def show(lines):
     return counts
 
 
-def check(blob, path, board, rows, models, settings):
-    """Prints the comparison for one BIOS. False if something is different or can't be read."""
+def show_names(maker, chips, only):
+    for chip, sensors in chips.items():
+        print(f"\n  {chip}: what the BIOS says, and the same in LibreHardwareMonitor's words")
+        pairs = in_both_words(maker, chip, sensors)
+        print(f"\n  {show_pairs(pairs, 'BIOS', 'LibreHardwareMonitor', only)['reworded']} of {len(pairs)} names are reworded")
+
+
+def pages_of(maker, blob):
+    """{chip: [Pair]}, or why there is nothing to compare."""
+    if b"<SioHwmSetting" in blob:
+        return "This is a file of ASRock's program, not a BIOS."
+    found = maker.pages(bios.modules(blob))
+    return found if isinstance(found, str) else {chip: both_pages(maker, chip, *sides) for chip, sides in found.items()}
+
+
+def show_pages(maker, blob, only):
+    """Prints the names on both pages. False if they are different."""
+    found = pages_of(maker, blob)
+    if isinstance(found, str):
+        print(f"\n  {found}")
+        return True
+    different = 0
+    for chip, pairs in found.items():
+        print(f"\n  {chip}: {first_side(maker)} and graphical page of the BIOS")
+        counts = show_pairs(pairs, first_side(maker), "graphical page", only)
+        print("\n  " + "; ".join(f"{v} {k}" for k, v in counts.most_common()))
+        different += counts["DIFFERENT"]
+    if different:
+        print("  The BIOS alone doesn't say which page is right. The names printed on the board do, they are in its manual.")
+    return not different
+
+
+def check(blob, path, board, rows, models, settings, views=("compare",), only=False):
+    """Prints the views for one BIOS. False if something is different or can't be read."""
     try:
         maker, names, chips = read(blob)
     except (struct.error, lzma.LZMAError, zipfile.BadZipFile, ValueError) as e:
@@ -167,10 +274,17 @@ def check(blob, path, board, rows, models, settings):
     if not chips:
         print("  no sensor table found. README.md says which boards have one.")
         return False
+    good = True
+    if "names" in views:
+        show_names(maker, chips, only)
+    if "pages" in views:
+        good = show_pages(maker, blob, only)
+    if "compare" not in views:
+        return good
     if not names:
         print("  this BIOS doesn't have the board's name. Please give it: --board NAME")
         return False
-    good, groups = True, []                                         # names that get the same settings are shown once
+    groups = []                                         # names that get the same settings are shown once
     for name in names:
         model = lhm.model_of([name], models)
         shown = {chip: settings_for(settings, maker, chip, name, model) for chip in chips}
@@ -184,14 +298,14 @@ def check(blob, path, board, rows, models, settings):
             print(f"\n  {', '.join(group)}: not in LibreHardwareMonitor. This is what it shows for boards it doesn't know:")
             for chip, sensors in chips.items():
                 print(f"  {chip}")
-                show(compare(maker, chip, sensors, shown[chip], group[0]))
+                show(compare(maker, chip, sensors, shown[chip], group[0]), only)
             continue
         ours = any(r["Board"].lower() in {n.lower() for n in group} for r in rows)
         print(f"\n  {', '.join(group)}" + ("" if ours else " (LibreHardwareMonitor's settings for this board were not made from the BIOS)"))
         wrong = 0
         for chip, sensors in chips.items():
             print(f"  {chip}")
-            wrong += sum(v for k, v in show(compare(maker, chip, sensors, shown[chip], group[0])).items() if k.isupper())
+            wrong += sum(v for k, v in show(compare(maker, chip, sensors, shown[chip], group[0]), only).items() if k.isupper())
         print("  Result: " + (f"{wrong} differences" if wrong else "no differences"))
         good &= not wrong
     return good
@@ -241,6 +355,32 @@ def everything(rows, folder, models, settings, out, workers):
             w.writerow(("Board", "BIOS", "Chip", "Kind", "Input", "Name in the BIOS", "Factor", "Name in LHM", "Factor in LHM", "Result"))
             w.writerows((*x[:4], "" if x[4] is None else x[4], x[5], number(x[6]), x[7], number(x[8]), x[9]) for x in lines)
     return counts, bad
+
+
+def pages_of_file(job):
+    group, path = job
+    with open(path, "rb") as f:
+        return group, pages_of(MAKERS[group[0]], f.read())
+
+
+def every_page(rows, folder, out, workers):
+    """--folder with --show pages: writes inputs/pages.csv, both pages of all boards where the script can read both."""
+    files, lines, counts = {}, [], collections.Counter()
+    for r in rows:
+        if r["Maker"] in BOTH_PAGES:
+            files.setdefault((r["Maker"], r["File"]), []).append(r)
+    with concurrent.futures.ProcessPoolExecutor(workers) as pool:
+        for (maker, name), found in pool.map(pages_of_file, [((m, f), os.path.join(folder, m.lower(), f)) for m, f in files], chunksize=2):
+            for row in files[maker, name]:
+                counts[maker, found if isinstance(found, str) else "boards"] += 1
+                for chip, pairs in () if isinstance(found, str) else found.items():
+                    counts.update((maker, x.result) for x in pairs)
+                    lines += [(maker, row["Board"], row["BIOS"], chip, x.kind, x.input, x.left, x.right, x.result) for x in pairs]
+    with open(os.path.join(out, "pages.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(("Maker", "Board", "BIOS", "Chip", "Kind", "Input", "Text page or sensor table", "Graphical page", "Result"))
+        w.writerows(lines)
+    return counts
 
 
 def published(folder):
@@ -322,6 +462,8 @@ def main():
     p.add_argument("--branch", metavar="NAME")
     p.add_argument("--lhm", metavar="DIR")
     p.add_argument("--tables", action="store_true")
+    p.add_argument("--show", choices=(*VIEWS, "all"), default="compare")
+    p.add_argument("--only-differences", action="store_true")
     p.add_argument("--folder", help=argparse.SUPPRESS)
     p.add_argument("--out", default=os.path.join(HERE, "inputs"), help=argparse.SUPPRESS)
     p.add_argument("--jobs", type=int, default=os.cpu_count(), help=argparse.SUPPRESS)
@@ -331,6 +473,10 @@ def main():
     if not (a.what or a.random or a.folder or a.tables):
         p.print_help()
         return 2
+    views = VIEWS if a.show == "all" else (a.show,)
+    if a.folder and a.show == "pages":
+        print(*(f"{v:6} {k[0]}: {k[1]}" for k, v in sorted(every_page(boards, a.folder, a.out, a.jobs).items(), key=lambda x: (x[0][0], -x[1]))), sep="\n")
+        return 0
     files = [w for w in a.what if os.path.isfile(w)]
     rows = random.sample(boards, a.random) if a.random else []
     for wanted in (w for w in a.what if w not in files):
@@ -339,7 +485,9 @@ def main():
             close = sorted({r["Board"] for r in boards if wanted.lower() in r["Board"].lower()})
             sys.exit(f"{wanted} is neither a file nor a name in boards.csv." + (f" Similar names: {', '.join(close[:20])}" if close else ""))
         rows += found
-    models, settings = lhm.models(source(a.lhm, a.branch, "Identification.cs")), lhm.Settings(source(a.lhm, a.branch, "SuperIOHardware.cs"))
+    models = settings = None
+    if "compare" in views or a.tables or a.folder:
+        models, settings = lhm.models(source(a.lhm, a.branch, "Identification.cs")), lhm.Settings(source(a.lhm, a.branch, "SuperIOHardware.cs"))
     if a.tables:
         tables = {k: v for k, v in published(a.out).items() if not a.maker or k[0] == a.maker}
         return 0 if show_tables(by_tables(tables, models, settings)) else 1
@@ -351,7 +499,7 @@ def main():
     for path in files:
         print(f"\n{path}")
         with open(path, "rb") as f:
-            good &= check(f.read(), path, a.board, boards, models, settings)
+            good &= check(f.read(), path, a.board, boards, models, settings, views, a.only_differences)
     for row in rows:
         print(f"\n{row['Board']}, BIOS {row['BIOS']}: {row['Link']}")
         if row["Link"].startswith(getattr(MAKERS[row["Maker"]], "BY_HAND", ())):
@@ -365,7 +513,7 @@ def main():
             good = False
             continue
         print("  SHA-256 as in boards.csv" if hashlib.sha256(blob).hexdigest() == row["SHA-256"] else "  not the file that boards.csv was made from (other SHA-256)")
-        good &= check(blob, row["File"], [row["Board"]], boards, models, settings)
+        good &= check(blob, row["File"], [row["Board"]], boards, models, settings, views, a.only_differences)
     return 0 if good else 1
 
 

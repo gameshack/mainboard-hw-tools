@@ -30,7 +30,7 @@ import struct
 
 import ami
 import x86
-from bios import Sensor, lines, texts
+from bios import Sensor, graphical_modules, lines, texts
 
 MAKER = "Sapphire"
 SERVER = "https://cdn.sapphiretech.global/assets/bios/"
@@ -46,9 +46,10 @@ LABELS = {CHIP: "NCT6796DR", OTHER: "NCT6798D", "NCT5532D": "NCT6779D"}
 PLACES = {0x490: 2, 0x491: 1, 0x492: 3, 0x493: 4, 0x494: 5, 0x495: 6, 0x496: 8, 0x4A2: 24}          # temperatures
 UNNAMED = range(0x490, 0x496)                                       # on AM5 boards: shown on the NITRO+ X870EA, but as "CPU Temperature" and "System temperature3"
 CPU = {CHIP: 8, OTHER: 9, "NCT6793D": 17}                           # register 409, the CPU's own reading, which the chip also has as SMBUSMASTER0
-# the graphical page: fans and voltages by number. Not used: 3 "PCH 1.05V" and 8 "VTT" (the text page has other names for them), 6 and 7 (the chip's own)
+# the graphical page: fans and voltages by number. The text page has other names for NOT_USED. 6 and 7 are the chip's own
 FANS = ("CPU_FAN", "AIO_PUMP", "CHA_FAN1", "CHA_FAN2", "CHA_FAN3")
 VOLTAGES = {1: "+12V", 2: "+5V", 4: "Memory Voltage", 5: "+3.3V", 9: "CPU Vcore"}
+NOT_USED = {3: "PCH 1.05V", 8: "VTT"}
 FAN_PAGE = re.compile(rb"\x55\x48\x8b\xec\x48\x83\xec.\x48\x83\xf9\x05\x75")       # push rbp; mov rbp, rsp; sub rsp, n; cmp rcx, 5; jne
 VOLTAGE_PAGE = re.compile(rb"\x48\x83\xfb\x09\x0f\x87....\x0f\x84", re.S)             # cmp rbx, 9; ja; je
 
@@ -74,10 +75,10 @@ def voltage(body, address, number, answer):
     raise x86.Stop("too long")
 
 
-def graphical(mods):
+def graphical(mods, voltages=VOLTAGES):
     """[Sensor] of the graphical page's fans and voltages."""
     out = []
-    for body in (m.body for m in mods if m.name == "AMITSE" and m.body[:2] == b"MZ"):
+    for body in graphical_modules(mods):
         for _, address, size, at in x86.sections(body):
             for hit in FAN_PAGE.finditer(body, at, at + size):
                 for number, name in enumerate(FANS):
@@ -85,7 +86,7 @@ def graphical(mods):
                     machine.call(address + hit.start() - at, number)
                     out.append(Sensor("fan", name, place("fan", machine.reads), None, ""))
             for hit in VOLTAGE_PAGE.finditer(body, at, at + size):
-                for number, name in VOLTAGES.items():
+                for number, name in voltages.items():
                     (register, low), (_, high) = (voltage(body, address + hit.start() - at, number, answer) for answer in (40, 100))
                     out.append(Sensor("voltage", name, place("voltage", [register]), (high - low) / 60 / 8, ""))
     return out
@@ -152,24 +153,41 @@ def temperature(register, chip):
     return PLACES.get(register), "" if register in PLACES else f"register {register:03X} passes on another input, the BIOS doesn't say which"
 
 
-def read(mods):
-    """{chip: [Sensor]}"""
-    setup = ami.setup_of(mods)
-    boards, modules = board_names(mods), {m.name for m in mods}
-    chip = next((chip for name, chip in CHIPS.items() if name + "PeiInit" in modules), None)
-    if not setup or not boards or not chip or boards == ["SAPPHIRE B450M-E"]:
-        return {}
-    page, drawn = lines(setup, texts(setup)), graphical(mods)
-    out = []
+def chip_in(mods):
+    modules = {m.name for m in mods}
+    return next((chip for name, chip in CHIPS.items() if name + "PeiInit" in modules), None)
+
+
+def text_page(setup, chip):
+    """[(Sensor, shown, first register)]"""
+    page, out = lines(setup, texts(setup)), []
     for kind, text, registers, slope in ami.functions(setup, page):
         name, visible = page[text]
-        if visible and (not drawn or kind == "temperature" and registers[0] not in UNNAMED):
-            where, note = temperature(registers[0], chip) if kind == "temperature" else (place(kind, registers), "")
-            out.append(Sensor(kind, re.sub(r" (Speed|Temperature|temperature)$", "", name), where, slope / 8 if kind == "voltage" else None, note))
+        where, note = temperature(registers[0], chip) if kind == "temperature" else (place(kind, registers), "")
+        out.append((Sensor(kind, re.sub(r" (Speed|Temperature|temperature)$", "", name), where, slope / 8 if kind == "voltage" else None, note), visible, registers[0]))
+    return out
+
+
+def read(mods):
+    """{chip: [Sensor]}"""
+    setup, boards, chip = ami.setup_of(mods), board_names(mods), chip_in(mods)
+    if not setup or not boards or not chip or boards == ["SAPPHIRE B450M-E"]:
+        return {}
+    drawn = graphical(mods)
+    out = [s for s, visible, register in text_page(setup, chip) if visible and (not drawn or s.kind == "temperature" and register not in UNNAMED)]
     out += drawn
     fans = {s.input: s.name for s in out if s.kind == "fan"}
     driven = trixx_outputs(mods) if set(boards) & set(OTHER_MAKER) else outputs(mods) or setup_outputs(setup)
     return {chip: out + [Sensor("control", fans[n], n) for n in driven if n in fans]}
+
+
+def pages(mods):
+    """{chip: (sensors of the text page, sensors of the graphical page)}, or why there is nothing to compare."""
+    chip, drawn = chip_in(mods), graphical(mods, {**VOLTAGES, **NOT_USED})
+    if not drawn:
+        return "This BIOS has no graphical page that the script knows."
+    written = text_page(ami.setup_of(mods), chip)
+    return {chip: ([s for s, visible, _ in written if visible and s.kind != "temperature"], drawn)}
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words
