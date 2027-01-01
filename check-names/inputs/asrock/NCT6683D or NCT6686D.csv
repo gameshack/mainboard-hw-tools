@@ -328,7 +328,7 @@ X570 Creator,3.30,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
 X570 Creator,3.30,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
 X570 Creator,3.30,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
 X570 Creator,3.30,NCT6683D,voltage,3,DRAM,1,DIMM,1,same
-X570 Creator,3.30,NCT6683D,voltage,4,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Creator,3.30,NCT6683D,voltage,4,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Creator,3.30,NCT6683D,voltage,5,CPU_VDDCR_SOC,1,CPU SoC,1,same
 X570 Creator,3.30,NCT6683D,voltage,6,VPPM,2,VPPM,2,same
 X570 Creator,3.30,NCT6683D,voltage,7,+ 3.30V,1,+3.3V,1,same

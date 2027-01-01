@@ -331,7 +331,7 @@ def read(mods):
 VOLTAGES = {
     "CPU Vcore": "Vcore", "VCore": "Vcore", "+ 12.00V": "+12V", "12V": "+12V", "+ 5.00V": "+5V", "5V": "+5V", "+ 3.30V": "+3.3V", "3.3V": "+3.3V",
     "DRAM": "DIMM", "Vmemory": "DIMM", "VDD_CPU": "CPU VDD", "VDDP": "CPU VDDP", "CPU VDDCR_SOC": "CPU SoC", "CPU_VDDCR_SOC": "CPU SoC",
-    "VDDCR_SOC": "CPU SoC", "PREM_VDDCR_SOC": "CPU SoC (PREM_VDDCR_SOC)", "Vcore NB": "CPU SoC", "VDD_MISC": "VDD Misc", "+1.8V PROC": "CPU 1.8V",
+    "VDDCR_SOC": "CPU SoC", "PREM_VDDCR_SOC": "Auxiliary SoC", "Vcore NB": "CPU SoC", "VDD_MISC": "VDD Misc", "+1.8V PROC": "CPU 1.8V",
     "+1.05V PROC": "CPU 1.05V", "+0.82V PCH": "Chipset 0.82V", "+1.05V PCH": "Chipset 1.05V", "+1.05V_PCH": "Chipset 1.05V",
     "+1.05V_PCH voltage": "Chipset 1.05V", "PCH": "Chipset 1.05V", "+1.05V_ALW": "+1.05V Standby", "+1.05V_RUN": "+1.05V",
     "VCCIN_AUX": "CPU Input Auxiliary", "VCCIN AUX": "CPU Input Auxiliary", "VCCSA": "CPU System Agent", "ATX+5VSB": "+5V Standby",

@@ -17,9 +17,9 @@ COMMITS = {
     "Gigabyte": ("LibreHardwareMonitor", "422a150391eed28e88dd81d47653fe6a2cc5f568"),
     "MSI": ("gameshack", "6a1f25b18ef545accd5eefde368ea083c949cf6b"),
     "ASUS": ("gameshack", "a92441684ac5a7bc31cca03d13eeaa90b298064d"),
-    "ASRock": ("gameshack", "7b2b0bff59f5f325442c412f7f1445ed406f557a"),
+    "ASRock": ("gameshack", "1946aa3658d2738fa012342ee0d24fff9c2ed5e7"),
     "NZXT": ("gameshack", "53159ddfd33ebf6fa7dec146070d242041bc4627"),
-    "Sapphire": ("gameshack", "e80a637a2e002d930d8f59a9f339f2f9b0cafb0e"),
+    "Sapphire": ("LibreHardwareMonitor", "aec4e92ed21fdf98fcb9f58c47d4c97d053f4cd2"),
     "Maxsun": ("gameshack", "dbf870389afbbc4e2cf3f576d693078e095fe9c1"),
 }
 

@@ -1153,7 +1153,7 @@ X570 Extreme4,5.60,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Extreme4,5.60,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Extreme4,5.60,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Extreme4,5.60,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-X570 Extreme4,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Extreme4,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Extreme4,5.60,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Extreme4,5.60,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Extreme4,5.60,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1182,7 +1182,7 @@ X570 PG Velocita,5.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 PG Velocita,5.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 PG Velocita,5.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 PG Velocita,5.01,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-X570 PG Velocita,5.01,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 PG Velocita,5.01,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 PG Velocita,5.01,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 PG Velocita,5.01,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 PG Velocita,5.01,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1211,7 +1211,7 @@ X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
-X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Phantom Gaming 4 WiFi ax,5.50,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1238,7 +1238,7 @@ X570 Phantom Gaming 4S,4.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
-X570 Phantom Gaming 4S,4.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Phantom Gaming 4S,4.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Phantom Gaming 4S,4.50,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Phantom Gaming 4S,4.50,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1265,7 +1265,7 @@ X570 Phantom Gaming X,5.63,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Phantom Gaming X,5.63,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Phantom Gaming X,5.63,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Phantom Gaming X,5.63,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-X570 Phantom Gaming X,5.63,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Phantom Gaming X,5.63,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Phantom Gaming X,5.63,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Phantom Gaming X,5.63,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Phantom Gaming X,5.63,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1294,7 +1294,7 @@ X570 Pro4,5.60,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Pro4,5.60,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Pro4,5.60,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Pro4,5.60,NCT679x,voltage,11,,,VPPM,4,not in the BIOS
-X570 Pro4,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Pro4,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Pro4,5.60,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Pro4,5.60,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Pro4,5.60,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1321,7 +1321,7 @@ X570 Steel Legend,5.50,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Steel Legend,5.50,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Steel Legend,5.50,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Steel Legend,5.50,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-X570 Steel Legend,5.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Steel Legend,5.50,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Steel Legend,5.50,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Steel Legend,5.50,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Steel Legend,5.50,NCT679x,temperature,2,M/B,,Motherboard,,same
@@ -1350,7 +1350,7 @@ X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,6,DRAM,1,DIMM,1,same
 X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,11,VPPM,4,VPPM,4,same
-X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,12,PREM_VDDCR_SOC,1,Auxiliary SoC,1,same
 X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,13,VDDP,1,CPU VDDP,1,same
 X570 Steel Legend WiFi ax,5.60,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
 X570 Steel Legend WiFi ax,5.60,NCT679x,temperature,2,M/B,,Motherboard,,same

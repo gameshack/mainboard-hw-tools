@@ -9,7 +9,7 @@ LibreHardwareMonitor (LHM) needs to know for every board what its sensor chip me
 | ASUS | 830 | branch [asus-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asus-board-names) |
 | ASRock | 403 | branch [asrock-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/asrock-board-names) |
 | NZXT | 10 | branch [nzxt-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/nzxt-board-names) |
-| Sapphire | 21 | branch [sapphire-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/sapphire-board-names) |
+| Sapphire | 21 | in master since [#2753](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2753) |
 | Maxsun | 17 | branch [maxsun-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/maxsun-board-names) |
 
 For 204 more ASRock boards there is no BIOS file at hand. Their names come from ASRock's own program, see [below](#asrocks-own-program).
