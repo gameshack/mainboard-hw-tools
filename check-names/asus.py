@@ -157,9 +157,11 @@ def read(mods):
             place = (NCT6701D if new else NCT6798D if half else {}).get(code, TEMPERATURES.get(code))
         out.append(Sensor(kind, name, place, factor, "" if place is not None else "LibreHardwareMonitor doesn't read this input"))
     controlled = [(n, p) for n, p in headers if "Optional" not in n]              # CPU_OPT follows the CPU fan's output
-    order = [p for n, p in controlled if p == 1] + [p for n, p in controlled if p != 1]
-    if not ite and outputs(mods) == order:
-        out += [Sensor("control", n, p) for n, p in controlled]
+    listed = [] if ite else outputs(mods)
+    for known in (controlled, [(n, p) for n, p in controlled if re.match("CPU|Chassis", n)]):                     # pumps are missing from many lists
+        if listed and listed == [p for n, p in known if p == 1] + [p for n, p in known if p != 1]:
+            out += [Sensor("control", n, p) for n, p in known]
+            break
     return {chip: out}
 
 

@@ -13,10 +13,12 @@ are the input, and the two values give the factor. The names are the ones on the
 
 Some registers only pass on a temperature that the chip's setup has selected. The module NCT...PeiInit writes these selections, in one of three ways:
 from a table [index, and, or], with one call per register, or straight through the ports.
+The outputs that control the fans come from the BIOS's fan settings (asrock_outputs.py), and the second page with fans from asrock_ui.py.
 Many boards from AM4 and LGA1700 and most older ones don't have their own name in the BIOS. For these, boards.csv or --board gives it."""
 import re
 import struct
 
+import asrock_outputs
 import asrock_ui
 import x86
 from bios import Sensor, lines, texts
@@ -26,11 +28,12 @@ SERVER = "https://download.asrock.com/BIOS/"
 SETUP = "899407d7"
 RECORD, LOADED = 0x10000000, 0x60000000                             # made-up addresses: where a sensor's function puts its value, what pointers in the module point to
 KINDS = {1: "voltage", 3: "fan", 4: "temperature"}
+ONLY_DRAWN = "only the graphical page has it"
 FAN_ROW = 0x36                                                      # see fan_tables
 SUPPLIES = {chip: {2: "AVCC", 3: "+3.3V", 7: "+3V Standby", 8: "CMOS Battery"} for chip in ("NCT679x", "NCT6776F")}
 BUILT_IN = {"NCT6683D": {0: 12, 1: 5, 4: 2}, "NCT6686D": {0: 12, 1: 5, 4: 2}}           # LibreHardwareMonitor multiplies these inputs in Nct677X.cs
 # the names of the chips in LibreHardwareMonitor. NCT679x: one of those that share their settings in SuperIOHardware.cs
-LABELS = {"NCT679x": "NCT6796D", "NCT5585D": "NCT6796DR", "second NCT55xx": "NCT6796DR", "its NCT5585D": "NCT5585D"}
+LABELS = {"NCT679x": "NCT6796D", "NCT5585D": "NCT6796DR", "second NCT55xx": "NCT6796DR", "its NCT5585D": "NCT5585D", "NCT5567D": "NCT6793D"}
 # where LibreHardwareMonitor has these temperatures. The last three depend on the chip
 PLACES = {"PECI0": 0, "CPUTIN": 1, "SYSTIN": 2, "AUXTIN0": 3, "AUXTIN1": 4, "AUXTIN2": 5, "AUXTIN3": 6, "TSENSOR": "TSENSOR", "SMBUSMASTER0": "SMBUSMASTER0"}
 ALSO = {"TSENSOR": (24, 7), "SMBUSMASTER0": (8, 9, 17)}             # their numbers, on boards that LibreHardwareMonitor had before. Its "TSENSOR" (8) is AUXTIN4
@@ -319,6 +322,11 @@ def chips_of(mods):
     return main, "NCT6686D" if any(m.name.startswith("NCT6686D") for m in mods) else "NCT6683D"
 
 
+def another(mods):
+    """The NCT55xx next to an NCT679x. To LibreHardwareMonitor an NCT5567D is an NCT6793D; the others have the same ID as the main chip."""
+    return "NCT5567D" if any(m.name.startswith("NCT5567D") for m in mods) else "second NCT55xx"
+
+
 def read(mods):
     """{chip: [Sensor]}"""
     setup = max((m.body for m in mods if m.guid.hex.startswith(SETUP) and m.body[:2] == b"MZ"), key=len, default=b"")
@@ -355,23 +363,67 @@ def read(mods):
             if offset:
                 where, note = None, f"the BIOS adds {offset / 10:g} degrees, LibreHardwareMonitor can't"
         out.setdefault(which, []).append(Sensor(kind, name, where, factor if kind == "voltage" else None, note))
+    for which, sensors in controls(mods, setup, out, main, second).items():
+        out.setdefault(which, []).extend(sensors)
     return out
+
+
+def header(name):
+    """What is left to compare of a fan's name: the page's CHA_FAN1 is "Chassis Fan 1" in the settings."""
+    name = re.sub(r"[^A-Z0-9]", "", re.sub(r"\(.*\)", "", name.upper())).replace("WATERPUMP", "WPUMP")
+    name = name.replace("CHAFAN", "CHASSISFAN").replace("SYSFAN", "SYSTEMFAN")
+    name = re.sub(r"^CPUOPT(IONAL)?(FAN)?(WPUMP)?$", "CPUOPT", re.sub(r"^VRFAN", "VRMFAN", name))
+    return re.sub(r"(?<=FAN)1$", "", re.sub(r"^(AIOPUMP|WPUMP)FAN$", r"\1", name))
+
+
+def controls(mods, setup, found, main, second):
+    """{chip: [Sensor]} of the outputs, from the fan settings. An output gets the name that the page has for the fan."""
+    out, pages_names = {}, {header(s.name): s.name for sensors in found.values() for s in sensors if s.kind == "fan"}
+    inputs = {(chip, s.name): s.input for chip, sensors in found.items() for s in sensors if s.kind == "fan"}
+    lines, extra = asrock_outputs.outputs(mods, setup), another(mods)
+    ports = {line[2] for line in lines} - {0xA20}
+    first = 0x295 if 0x295 in ports else min(ports, default=0)      # a board's only chip can be at another port
+    for place, names, port, number in lines:
+        chip = second if port == 0xA20 else main if port == first else extra
+        fans = [pages_names[header(n)] for n in names if header(n) in pages_names]
+        if m := re.fullmatch(r"(.* )1 ?& ?2", names[0]):            # one setting for two headers
+            fans = [pages_names[header(m[1] + n)] for n in "12" if header(m[1] + n) in pages_names]
+        if not fans and chip not in (extra, "NCT5585D"): # maybe the header isn't there, the page shows no speed for it
+            out.setdefault(chip, []).append(Sensor("control", names[0], None, note=f"output {number}, but the page shows no speed for this header"))
+            continue
+        twins = {n for p, others, where, n in lines if others == names and p != place and where == port}
+        if fans and number != inputs.get((chip, fans[0])) in twins: # some pages have the settings of two boards
+            out.setdefault(chip, []).append(Sensor("control", fans[0], None, note=f"output {number} has another setting with this name"))
+            continue
+        for name in dict.fromkeys(fans or names[:1]):
+            out.setdefault(chip, []).append(Sensor("control", name, number))
+    if other := out.get(extra):                                     # the text page doesn't have the fans of a second NCT55xx
+        names = {header(s.name): s.name for s in other}
+        for name, chip, register in asrock_ui.fans(mods):
+            if chip and header(name) in names:
+                other.append(Sensor("fan", names[header(name)], input_of(register), note=ONLY_DRAWN))
+    return out
+
+
+def input_of(register):
+    """The number of the input with this fan register."""
+    if register >= x86.SECOND_CHIP:
+        return (register & 0xFFFF) - 0x140 >> 1
+    number = register - (0x656 if register >= 0x656 else 0x4C0) >> 1
+    return 6 if number == 7 else number
 
 
 def pages(mods):
     """{chip: (sensors of the text page, sensors of the graphical page)}, or why there is nothing to compare. Only the fans: the graphical page's
     temperatures and voltages aren't read."""
     (main, second), drawn = chips_of(mods), {}
-    for name, register in asrock_ui.fans(mods):
-        if register >= x86.SECOND_CHIP:
-            drawn.setdefault(second, []).append(Sensor("fan", name, (register & 0xFFFF) - 0x140 >> 1))
-        else:
-            number = register - (0x656 if register >= 0x656 else 0x4C0) >> 1
-            drawn.setdefault(main, []).append(Sensor("fan", name, 6 if number == 7 else number))
+    for name, chip, register in asrock_ui.fans(mods):
+        which = second if register >= x86.SECOND_CHIP else another(mods) if chip else main
+        drawn.setdefault(which, []).append(Sensor("fan", name, input_of(register)))
     if not drawn:
-        return "The script can't read the graphical page of this BIOS."
+        return "The script finds no fan speeds on the graphical page of this BIOS."
     written = read(mods)
-    return {chip: ([s for s in written.get(chip, []) if s.kind == "fan"], sensors) for chip, sensors in drawn.items()}
+    return {chip: ([s for s in written.get(chip, []) if s.kind == "fan" and s.note != ONLY_DRAWN], sensors) for chip, sensors in drawn.items()}
 
 
 # ------------------------------------------------------------------ the same names in LibreHardwareMonitor's words
@@ -445,5 +497,5 @@ def on_purpose(sensor, found, chip, board):
 def explained(kind, place, found, chip):
     """Entries that LibreHardwareMonitor has and the BIOS page doesn't."""
     if kind == "control":
-        return "the page has no outputs. An output has the number of its fan input"
+        return "the script found no fan setting for this output"
     return ""

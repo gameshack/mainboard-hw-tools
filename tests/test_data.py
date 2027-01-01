@@ -25,7 +25,7 @@ def read(path):
 
 def line_of(result):
     result = re.split(":|, but ", result)[0]
-    return "not on this chip" if result in NOT_HERE else SAME if result == "same, other words" else result if result in (
+    return "not on this chip" if result in NOT_HERE else "header without a speed" if result.startswith("output ") else SAME if result == "same, other words" else result if result in (
         "same", "supply inside the chip", "two names for one input", "not in the BIOS", "on purpose") else UNREADABLE
 
 

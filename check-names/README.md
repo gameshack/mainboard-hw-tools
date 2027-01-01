@@ -77,19 +77,32 @@ Many BIOSes show the sensors in two places: on a **text page**, the classic list
 
 | On both pages | Gigabyte | ASRock | NZXT | Sapphire | Maxsun |
 |---|---|---|---|---|---|
-| boards compared | 973 | 290 | 7 | 22 | 12 |
-| same name | 11,730 | 1,336 | 45 | 170 | 42 |
+| boards compared | 973 | 295 | 7 | 22 | 12 |
+| same name | 11,730 | 1,362 | 45 | 170 | 42 |
 | different names | 21 | 12 | 0 | 44 | 11 |
 | input only on the text page, or in the table | 4,554 | 0 | 5 | 16 | 9 |
-| input only on the graphical page | 0 | 5 | 0 | 50 | 87 |
+| input only on the graphical page | 0 | 17 | 0 | 50 | 87 |
 
-- All boards: [inputs/pages.csv](inputs/pages.csv). For ASRock and NZXT only the fans are compared, the script doesn't read the other sensors of their graphical page. On the remaining boards it can't read the page, or there is none.
+- All boards: [inputs/pages.csv](inputs/pages.csv). For ASRock and NZXT only the fans are compared, the script doesn't read the other sensors of their graphical page. On the remaining boards it finds no fan speeds there. On many of them the page only has the fan curves ("FAN-Tastic Tuning").
 - **ASRock, NZXT, Sapphire, Maxsun:** each page is a program of its own, with its own list of names.
 - **Gigabyte:** the names for LHM are from the sensor table, which serves all pages. The graphical page has a page per fan and an overview, with texts of their own, and the script compares those with the table. The differences: the chipset's fan is SYS_FAN3 in the table and PCH_FAN on the page (X570, TRX40; LHM has "PCH Fan"), SYS_FAN2A is called SYS_FAN2 on the page of the Z690 UD and B660 DS3H boards, and one voltage on the X299 AORUS Gaming.
-- **Neither page is always right.** On Sapphire's AM5 boards it is the graphical one: the fan settings and the number of headers fit it. On ASRock's B360M Pro4, H310CM-HDV and H310CM-DVS it is the text page: their manuals ([B360M Pro4](https://www.manualslib.es/manual/648318/Asrock-B360M-Pro4.html), [H310CM](https://www.mediaexpert.pl/products/files/19/1905607/ASROCK_H310CM-HDV.pdf)) have no header CHA_FAN3. If the pages disagree about your board, look at the names printed next to the headers.
-- On the Z690 Taichi and Z790 Taichi Lite the script mixes up the fans of the second chip on the text page. Their graphical page has the same names as LHM.
+- **Neither page is always right, but the [fan settings](#fan-outputs) tell.** On Sapphire's AM5 boards they fit the graphical page, and so does the number of headers. On ten ASRock boards with an Intel 300 series chipset (such as the B360M Pro4) they fit the text page. The manuals of the [B360M Pro4](https://www.manualslib.es/manual/648318/Asrock-B360M-Pro4.html) and the [H310CM boards](https://www.mediaexpert.pl/products/files/19/1905607/ASROCK_H310CM-HDV.pdf) agree: there is no header CHA_FAN3.
+- On the Z690 Taichi and Z790 Taichi Lite the script mixes up the fans of the second chip on the text page. Their graphical page and their fan settings have the same names as LHM.
 - On Maxsun's MS-eSport B860M WIFI and MS-H810M ECO X2 nobody adapted the text page to the board, so the script takes the names from the graphical one.
 - **ASUS:** both pages ask the same table, so there can't be a difference. **MSI:** both pages ask the same module, and the graphical one only has general names like "SYS Fan Speed". The script checks this in the file.
+
+## Fan outputs
+A header has an input for its speed and an output that controls the fan. They don't always have the same number: on most X99 boards from ASRock CHA_FAN3 has input 2 and output 4. If LHM gives the output another name, a fan program changes the wrong fan. Where the script gets the output from:
+
+| Maker | Source |
+|---|---|
+| ASRock, NZXT | the BIOS's fan settings. "CPU Fan 1 Setting" has a fixed place in the BIOS's variables, and a small program in the BIOS writes the curve to the chip when the computer starts. The script follows that program with a pretended chip, changes one fan's setting, and sees which output changes. This works on 399 of 403 ASRock boards and on all 10 from NZXT |
+| Sapphire, Maxsun | the same kind of program in the BIOS: it says which outputs are used |
+| MSI | the table with the names also has the outputs |
+| ASUS | a list of outputs in the BIOS. It leaves out most pump headers, and boards with an ITE chip don't have it |
+| Gigabyte | not compared, the table doesn't say it. In Gigabyte Control Center's own list, every output has the same header as in LHM |
+
+Your PC doesn't run any of the BIOS's code for this, and your chip isn't touched: the script goes through the instructions one by one and pretends to be the chip.
 
 ## ASRock's own program
 ASRock Motherboard Utility has a file for each board, with the names and inputs it shows, in its folder `_Conf`. The script reads these files too. The board's name isn't in them, so please give it:
@@ -101,7 +114,7 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 - All 204 boards: [inputs/asrock-program.csv](inputs/asrock-program.csv).
 - 206 boards are in both, the program and a BIOS. 1,677 voltages have the same input and factor in both, 28 don't. 426 temperatures are the same, 6 aren't.
 - On 19 boards the program shows more than the BIOS page (for example Vcore and the CPU temperature of the Z790 Riptide WiFi). LHM has these too, and in the tables they are "not in the BIOS".
-- Boards with a second chip of the same kind (Z490 Taichi, the Velocita boards) are complete only in the program: it says which chip a fan is on.
+- Some boards have a second chip next to an NCT679x (Z390 Taichi, Z490 Taichi, the Velocita boards). The BIOS shows its fans only on the graphical page and its voltages not at all. The program has both, but not for the Z390 boards.
 
 ## Look it up without running anything
 - [inputs/](inputs) has the result for every input of every board, one table per commit of the pull requests. ASRock's program has a table of its own.
@@ -110,12 +123,13 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 ## Result for all boards
 | Result | Gigabyte | MSI | ASUS | ASRock | NZXT | Sapphire | Maxsun | Meaning |
 |---|---|---|---|---|---|---|---|---|
-| same | 16,850 | 12,510 | 12,777 | 5,666 | 168 | 415 | 277 | LHM's name and factor are those of the BIOS |
+| same | 16,850 | 12,510 | 13,056 | 7,503 | 238 | 415 | 277 | LHM's name and factor are those of the BIOS |
 | supply inside the chip | 2,290 | 3,091 | 2,480 | 1,107 | 24 | 74 | 24 | 3.3 V standby, battery and others. They are the same on every board, and the BIOS doesn't show them. On ASUS boards also Vcore, if the table doesn't have it |
-| two names for one input | 0 | 47 | 0 | 0 | 0 | 1 | 0 | the BIOS shows the same input twice, LHM has one of the names or both |
+| two names for one input | 0 | 47 | 0 | 22 | 0 | 1 | 0 | the BIOS shows the same input twice, or has one setting for two headers. LHM has one of the names or both |
 | not on this chip | 0 | 982 | 2,368 | 0 | 0 | 0 | 0 | the BIOS reads it from the embedded controller, a DIMM, the CPU, the chipset or a further chip |
 | LHM can't read it | 60 | 0 | 97 | 166 | 15 | 21 | 11 | the register isn't in LHM's list for the chip, or the BIOS passes on another sensor without saying which |
-| not in the BIOS | 3 | 24 | 571 | 1,927 | 71 | 2 | 7 | mostly fan outputs: ASRock's page and ASUS's ITE boards don't say which output belongs to a fan (Gigabyte's table doesn't either, there the outputs are left out). The output with the fan's number is listed. On Maxsun boards it is the CPU's own temperature, which LHM shows on every board with this chip |
+| not in the BIOS | 3 | 24 | 292 | 102 | 1 | 2 | 7 | mostly fan outputs: the BIOS has no setting for the header or doesn't list its output, as on ASUS's ITE boards. LHM has the name of the fan input with the same number there. On Maxsun boards it is the CPU's own temperature, which LHM shows on every board with this chip |
+| header without a speed | 0 | 0 | 0 | 14 | 0 | 0 | 0 | the BIOS has a fan setting for it, but its monitor page doesn't show the header. Some pages have the settings of two boards |
 | on purpose | 160 | 7 | 0 | 2 | 0 | 0 | 0 | the reason is in the table of the board, see also below |
 | **different, missing** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | |
 
@@ -144,9 +158,10 @@ python check.py Z690PGVEL.xml --board "Z690 PG Velocita" --branch asrock-board-n
 | [bios.py](bios.py) | takes the BIOS image apart ([lzhuf.py](lzhuf.py) unpacks the older compression) |
 | [gigabyte.py](gigabyte.py), [msi.py](msi.py), [asus.py](asus.py), [asrock.py](asrock.py), [sapphire.py](sapphire.py), [maxsun.py](maxsun.py) | one reader per maker. The top of each file says where that maker's BIOS keeps names, inputs and factors. NZXT's boards have ASRock's BIOS |
 | [asrock_ui.py](asrock_ui.py) | the fans on ASRock's and NZXT's graphical page |
+| [asrock_outputs.py](asrock_outputs.py) | which output each of their fan settings controls |
 | [asrock_tool.py](asrock_tool.py) | the board files of ASRock's program |
 | [ami.py](ami.py) | the monitor page that Sapphire and Maxsun share |
 | [maxsun_ui.py](maxsun_ui.py) | the BIOS interface of Maxsun's newer boards, which reads the chip itself |
-| [x86.py](x86.py) | follows the code of ASRock's, Sapphire's and Maxsun's pages step by step, against a pretended chip |
+| [x86.py](x86.py) | follows the code of ASRock's, Sapphire's and Maxsun's BIOS step by step, against a pretended chip |
 | [lhm.py](lhm.py) | reads LHM's source code: walks through the switches in SuperIOHardware.cs the way the program does |
 | [check.py](check.py) | compares both |

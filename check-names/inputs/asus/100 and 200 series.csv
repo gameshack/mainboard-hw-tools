@@ -21,10 +21,10 @@ B150 PRO GAMING,3805,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 B150 PRO GAMING,3805,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 B150 PRO GAMING,3805,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 B150 PRO GAMING,3805,NCT679x,fan,5,Water Pump,,Water Pump,,same
-B150 PRO GAMING,3805,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING,3805,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING,3805,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING,3805,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+B150 PRO GAMING,3805,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B150 PRO GAMING,3805,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B150 PRO GAMING,3805,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B150 PRO GAMING,3805,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 B150 PRO GAMING,3805,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
 B150 PRO GAMING/AURA,3805,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 B150 PRO GAMING/AURA,3805,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -48,10 +48,10 @@ B150 PRO GAMING/AURA,3805,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 B150 PRO GAMING/AURA,3805,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 B150 PRO GAMING/AURA,3805,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 B150 PRO GAMING/AURA,3805,NCT679x,fan,5,Water Pump,,Water Pump,,same
-B150 PRO GAMING/AURA,3805,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING/AURA,3805,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING/AURA,3805,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
-B150 PRO GAMING/AURA,3805,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+B150 PRO GAMING/AURA,3805,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B150 PRO GAMING/AURA,3805,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B150 PRO GAMING/AURA,3805,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B150 PRO GAMING/AURA,3805,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 B150 PRO GAMING/AURA,3805,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
 B150-A,3805,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 B150-A,3805,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -367,8 +367,8 @@ EX-B250-V7,1402,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
 EX-B250-V7,1402,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 EX-B250-V7,1402,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 EX-B250-V7,1402,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
-EX-B250-V7,1402,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-EX-B250-V7,1402,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+EX-B250-V7,1402,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B250-V7,1402,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 EX-B250-V7,1402,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
 EX-B250M-V3,1402,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 EX-B250M-V3,1402,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -832,9 +832,9 @@ PRIME B250-PRO,1205,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME B250-PRO,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME B250-PRO,1205,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME B250-PRO,1205,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-PRIME B250-PRO,1205,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME B250-PRO,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME B250-PRO,1205,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B250-PRO,1205,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B250-PRO,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B250-PRO,1205,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME B250-PRO,1205,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME B250M-A,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME B250M-A,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -990,9 +990,9 @@ PRIME H270-PRO,1205,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME H270-PRO,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME H270-PRO,1205,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME H270-PRO,1205,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-PRIME H270-PRO,1205,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME H270-PRO,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME H270-PRO,1205,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME H270-PRO,1205,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H270-PRO,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H270-PRO,1205,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME H270-PRO,1205,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME H270M-PLUS,1605,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME H270M-PLUS,1605,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1037,9 +1037,9 @@ PRIME Z270-K,1207,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME Z270-K,1207,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME Z270-K,1207,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z270-K,1207,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-PRIME Z270-K,1207,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z270-K,1207,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z270-K,1207,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z270-K,1207,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z270-K,1207,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z270-K,1207,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z270-K,1207,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME Z270-P,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME Z270-P,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1200,9 +1200,9 @@ STRIX B250F GAMING,1207,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded c
 STRIX B250F GAMING,1207,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
 STRIX B250F GAMING,1207,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
 STRIX B250F GAMING,1207,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
-STRIX B250F GAMING,1207,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX B250F GAMING,1207,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX B250F GAMING,1207,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX B250F GAMING,1207,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+STRIX B250F GAMING,1207,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+STRIX B250F GAMING,1207,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 STRIX B250F GAMING,1207,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 STRIX B250G GAMING,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 STRIX B250G GAMING,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1231,9 +1231,9 @@ STRIX B250H GAMING,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 STRIX B250H GAMING,1205,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 STRIX B250H GAMING,1205,NCT679x,fan,3,CPU Optional Fan Speed,,CPU Optional Fan,,same
 STRIX B250H GAMING,1205,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-STRIX B250H GAMING,1205,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX B250H GAMING,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX B250H GAMING,1205,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX B250H GAMING,1205,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+STRIX B250H GAMING,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+STRIX B250H GAMING,1205,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 STRIX B250H GAMING,1205,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 STRIX B250I GAMING,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 STRIX B250I GAMING,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1247,8 +1247,8 @@ STRIX B250I GAMING,1205,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
 STRIX B250I GAMING,1205,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 STRIX B250I GAMING,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 STRIX B250I GAMING,1205,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-STRIX B250I GAMING,1205,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX B250I GAMING,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX B250I GAMING,1205,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+STRIX B250I GAMING,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 STRIX B250I GAMING,1205,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 STRIX H270F GAMING,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 STRIX H270F GAMING,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1278,9 +1278,9 @@ STRIX H270F GAMING,1205,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded c
 STRIX H270F GAMING,1205,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
 STRIX H270F GAMING,1205,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
 STRIX H270F GAMING,1205,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
-STRIX H270F GAMING,1205,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX H270F GAMING,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX H270F GAMING,1205,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX H270F GAMING,1205,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+STRIX H270F GAMING,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+STRIX H270F GAMING,1205,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 STRIX H270F GAMING,1205,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 STRIX H270I GAMING,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 STRIX H270I GAMING,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1294,8 +1294,8 @@ STRIX H270I GAMING,1205,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
 STRIX H270I GAMING,1205,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 STRIX H270I GAMING,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 STRIX H270I GAMING,1205,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-STRIX H270I GAMING,1205,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX H270I GAMING,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX H270I GAMING,1205,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+STRIX H270I GAMING,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 STRIX H270I GAMING,1205,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 STRIX Z270I GAMING,1205,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 STRIX Z270I GAMING,1205,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1318,8 +1318,8 @@ STRIX Z270I GAMING,1205,NCT679x,temperature,,T_Sensor Temperature,,,,on the embe
 STRIX Z270I GAMING,1205,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 STRIX Z270I GAMING,1205,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 STRIX Z270I GAMING,1205,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-STRIX Z270I GAMING,1205,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-STRIX Z270I GAMING,1205,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+STRIX Z270I GAMING,1205,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+STRIX Z270I GAMING,1205,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 STRIX Z270I GAMING,1205,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 Z170 PRO GAMING,3805,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 Z170 PRO GAMING,3805,NCT679x,voltage,1,5V Voltage,5,+5V,5,same

@@ -253,7 +253,7 @@ class AsrockGraphicalPage(unittest.TestCase):
 
     def test_all_ways(self):
         for code in (self.BY_FUNCTION, self.IN_THE_CODE, self.WITHOUT_LEA):
-            self.assertEqual(asrock_ui.fans([self.module(code)]), [("CPU_FAN1", 0x4C2), ("CHA_FAN1", 0x4C0), ("CHA_FAN2", 0x4CC)], code)
+            self.assertEqual(asrock_ui.fans([self.module(code)]), [("CPU_FAN1", 0, 0x4C2), ("CHA_FAN1", 0, 0x4C0), ("CHA_FAN2", 0, 0x4CC)], code)
 
     def test_nothing_to_find(self):
         self.assertEqual(asrock_ui.fans([self.module("c3")]), [])                              # no code uses the table

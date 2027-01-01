@@ -869,9 +869,9 @@ PRIME H370M-PLUS,3201,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME H370M-PLUS,3201,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME H370M-PLUS,3201,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME H370M-PLUS,3201,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-PRIME H370M-PLUS,3201,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME H370M-PLUS,3201,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME H370M-PLUS,3201,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME H370M-PLUS,3201,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370M-PLUS,3201,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370M-PLUS,3201,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME H370M-PLUS,3201,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME J4005I-C,1810,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME J4005I-C,1810,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1004,9 +1004,9 @@ PRIME Z370-P,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME Z370-P,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME Z370-P,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z370-P,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-PRIME Z370-P,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z370-P,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z370-P,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-P,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-P,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z370-P,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME Z370-P II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME Z370-P II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1021,9 +1021,9 @@ PRIME Z370-P II,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME Z370-P II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME Z370-P II,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z370-P II,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-PRIME Z370-P II,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z370-P II,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z370-P II,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P II,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-P II,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-P II,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z370-P II,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME Z370M-PLUS II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRIME Z370M-PLUS II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1128,9 +1128,9 @@ PRIME Z390-P,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME Z390-P,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME Z390-P,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z390-P,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-PRIME Z390-P,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z390-P,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z390-P,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-P,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390-P,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390-P,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z390-P,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRIME Z390M-PLUS,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 PRIME Z390M-PLUS,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1146,9 +1146,9 @@ PRIME Z390M-PLUS,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 PRIME Z390M-PLUS,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 PRIME Z390M-PLUS,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z390M-PLUS,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-PRIME Z390M-PLUS,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z390M-PLUS,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-PRIME Z390M-PLUS,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390M-PLUS,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390M-PLUS,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390M-PLUS,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 PRIME Z390M-PLUS,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1187,10 +1187,10 @@ Pro WS C246-ACE,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 Pro WS C246-ACE,2203,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 Pro WS C246-ACE,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
 Pro WS C246-ACE,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
-Pro WS C246-ACE,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-Pro WS C246-ACE,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-Pro WS C246-ACE,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
-Pro WS C246-ACE,2203,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS C246-ACE,2203,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS C246-ACE,2203,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS C246-ACE,2203,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS C246-ACE,2203,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 Pro WS C246-ACE,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 Q370M-IM-A,0803,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 Q370M-IM-A,0803,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1321,8 +1321,8 @@ ROG MAXIMUS XI GENE,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG MAXIMUS XI GENE,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
 ROG MAXIMUS XI GENE,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
 ROG MAXIMUS XI GENE,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
-ROG MAXIMUS XI GENE,2203,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG MAXIMUS XI GENE,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG MAXIMUS XI GENE,2203,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG MAXIMUS XI GENE,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG MAXIMUS XI GENE,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B360-F GAMING,3301,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
@@ -1351,10 +1351,10 @@ ROG STRIX B360-F GAMING,3301,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
 ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
 ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
 ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
-ROG STRIX B360-F GAMING,3301,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-F GAMING,3301,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-F GAMING,3301,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-F GAMING,3301,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-F GAMING,3301,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B360-G GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX B360-G GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1369,9 +1369,9 @@ ROG STRIX B360-G GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,
 ROG STRIX B360-G GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-G GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-G GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX B360-G GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-G GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-G GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-G GAMING,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-G GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B360-H GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX B360-H GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1389,9 +1389,9 @@ ROG STRIX B360-H GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-H GAMING,3202,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
 ROG STRIX B360-H GAMING,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-H GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX B360-H GAMING,3202,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-H GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-H GAMING,3202,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-H GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1409,9 +1409,9 @@ ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B360-I GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX B360-I GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1426,8 +1426,8 @@ ROG STRIX B360-I GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
 ROG STRIX B360-I GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 ROG STRIX B360-I GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-I GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX B360-I GAMING,3202,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B360-I GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-I GAMING,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B360-I GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX B365-F GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX B365-F GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1474,9 +1474,9 @@ ROG STRIX B365-G GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,
 ROG STRIX B365-G GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX B365-G GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B365-G GAMING,2208,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX B365-G GAMING,2208,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B365-G GAMING,2208,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX B365-G GAMING,2208,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-G GAMING,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX B365-G GAMING,2208,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX H370-F GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX H370-F GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1504,10 +1504,10 @@ ROG STRIX H370-F GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
 ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
 ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
 ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
-ROG STRIX H370-F GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX H370-F GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX H370-F GAMING,3101,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX H370-F GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX H370-F GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX H370-I GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX H370-I GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1522,8 +1522,8 @@ ROG STRIX H370-I GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
 ROG STRIX H370-I GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 ROG STRIX H370-I GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX H370-I GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX H370-I GAMING,3202,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX H370-I GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-I GAMING,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX H370-I GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1668,8 +1668,8 @@ ROG STRIX Z370-I GAMING,3005,NCT679x,temperature,,T_Sensor Temperature,,,,on the
 ROG STRIX Z370-I GAMING,3005,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 ROG STRIX Z370-I GAMING,3005,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX Z370-I GAMING,3005,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX Z370-I GAMING,3005,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX Z370-I GAMING,3005,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-I GAMING,3005,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX Z370-I GAMING,3005,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1761,9 +1761,9 @@ ROG STRIX Z390-H GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX Z390-H GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX Z390-H GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 ROG STRIX Z390-H GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-ROG STRIX Z390-H GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX Z390-H GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX Z390-H GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 ROG STRIX Z390-H GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1785,8 +1785,8 @@ ROG STRIX Z390-I GAMING,3006,NCT679x,temperature,,T_Sensor Temperature,,,,on the
 ROG STRIX Z390-I GAMING,3006,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
 ROG STRIX Z390-I GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX Z390-I GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-ROG STRIX Z390-I GAMING,3006,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
-ROG STRIX Z390-I GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-I GAMING,3006,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
 ROG STRIX Z390-I GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B360-PLUS GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B360-PLUS GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1801,9 +1801,9 @@ TUF B360-PLUS GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,sam
 TUF B360-PLUS GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF B360-PLUS GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PLUS GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF B360-PLUS GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PLUS GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PLUS GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PLUS GAMING,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PLUS GAMING,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PLUS GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B360-PLUS GAMING S,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B360-PLUS GAMING S,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1818,9 +1818,9 @@ TUF B360-PLUS GAMING S,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,s
 TUF B360-PLUS GAMING S,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF B360-PLUS GAMING S,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PLUS GAMING S,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF B360-PLUS GAMING S,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PLUS GAMING S,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PLUS GAMING S,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING S,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PLUS GAMING S,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B360-PRO GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B360-PRO GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1835,9 +1835,9 @@ TUF B360-PRO GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 TUF B360-PRO GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF B360-PRO GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PRO GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF B360-PRO GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PRO GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PRO GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PRO GAMING,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PRO GAMING,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PRO GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1852,9 +1852,9 @@ TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan 
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B360M-E GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B360M-E GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -1927,9 +1927,9 @@ TUF B365-PLUS GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,sam
 TUF B365-PLUS GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF B365-PLUS GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B365-PLUS GAMING,2208,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF B365-PLUS GAMING,2208,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B365-PLUS GAMING,2208,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF B365-PLUS GAMING,2208,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B365-PLUS GAMING,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B365-PLUS GAMING,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B365-PLUS GAMING,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF B365-PLUS GAMING,2208,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF B365M-PLUS GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF B365M-PLUS GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2013,9 +2013,9 @@ TUF H370-PRO GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 TUF H370-PRO GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF H370-PRO GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF H370-PRO GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF H370-PRO GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF H370-PRO GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF H370-PRO GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H370-PRO GAMING,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H370-PRO GAMING,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF H370-PRO GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2030,9 +2030,9 @@ TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan 
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z370-PLUS GAMING,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 TUF Z370-PLUS GAMING,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2048,9 +2048,9 @@ TUF Z370-PLUS GAMING,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z370-PLUS GAMING,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z370-PLUS GAMING,3004,NCT679x,fan,4,W_PUMP+ Speed,,Water Pump,,same
 TUF Z370-PLUS GAMING,3004,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF Z370-PLUS GAMING,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z370-PLUS GAMING,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z370-PLUS GAMING,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z370-PLUS GAMING,3004,NCT679x,control,4,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z370-PLUS GAMING,3004,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
@@ -2067,9 +2067,9 @@ TUF Z370-PLUS GAMING II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z370-PLUS GAMING II,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z370-PLUS GAMING II,3004,NCT679x,fan,4,CPU Optional Fan Speed,,CPU Optional Fan,,same
 TUF Z370-PLUS GAMING II,3004,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
-TUF Z370-PLUS GAMING II,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z370-PLUS GAMING II,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z370-PLUS GAMING II,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z370-PLUS GAMING II,3004,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z390-PLUS GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 TUF Z390-PLUS GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2086,9 +2086,9 @@ TUF Z390-PLUS GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z390-PLUS GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390-PLUS GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 TUF Z390-PLUS GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-TUF Z390-PLUS GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PLUS GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PLUS GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390-PLUS GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2105,9 +2105,9 @@ TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z390-PRO GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 TUF Z390-PRO GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2125,10 +2125,10 @@ TUF Z390-PRO GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390-PRO GAMING,3006,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 TUF Z390-PRO GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 TUF Z390-PRO GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-TUF Z390-PRO GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PRO GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PRO GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390-PRO GAMING,3006,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PRO GAMING,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PRO GAMING,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390-PRO GAMING,3006,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
 TUF Z390-PRO GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z390M-PRO GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 TUF Z390M-PRO GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2144,9 +2144,9 @@ TUF Z390M-PRO GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z390M-PRO GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390M-PRO GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 TUF Z390M-PRO GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-TUF Z390M-PRO GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390M-PRO GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390M-PRO GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING,3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390M-PRO GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2162,9 +2162,9 @@ TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
-TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
 WS C246 PRO,2201,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
 WS C246 PRO,2201,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
@@ -2235,7 +2235,7 @@ Z370-DRAGON,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
 Z370-DRAGON,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
 Z370-DRAGON,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 Z370-DRAGON,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
-Z370-DRAGON,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
-Z370-DRAGON,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
-Z370-DRAGON,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+Z370-DRAGON,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z370-DRAGON,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Z370-DRAGON,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
 Z370-DRAGON,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is

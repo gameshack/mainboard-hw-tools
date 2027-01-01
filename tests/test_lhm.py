@@ -52,6 +52,21 @@ class Settings(unittest.TestCase):
         self.assertEqual(names, {"A": ["Both", "Yes"], "B": ["Other", "Yes"], "C": ["No", "Other"]})
         self.assertIn(("Second chip", 1.0, False), settings(text, index=1).values())
 
+    def test_goto_default(self):
+        text = '''switch (model)
+                  {
+                      case Model.A:
+                          if (index != 0) // second chip
+                              goto default;
+
+                          f.Add(new Fan("First chip", 0));
+                          break;
+                      default:
+                          f.Add(new Fan("Fan #1", 0));
+                          break;
+                  }'''
+        self.assertEqual([settings(text, index=n)["fan", 0][0] for n in (0, 1)], ["First chip", "Fan #1"])
+
     def test_a_name_that_depends_on_the_board(self):
         text = '''string[] fans = model switch { Model.A or Model.B => ["CPU Fan", null, "Pump Fan"], _ => ["Fan"] };
                   string word = model switch { Model.B => "Chipset", _ => "PCH" };

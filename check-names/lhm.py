@@ -143,9 +143,11 @@ class Settings:
         return value in value_of.split(" or ") and (not when or self.true(when))
 
     def run(self, statements, local):
-        """"break" or "return" when one of these ended the statements."""
+        """"break", "return" or "goto default" when one of these ended the statements."""
         for s in statements:
             if s[0] == "do":
+                if s[1] == "goto default":
+                    return s[1]
                 if s[1].split(" ")[0] in ("break", "return"):
                     self.answer = s[1]
                     return s[1].split(" ")[0]
@@ -154,7 +156,10 @@ class Settings:
                 value = str(local[s[1]]) if s[1] in local else self.now.get(s[1])
                 for labels, inside in sorted(s[2], key=lambda x: "default" in x[0]):
                     if any(self.fits(label, value) for label in labels):
-                        if self.run(inside, local) == "return":
+                        ended = self.run(inside, local)
+                        if ended == "goto default":
+                            ended = self.run(next((x for labels, x in s[2] if "default" in labels), ()), local)
+                        if ended == "return":
                             return "return"
                         break
             elif s[0] == "if":

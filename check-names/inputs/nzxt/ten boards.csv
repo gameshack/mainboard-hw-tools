@@ -21,12 +21,12 @@ N5 Z690,19.03,NCT679x,fan,2,AIO_PUMP,,AIO Pump,,same
 N5 Z690,19.03,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N5 Z690,19.03,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N5 Z690,19.03,NCT679x,fan,5,SYS_FAN4,,System Fan #4,,same
-N5 Z690,19.03,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N5 Z690,19.03,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N5 Z690,19.03,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N5 Z690,19.03,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N5 Z690,19.03,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N5 Z690,19.03,NCT679x,control,5,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N5 Z690,19.03,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N5 Z690,19.03,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N5 Z690,19.03,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N5 Z690,19.03,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N5 Z690,19.03,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N5 Z690,19.03,NCT679x,control,5,SYS_FAN4,,System Fan #4,,same
 N7 B550,3.90,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 N7 B550,3.90,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 N7 B550,3.90,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -47,13 +47,13 @@ N7 B550,3.90,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 B550,3.90,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 B550,3.90,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 B550,3.90,NCT679x,fan,6,SYS_FAN4,,System Fan #4,,same
-N7 B550,3.90,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B550,3.90,NCT679x,control,6,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 B550,3.90,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N7 B550,3.90,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 B550,3.90,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N7 B550,3.90,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 B550,3.90,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 B550,3.90,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 B550,3.90,NCT679x,control,6,SYS_FAN4,,System Fan #4,,same
 N7 B650E,4.10,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 N7 B650E,4.10,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 N7 B650E,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -75,13 +75,13 @@ N7 B650E,4.10,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 B650E,4.10,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 B650E,4.10,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 B650E,4.10,NCT679x,fan,6,SYS_FAN3,,System Fan #3,,same
-N7 B650E,4.10,NCT679x,control,0,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,2,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B650E,4.10,NCT679x,control,6,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 B650E,4.10,NCT679x,control,0,AIO_PUMP,,AIO Pump,,same
+N7 B650E,4.10,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 B650E,4.10,NCT679x,control,2,SYS_FAN4,,System Fan #4,,same
+N7 B650E,4.10,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 B650E,4.10,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 B650E,4.10,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 B650E,4.10,NCT679x,control,6,SYS_FAN3,,System Fan #3,,same
 N7 B850,4.10,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 N7 B850,4.10,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 N7 B850,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -103,13 +103,13 @@ N7 B850,4.10,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 B850,4.10,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 B850,4.10,NCT679x,fan,5,NZXT_8-PIN2,,NZXT 8-Pin #2,,same
 N7 B850,4.10,NCT679x,fan,6,SYS_FAN3,,System Fan #3,,same
-N7 B850,4.10,NCT679x,control,0,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,2,,,NZXT 8-Pin #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,5,,,NZXT 8-Pin #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 B850,4.10,NCT679x,control,6,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 B850,4.10,NCT679x,control,0,AIO_PUMP,,AIO Pump,,same
+N7 B850,4.10,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 B850,4.10,NCT679x,control,2,NZXT_8-PIN1,,NZXT 8-Pin #1,,same
+N7 B850,4.10,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 B850,4.10,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 B850,4.10,NCT679x,control,5,NZXT_8-PIN2,,NZXT 8-Pin #2,,same
+N7 B850,4.10,NCT679x,control,6,SYS_FAN3,,System Fan #3,,same
 N7 Z490,1.80,NCT679x,voltage,0,CPU Input,1,CPU Input,1,same
 N7 Z490,1.80,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 N7 Z490,1.80,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -133,13 +133,13 @@ N7 Z490,1.80,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 Z490,1.80,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 Z490,1.80,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 Z490,1.80,NCT679x,fan,6,SYS_FAN4,,System Fan #4,,same
-N7 Z490,1.80,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z490,1.80,NCT679x,control,6,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 Z490,1.80,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N7 Z490,1.80,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 Z490,1.80,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N7 Z490,1.80,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 Z490,1.80,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 Z490,1.80,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 Z490,1.80,NCT679x,control,6,SYS_FAN4,,System Fan #4,,same
 N7 Z590,1.50,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 N7 Z590,1.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 N7 Z590,1.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -162,13 +162,13 @@ N7 Z590,1.50,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 Z590,1.50,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 Z590,1.50,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 Z590,1.50,NCT679x,fan,6,SYS_FAN4,,System Fan #4,,same
-N7 Z590,1.50,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z590,1.50,NCT679x,control,6,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 Z590,1.50,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N7 Z590,1.50,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 Z590,1.50,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N7 Z590,1.50,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 Z590,1.50,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 Z590,1.50,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 Z590,1.50,NCT679x,control,6,SYS_FAN4,,System Fan #4,,same
 N7 Z690,18.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 N7 Z690,18.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 N7 Z690,18.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -192,13 +192,13 @@ N7 Z690,18.02,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 Z690,18.02,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 Z690,18.02,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 Z690,18.02,NCT679x,fan,6,SYS_FAN4,,System Fan #4,,same
-N7 Z690,18.02,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z690,18.02,NCT679x,control,6,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 Z690,18.02,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N7 Z690,18.02,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 Z690,18.02,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N7 Z690,18.02,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 Z690,18.02,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 Z690,18.02,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 Z690,18.02,NCT679x,control,6,SYS_FAN4,,System Fan #4,,same
 N7 Z790,18.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 N7 Z790,18.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 N7 Z790,18.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -222,13 +222,13 @@ N7 Z790,18.02,NCT679x,fan,3,SYS_FAN1,,System Fan #1,,same
 N7 Z790,18.02,NCT679x,fan,4,SYS_FAN2,,System Fan #2,,same
 N7 Z790,18.02,NCT679x,fan,5,SYS_FAN5,,System Fan #5,,same
 N7 Z790,18.02,NCT679x,fan,6,SYS_FAN4,,System Fan #4,,same
-N7 Z790,18.02,NCT679x,control,0,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,5,,,System Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z790,18.02,NCT679x,control,6,,,System Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 Z790,18.02,NCT679x,control,0,SYS_FAN3,,System Fan #3,,same
+N7 Z790,18.02,NCT679x,control,1,CPU_FAN,,CPU Fan,,same
+N7 Z790,18.02,NCT679x,control,2,AIO_PUMP,,AIO Pump,,same
+N7 Z790,18.02,NCT679x,control,3,SYS_FAN1,,System Fan #1,,same
+N7 Z790,18.02,NCT679x,control,4,SYS_FAN2,,System Fan #2,,same
+N7 Z790,18.02,NCT679x,control,5,SYS_FAN5,,System Fan #5,,same
+N7 Z790,18.02,NCT679x,control,6,SYS_FAN4,,System Fan #4,,same
 N7 Z890,3.13,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 10A
 N7 Z890,3.13,NCT6686D,voltage,,+ 5.00V,5.021,,,LibreHardwareMonitor doesn't read register 10C
 N7 Z890,3.13,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10E
@@ -245,14 +245,14 @@ N7 Z890,3.13,NCT6686D,fan,4,System Fan 2,,System Fan #2,,same
 N7 Z890,3.13,NCT6686D,fan,5,Water Pump,,Water Pump,,same
 N7 Z890,3.13,NCT6686D,fan,6,NZXT 8-PIN1,,NZXT 8-Pin #1,,same
 N7 Z890,3.13,NCT6686D,fan,7,NZXT 8-PIN2,,NZXT 8-Pin #2,,same
-N7 Z890,3.13,NCT6686D,control,0,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,1,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,5,,,Water Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,6,,,NZXT 8-Pin #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N7 Z890,3.13,NCT6686D,control,7,,,NZXT 8-Pin #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N7 Z890,3.13,NCT6686D,control,0,CPU Fan 1,,CPU Fan,,"same, other words"
+N7 Z890,3.13,NCT6686D,control,1,System Fan 3,,System Fan #3,,same
+N7 Z890,3.13,NCT6686D,control,2,AIO Pump,,AIO Pump,,same
+N7 Z890,3.13,NCT6686D,control,3,System Fan 1,,System Fan #1,,same
+N7 Z890,3.13,NCT6686D,control,4,System Fan 2,,System Fan #2,,same
+N7 Z890,3.13,NCT6686D,control,5,,,Water Pump,,not in the BIOS: the script found no fan setting for this output
+N7 Z890,3.13,NCT6686D,control,6,NZXT 8-PIN1,,NZXT 8-Pin #1,,same
+N7 Z890,3.13,NCT6686D,control,7,NZXT 8-PIN2,,NZXT 8-Pin #2,,same
 N9 Z890,3.14,NCT6686D,voltage,4,VCCSA,1,CPU System Agent,1,same
 N9 Z890,3.14,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 10A
 N9 Z890,3.14,NCT6686D,voltage,,+ 5.00V,5.021,,,LibreHardwareMonitor doesn't read register 10C
@@ -269,11 +269,11 @@ N9 Z890,3.14,NCT6686D,fan,4,System Fan 2,,System Fan #2,,same
 N9 Z890,3.14,NCT6686D,fan,5,System Fan 3,,System Fan #3,,same
 N9 Z890,3.14,NCT6686D,fan,6,NZXT 8-PIN1,,NZXT 8-Pin #1,,same
 N9 Z890,3.14,NCT6686D,fan,7,NZXT 8-PIN2,,NZXT 8-Pin #2,,same
-N9 Z890,3.14,NCT6686D,control,0,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,1,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,3,,,System Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,4,,,System Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,5,,,System Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,6,,,NZXT 8-Pin #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-N9 Z890,3.14,NCT6686D,control,7,,,NZXT 8-Pin #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+N9 Z890,3.14,NCT6686D,control,0,CPU Fan 1,,CPU Fan,,"same, other words"
+N9 Z890,3.14,NCT6686D,control,1,MOS FAN,,MOS Fan,,same
+N9 Z890,3.14,NCT6686D,control,2,AIO Pump,,AIO Pump,,same
+N9 Z890,3.14,NCT6686D,control,3,System Fan 1,,System Fan #1,,same
+N9 Z890,3.14,NCT6686D,control,4,System Fan 2,,System Fan #2,,same
+N9 Z890,3.14,NCT6686D,control,5,System Fan 3,,System Fan #3,,same
+N9 Z890,3.14,NCT6686D,control,6,NZXT 8-PIN1,,NZXT 8-Pin #1,,same
+N9 Z890,3.14,NCT6686D,control,7,NZXT 8-PIN2,,NZXT 8-Pin #2,,same

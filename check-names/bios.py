@@ -200,15 +200,22 @@ def _always(statements):
     return stack[0] if len(stack) == 1 else None
 
 
-def page_lines(setup, words):
-    """[Entry] of Setup's pages: every line with a text on the left and one on the right."""
-    out = []
+def _pages(setup):
+    """The statements of each set of pages."""
     for hit in re.finditer(rb"(?=\x02\x0e[\x97\xa7\xb7\xc7])", setup):
         at = hit.start() - 3
         size = u24(setup, at) if at >= 0 else 0
         statements = _statements(setup, at + 4, at + size) if 30 <= size <= len(setup) - at else None
+        if statements:
+            yield statements
+
+
+def page_lines(setup, words):
+    """[Entry] of Setup's pages: every line with a text on the left and one on the right."""
+    out = []
+    for statements in _pages(setup):
         blocks, page, heading = [], (0, ""), ""
-        for n, (kind, content, opens) in enumerate(statements or ()):
+        for n, (kind, content, opens) in enumerate(statements):
             if kind == 0x01 and len(content) >= 4:                  # a page: its number and title
                 number, title = struct.unpack_from("<HH", content)
                 page, heading = (number, words.get(title, "").strip()), ""
@@ -220,6 +227,25 @@ def page_lines(setup, words):
                     out.append(Entry(*page, heading, words[left].strip(), right, (blocks.count(True), blocks.count(None))))
             if opens:
                 blocks.append(_always(statements[n + 1:]) if kind in (0x0A, 0x1E) else False)           # hide if, disable if
+            if kind == 0x29 and blocks:
+                blocks.pop()
+    return out
+
+
+def questions(setup, words):
+    """[(text, place in the variable, name of the variable, how often (hidden, hidden under a condition))] of every question on Setup's pages."""
+    out = []
+    for statements in _pages(setup):
+        variables, blocks = {}, []
+        for n, (kind, content, opens) in enumerate(statements):
+            if kind == 0x24 and len(content) > 20:                  # a variable: GUID, number, size, name
+                variables[struct.unpack_from("<H", content, 16)[0]] = content[20:].split(b"\0")[0].decode("latin-1")
+            elif kind in (0x05, 0x06, 0x07) and len(content) > 10:   # a choice, yes or no, a number
+                text, _, _, variable, place = struct.unpack_from("<5H", content)
+                if text in words:
+                    out.append((words[text].strip(), place, variables.get(variable, ""), (blocks.count(True), blocks.count(None))))
+            if opens:
+                blocks.append(_always(statements[n + 1:]) if kind in (0x0A, 0x1E) else False)
             if kind == 0x29 and blocks:
                 blocks.pop()
     return out

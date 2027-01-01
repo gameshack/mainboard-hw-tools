@@ -113,7 +113,7 @@ def bare(name):
     name = re.sub(r"\(.*\)|[^A-Z0-9+.]", "", name.upper())
     for long, short in (("CHASSIS", "CHA"), ("SYSTEM", "SYS"), ("PUMPFAN", "PUMP"), ("OPTIONAL", "OPT"), ("CPUOPTFAN", "CPUFAN2")):
         name = name.replace(long, short)
-    return re.sub(r"(?<=FAN)1$", "", name)
+    return re.sub(r"(?<=FAN)1$", "", re.sub("^CPUOPT$", "CPUFAN2", name))
 
 
 def first_side(maker):

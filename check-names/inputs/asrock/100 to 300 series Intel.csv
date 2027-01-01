@@ -17,11 +17,12 @@ B150 Combo,7.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B150 Combo,7.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 B150 Combo,7.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B150 Combo,7.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B150 Combo,7.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Combo,7.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Combo,7.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Combo,7.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Combo,7.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150 Combo,7.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B150 Combo,7.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B150 Combo,7.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+B150 Combo,7.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B150 Combo,7.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+B150 Combo,7.30,NCT679x,control,,Chassis Fan 3,,,,output 5 has another setting with this name
 B150 Gaming K4/Hyper,7.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B150 Gaming K4/Hyper,7.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B150 Gaming K4/Hyper,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -42,12 +43,12 @@ B150 Gaming K4/Hyper,7.30,NCT679x,fan,2,CPU Fan 1,,CPU Fan #1,,same
 B150 Gaming K4/Hyper,7.30,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 B150 Gaming K4/Hyper,7.30,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
 B150 Gaming K4/Hyper,7.30,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-B150 Gaming K4/Hyper,7.30,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Gaming K4/Hyper,7.30,NCT679x,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Gaming K4/Hyper,7.30,NCT679x,control,2,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Gaming K4/Hyper,7.30,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Gaming K4/Hyper,7.30,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Gaming K4/Hyper,7.30,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150 Gaming K4/Hyper,7.30,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+B150 Gaming K4/Hyper,7.30,NCT679x,control,1,CPU Fan 2,,CPU Fan #2,,same
+B150 Gaming K4/Hyper,7.30,NCT679x,control,2,CPU Fan 1,,CPU Fan #1,,same
+B150 Gaming K4/Hyper,7.30,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+B150 Gaming K4/Hyper,7.30,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
+B150 Gaming K4/Hyper,7.30,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 B150 Pro4/3.1,7.30,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 B150 Pro4/3.1,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 B150 Pro4/3.1,7.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -60,9 +61,9 @@ B150 Pro4/3.1,7.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 B150 Pro4/3.1,7.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B150 Pro4/3.1,7.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B150 Pro4/3.1,7.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B150 Pro4/3.1,7.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Pro4/3.1,7.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150 Pro4/3.1,7.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150 Pro4/3.1,7.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+B150 Pro4/3.1,7.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B150 Pro4/3.1,7.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B150M Pro4,7.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B150M Pro4,7.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B150M Pro4,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -80,9 +81,9 @@ B150M Pro4,7.20,NCT679x,temperature,2,M/B,,Motherboard,,same
 B150M Pro4,7.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B150M Pro4,7.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B150M Pro4,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B150M Pro4,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M Pro4,7.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M Pro4,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M Pro4,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B150M Pro4,7.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B150M Pro4,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B150M-DVS R2.0,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B150M-DVS R2.0,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B150M-DVS R2.0,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -99,9 +100,12 @@ B150M-DVS R2.0,1.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 B150M-DVS R2.0,1.10,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B150M-DVS R2.0,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B150M-DVS R2.0,1.10,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
-B150M-DVS R2.0,1.10,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M-DVS R2.0,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M-DVS R2.0,1.10,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M-DVS R2.0,1.10,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+B150M-DVS R2.0,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B150M-DVS R2.0,1.10,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+B150M-DVS R2.0,1.10,NCT679x,control,,Chassis Fan 1,,,,output 3 has another setting with this name
+B150M-DVS R2.0,1.10,NCT679x,control,,Chassis Fan 2,,,,output 4 has another setting with this name
+B150M-DVS R2.0,1.10,NCT679x,control,,Chassis Fan 3,,,,"output 5, but the page shows no speed for this header"
 B150M-HDS,7.50,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 B150M-HDS,7.50,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 B150M-HDS,7.50,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -113,8 +117,8 @@ B150M-HDS,7.50,NCT6776F,temperature,0,,,CPU,,not in the BIOS
 B150M-HDS,7.50,NCT6776F,temperature,3,M/B,,Motherboard,,same
 B150M-HDS,7.50,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B150M-HDS,7.50,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-B150M-HDS,7.50,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M-HDS,7.50,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M-HDS,7.50,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+B150M-HDS,7.50,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 B150M-HDV,7.30,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 B150M-HDV,7.30,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 B150M-HDV,7.30,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -126,8 +130,8 @@ B150M-HDV,7.30,NCT6776F,temperature,0,CPU,,CPU,,same
 B150M-HDV,7.30,NCT6776F,temperature,3,M/B,,Motherboard,,same
 B150M-HDV,7.30,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B150M-HDV,7.30,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-B150M-HDV,7.30,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B150M-HDV,7.30,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B150M-HDV,7.30,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+B150M-HDV,7.30,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 B250 Gaming K4,2.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B250 Gaming K4,2.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B250 Gaming K4,2.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -147,10 +151,10 @@ B250 Gaming K4,2.20,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 B250 Gaming K4,2.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B250 Gaming K4,2.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B250 Gaming K4,2.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B250 Gaming K4,2.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Gaming K4,2.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Gaming K4,2.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Gaming K4,2.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250 Gaming K4,2.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B250 Gaming K4,2.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B250 Gaming K4,2.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B250 Gaming K4,2.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B250 Pro4,2.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B250 Pro4,2.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B250 Pro4,2.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -170,10 +174,10 @@ B250 Pro4,2.40,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 B250 Pro4,2.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B250 Pro4,2.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B250 Pro4,2.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B250 Pro4,2.40,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Pro4,2.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Pro4,2.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250 Pro4,2.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250 Pro4,2.40,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B250 Pro4,2.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B250 Pro4,2.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B250 Pro4,2.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B250M-HDV,2.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B250M-HDV,2.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B250M-HDV,2.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -189,9 +193,9 @@ B250M-HDV,2.50,NCT679x,temperature,2,M/B,,Motherboard,,same
 B250M-HDV,2.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B250M-HDV,2.50,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B250M-HDV,2.50,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B250M-HDV,2.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250M-HDV,2.50,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B250M-HDV,2.50,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B250M-HDV,2.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B250M-HDV,2.50,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B250M-HDV,2.50,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360 Gaming K4,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360 Gaming K4,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360 Gaming K4,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -212,11 +216,11 @@ B360 Gaming K4,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360 Gaming K4,4.10,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 B360 Gaming K4,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360 Gaming K4,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360 Gaming K4,4.10,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Gaming K4,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Gaming K4,4.10,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Gaming K4,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Gaming K4,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360 Gaming K4,4.10,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B360 Gaming K4,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360 Gaming K4,4.10,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+B360 Gaming K4,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360 Gaming K4,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360 Pro4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360 Pro4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360 Pro4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -236,10 +240,10 @@ B360 Pro4,4.30,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 B360 Pro4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360 Pro4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360 Pro4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360 Pro4,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Pro4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Pro4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360 Pro4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360 Pro4,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B360 Pro4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360 Pro4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360 Pro4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360M IB-R1,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360M IB-R1,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360M IB-R1,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -259,10 +263,10 @@ B360M IB-R1,4.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B360M IB-R1,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360M IB-R1,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360M IB-R1,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360M IB-R1,4.10,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M IB-R1,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M IB-R1,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M IB-R1,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360M IB-R1,4.10,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B360M IB-R1,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360M IB-R1,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360M IB-R1,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360M Performance,4.00,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360M Performance,4.00,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360M Performance,4.00,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -282,10 +286,10 @@ B360M Performance,4.00,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B360M Performance,4.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360M Performance,4.00,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360M Performance,4.00,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360M Performance,4.00,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Performance,4.00,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Performance,4.00,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Performance,4.00,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360M Performance,4.00,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B360M Performance,4.00,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360M Performance,4.00,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360M Performance,4.00,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360M Pro4,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360M Pro4,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360M Pro4,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -305,10 +309,10 @@ B360M Pro4,4.20,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B360M Pro4,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360M Pro4,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360M Pro4,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360M Pro4,4.20,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Pro4,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Pro4,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M Pro4,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360M Pro4,4.20,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B360M Pro4,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360M Pro4,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360M Pro4,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360M-HDV,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360M-HDV,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360M-HDV,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -323,9 +327,9 @@ B360M-HDV,4.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 B360M-HDV,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360M-HDV,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360M-HDV,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360M-HDV,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M-HDV,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M-HDV,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360M-HDV,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360M-HDV,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360M-HDV,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B360M/OEM,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B360M/OEM,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B360M/OEM,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -345,10 +349,10 @@ B360M/OEM,4.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 B360M/OEM,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B360M/OEM,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B360M/OEM,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B360M/OEM,4.10,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M/OEM,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M/OEM,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B360M/OEM,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B360M/OEM,4.10,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B360M/OEM,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B360M/OEM,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B360M/OEM,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365 Phantom Gaming 4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365 Phantom Gaming 4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365 Phantom Gaming 4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -369,11 +373,11 @@ B365 Phantom Gaming 4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365 Phantom Gaming 4,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 B365 Phantom Gaming 4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365 Phantom Gaming 4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365 Phantom Gaming 4,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Phantom Gaming 4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Phantom Gaming 4,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Phantom Gaming 4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Phantom Gaming 4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365 Phantom Gaming 4,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B365 Phantom Gaming 4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365 Phantom Gaming 4,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+B365 Phantom Gaming 4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365 Phantom Gaming 4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365 Pro4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365 Pro4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365 Pro4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -394,11 +398,11 @@ B365 Pro4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365 Pro4,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 B365 Pro4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365 Pro4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365 Pro4,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Pro4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Pro4,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Pro4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365 Pro4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365 Pro4,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+B365 Pro4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365 Pro4,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+B365 Pro4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365 Pro4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M IB-R,1.00,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M IB-R,1.00,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365M IB-R,1.00,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -418,11 +422,11 @@ B365M IB-R,1.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M IB-R,1.00,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 B365M IB-R,1.00,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365M IB-R,1.00,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M IB-R,1.00,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M IB-R,1.00,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M IB-R,1.00,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M IB-R,1.00,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M IB-R,1.00,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M IB-R,1.00,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B365M IB-R,1.00,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M IB-R,1.00,NCT679x,control,2,Chassis Fan 3,,Chassis Fan #3,,same
+B365M IB-R,1.00,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365M IB-R,1.00,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M Phantom Gaming 4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M Phantom Gaming 4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365M Phantom Gaming 4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -442,11 +446,11 @@ B365M Phantom Gaming 4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M Phantom Gaming 4,4.30,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 B365M Phantom Gaming 4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365M Phantom Gaming 4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M Phantom Gaming 4,4.30,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Phantom Gaming 4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Phantom Gaming 4,4.30,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Phantom Gaming 4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Phantom Gaming 4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M Phantom Gaming 4,4.30,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B365M Phantom Gaming 4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M Phantom Gaming 4,4.30,NCT679x,control,2,Chassis Fan 3,,Chassis Fan #3,,same
+B365M Phantom Gaming 4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365M Phantom Gaming 4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M Pro4,4.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M Pro4,4.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365M Pro4,4.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -466,11 +470,11 @@ B365M Pro4,4.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M Pro4,4.50,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 B365M Pro4,4.50,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365M Pro4,4.50,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M Pro4,4.50,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4,4.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4,4.50,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4,4.50,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4,4.50,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M Pro4,4.50,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B365M Pro4,4.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M Pro4,4.50,NCT679x,control,2,Chassis Fan 3,,Chassis Fan #3,,same
+B365M Pro4,4.50,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365M Pro4,4.50,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M Pro4-F,1.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M Pro4-F,1.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365M Pro4-F,1.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -490,11 +494,11 @@ B365M Pro4-F,1.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M Pro4-F,1.30,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 B365M Pro4-F,1.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365M Pro4-F,1.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M Pro4-F,1.30,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4-F,1.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4-F,1.30,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4-F,1.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M Pro4-F,1.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M Pro4-F,1.30,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+B365M Pro4-F,1.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M Pro4-F,1.30,NCT679x,control,2,Chassis Fan 3,,Chassis Fan #3,,same
+B365M Pro4-F,1.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365M Pro4-F,1.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M-HDV,4.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M-HDV,4.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 B365M-HDV,4.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -509,9 +513,9 @@ B365M-HDV,4.40,NCT679x,temperature,2,M/B,,Motherboard,,same
 B365M-HDV,4.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M-HDV,4.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 B365M-HDV,4.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M-HDV,4.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M-HDV,4.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M-HDV,4.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M-HDV,4.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M-HDV,4.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+B365M-HDV,4.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 B365M-ITX/ac,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 B365M-ITX/ac,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 B365M-ITX/ac,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -524,9 +528,9 @@ B365M-ITX/ac,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 B365M-ITX/ac,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 B365M-ITX/ac,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 B365M-ITX/ac,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-B365M-ITX/ac,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M-ITX/ac,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-B365M-ITX/ac,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B365M-ITX/ac,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+B365M-ITX/ac,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+B365M-ITX/ac,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H110 Pro BTC+,1.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H110 Pro BTC+,1.60,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110 Pro BTC+,1.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -543,9 +547,9 @@ H110 Pro BTC+,1.60,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110 Pro BTC+,1.60,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110 Pro BTC+,1.60,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110 Pro BTC+,1.60,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
-H110 Pro BTC+,1.60,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110 Pro BTC+,1.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110 Pro BTC+,1.60,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110 Pro BTC+,1.60,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110 Pro BTC+,1.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110 Pro BTC+,1.60,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
 H110M Combo-G,7.20,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 H110M Combo-G,7.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110M Combo-G,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -562,9 +566,12 @@ H110M Combo-G,7.20,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110M Combo-G,7.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110M Combo-G,7.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H110M Combo-G,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H110M Combo-G,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M Combo-G,7.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M Combo-G,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M Combo-G,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110M Combo-G,7.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H110M Combo-G,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+H110M Combo-G,7.20,NCT679x,control,,Chassis Fan 3,,,,"output 0, but the page shows no speed for this header"
+H110M Combo-G,7.20,NCT679x,control,,CPU Fan 2,,,,"output 2, but the page shows no speed for this header"
+H110M Combo-G,7.20,NCT679x,control,,Chassis Fan 3,,,,"output 5, but the page shows no speed for this header"
 H110M-DGS,7.70,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-DGS,7.70,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-DGS,7.70,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -576,8 +583,8 @@ H110M-DGS,7.70,NCT6776F,temperature,0,,,CPU,,not in the BIOS
 H110M-DGS,7.70,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-DGS,7.70,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-DGS,7.70,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-DGS,7.70,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-DGS,7.70,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-DGS,7.70,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-DGS,7.70,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-DGS R3.0,7.50,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-DGS R3.0,7.50,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-DGS R3.0,7.50,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -589,8 +596,8 @@ H110M-DGS R3.0,7.50,NCT6776F,temperature,0,,,CPU,,not in the BIOS
 H110M-DGS R3.0,7.50,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-DGS R3.0,7.50,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-DGS R3.0,7.50,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-DGS R3.0,7.50,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-DGS R3.0,7.50,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-DGS R3.0,7.50,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-DGS R3.0,7.50,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-DVS R2.0,8.00,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-DVS R2.0,8.00,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110M-DVS R2.0,8.00,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -607,9 +614,12 @@ H110M-DVS R2.0,8.00,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110M-DVS R2.0,8.00,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-DVS R2.0,8.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-DVS R2.0,8.00,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
-H110M-DVS R2.0,8.00,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-DVS R2.0,8.00,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-DVS R2.0,8.00,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-DVS R2.0,8.00,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-DVS R2.0,8.00,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110M-DVS R2.0,8.00,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+H110M-DVS R2.0,8.00,NCT679x,control,,Chassis Fan 1,,,,output 3 has another setting with this name
+H110M-DVS R2.0,8.00,NCT679x,control,,Chassis Fan 2,,,,output 4 has another setting with this name
+H110M-DVS R2.0,8.00,NCT679x,control,,Chassis Fan 3,,,,"output 5, but the page shows no speed for this header"
 H110M-G/M.2,7.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-G/M.2,7.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110M-G/M.2,7.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -625,9 +635,9 @@ H110M-G/M.2,7.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110M-G/M.2,7.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-G/M.2,7.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-G/M.2,7.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H110M-G/M.2,7.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-G/M.2,7.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-G/M.2,7.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-G/M.2,7.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110M-G/M.2,7.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-G/M.2,7.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H110M-HDS,7.50,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-HDS,7.50,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-HDS,7.50,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -639,8 +649,8 @@ H110M-HDS,7.50,NCT6776F,temperature,0,,,CPU,,not in the BIOS
 H110M-HDS,7.50,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-HDS,7.50,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-HDS,7.50,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-HDS,7.50,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-HDS,7.50,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-HDS,7.50,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-HDS,7.50,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-HDV,7.60,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-HDV,7.60,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-HDV,7.60,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -652,8 +662,8 @@ H110M-HDV,7.60,NCT6776F,temperature,0,CPU,,CPU,,same
 H110M-HDV,7.60,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-HDV,7.60,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-HDV,7.60,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-HDV,7.60,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-HDV,7.60,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-HDV,7.60,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-HDV,7.60,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-HDV R3.0,7.50,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-HDV R3.0,7.50,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-HDV R3.0,7.50,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -665,8 +675,8 @@ H110M-HDV R3.0,7.50,NCT6776F,temperature,0,,,CPU,,not in the BIOS
 H110M-HDV R3.0,7.50,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-HDV R3.0,7.50,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-HDV R3.0,7.50,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-HDV R3.0,7.50,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-HDV R3.0,7.50,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-HDV R3.0,7.50,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-HDV R3.0,7.50,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-HG4,7.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-HG4,7.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110M-HG4,7.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -683,9 +693,12 @@ H110M-HG4,7.50,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110M-HG4,7.50,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-HG4,7.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-HG4,7.50,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
-H110M-HG4,7.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-HG4,7.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-HG4,7.50,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-HG4,7.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-HG4,7.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110M-HG4,7.50,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+H110M-HG4,7.50,NCT679x,control,,Chassis Fan 1,,,,output 3 has another setting with this name
+H110M-HG4,7.50,NCT679x,control,,Chassis Fan 2,,,,output 4 has another setting with this name
+H110M-HG4,7.50,NCT679x,control,,Chassis Fan 3,,,,"output 5, but the page shows no speed for this header"
 H110M-ITX,7.20,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-ITX,7.20,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-ITX,7.20,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -697,8 +710,8 @@ H110M-ITX,7.20,NCT6776F,temperature,0,CPU,,CPU,,same
 H110M-ITX,7.20,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-ITX,7.20,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-ITX,7.20,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-ITX,7.20,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-ITX,7.20,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-ITX,7.20,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-ITX,7.20,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-ITX/ac,7.20,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H110M-ITX/ac,7.20,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H110M-ITX/ac,7.20,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -710,8 +723,8 @@ H110M-ITX/ac,7.20,NCT6776F,temperature,0,CPU,,CPU,,same
 H110M-ITX/ac,7.20,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H110M-ITX/ac,7.20,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H110M-ITX/ac,7.20,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-ITX/ac,7.20,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-ITX/ac,7.20,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-ITX/ac,7.20,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H110M-ITX/ac,7.20,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110M-STX,8.10,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 H110M-STX,8.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H110M-STX,8.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -723,8 +736,8 @@ H110M-STX,8.10,NCT679x,temperature,0,CPU,,CPU,,same
 H110M-STX,8.10,NCT679x,temperature,3,M/B,,Motherboard,,same
 H110M-STX,8.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 H110M-STX,8.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H110M-STX,8.10,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110M-STX,8.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110M-STX,8.10,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+H110M-STX,8.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H110TM-ITX R2.0,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H110TM-ITX R2.0,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H110TM-ITX R2.0,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -736,8 +749,8 @@ H110TM-ITX R2.0,1.10,NCT679x,temperature,0,CPU,,CPU,,same
 H110TM-ITX R2.0,1.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 H110TM-ITX R2.0,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H110TM-ITX R2.0,1.10,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
-H110TM-ITX R2.0,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H110TM-ITX R2.0,1.10,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H110TM-ITX R2.0,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H110TM-ITX R2.0,1.10,NCT679x,control,2,Chassis Fan 1,,Chassis Fan #1,,same
 H170 Performance,1.90,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H170 Performance,1.90,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H170 Performance,1.90,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -758,12 +771,12 @@ H170 Performance,1.90,NCT679x,fan,2,CPU Fan 1,,CPU Fan #1,,same
 H170 Performance,1.90,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 H170 Performance,1.90,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
 H170 Performance,1.90,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-H170 Performance,1.90,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Performance,1.90,NCT679x,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Performance,1.90,NCT679x,control,2,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Performance,1.90,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Performance,1.90,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Performance,1.90,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170 Performance,1.90,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+H170 Performance,1.90,NCT679x,control,1,CPU Fan 2,,CPU Fan #2,,same
+H170 Performance,1.90,NCT679x,control,2,CPU Fan 1,,CPU Fan #1,,same
+H170 Performance,1.90,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+H170 Performance,1.90,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
+H170 Performance,1.90,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 H170 Pro4,7.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H170 Pro4,7.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H170 Pro4,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -782,10 +795,10 @@ H170 Pro4,7.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170 Pro4,7.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H170 Pro4,7.30,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 H170 Pro4,7.30,NCT679x,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
-H170 Pro4,7.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4,7.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4,7.30,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4,7.30,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170 Pro4,7.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170 Pro4,7.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H170 Pro4,7.30,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+H170 Pro4,7.30,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the script found no fan setting for this output
 H170 Pro4/D3,7.20,NCT6776F,voltage,0,CPU Vcore,1,Vcore,1,same
 H170 Pro4/D3,7.20,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H170 Pro4/D3,7.20,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -797,8 +810,8 @@ H170 Pro4/D3,7.20,NCT6776F,temperature,0,CPU,,CPU,,same
 H170 Pro4/D3,7.20,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H170 Pro4/D3,7.20,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170 Pro4/D3,7.20,NCT6776F,fan,1,CPU Fan,,CPU Fan,,same
-H170 Pro4/D3,7.20,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4/D3,7.20,NCT6776F,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170 Pro4/D3,7.20,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170 Pro4/D3,7.20,NCT6776F,control,1,CPU Fan,,CPU Fan,,same
 H170 Pro4S,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H170 Pro4S,7.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H170 Pro4S,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -817,10 +830,10 @@ H170 Pro4S,7.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170 Pro4S,7.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H170 Pro4S,7.40,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 H170 Pro4S,7.40,NCT679x,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
-H170 Pro4S,7.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4S,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4S,7.40,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170 Pro4S,7.40,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170 Pro4S,7.40,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170 Pro4S,7.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H170 Pro4S,7.40,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+H170 Pro4S,7.40,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the script found no fan setting for this output
 H170A-X1,1.30,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 H170A-X1,1.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H170A-X1,1.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -833,9 +846,9 @@ H170A-X1,1.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 H170A-X1,1.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170A-X1,1.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H170A-X1,1.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H170A-X1,1.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170A-X1,1.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170A-X1,1.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170A-X1,1.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170A-X1,1.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H170A-X1,1.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H170M Pro4,7.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H170M Pro4,7.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H170M Pro4,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -853,9 +866,9 @@ H170M Pro4,7.20,NCT679x,temperature,2,M/B,,Motherboard,,same
 H170M Pro4,7.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H170M Pro4,7.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H170M Pro4,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H170M Pro4,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M Pro4,7.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M Pro4,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170M Pro4,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H170M Pro4,7.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H170M Pro4,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H170M Pro4S,7.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H170M Pro4S,7.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H170M Pro4S,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -873,9 +886,9 @@ H170M Pro4S,7.20,NCT679x,temperature,2,M/B,,Motherboard,,same
 H170M Pro4S,7.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H170M Pro4S,7.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H170M Pro4S,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H170M Pro4S,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M Pro4S,7.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M Pro4S,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170M Pro4S,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H170M Pro4S,7.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H170M Pro4S,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H170M-ITX/DL,7.00,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H170M-ITX/DL,7.00,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H170M-ITX/DL,7.00,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -887,8 +900,8 @@ H170M-ITX/DL,7.00,NCT6776F,temperature,0,CPU,,CPU,,same
 H170M-ITX/DL,7.00,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H170M-ITX/DL,7.00,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170M-ITX/DL,7.00,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H170M-ITX/DL,7.00,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M-ITX/DL,7.00,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170M-ITX/DL,7.00,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170M-ITX/DL,7.00,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H170M-ITX/ac,7.10,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 H170M-ITX/ac,7.10,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 H170M-ITX/ac,7.10,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -900,8 +913,8 @@ H170M-ITX/ac,7.10,NCT6776F,temperature,0,CPU,,CPU,,same
 H170M-ITX/ac,7.10,NCT6776F,temperature,3,M/B,,Motherboard,,same
 H170M-ITX/ac,7.10,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H170M-ITX/ac,7.10,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H170M-ITX/ac,7.10,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H170M-ITX/ac,7.10,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H170M-ITX/ac,7.10,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H170M-ITX/ac,7.10,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 H270 Performance,2.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H270 Performance,2.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H270 Performance,2.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -921,10 +934,10 @@ H270 Performance,2.50,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 H270 Performance,2.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H270 Performance,2.50,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H270 Performance,2.50,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H270 Performance,2.50,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Performance,2.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Performance,2.50,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Performance,2.50,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270 Performance,2.50,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+H270 Performance,2.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H270 Performance,2.50,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H270 Performance,2.50,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H270 Pro4,2.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H270 Pro4,2.60,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H270 Pro4,2.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -944,10 +957,10 @@ H270 Pro4,2.60,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 H270 Pro4,2.60,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H270 Pro4,2.60,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H270 Pro4,2.60,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H270 Pro4,2.60,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Pro4,2.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Pro4,2.60,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270 Pro4,2.60,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270 Pro4,2.60,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+H270 Pro4,2.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H270 Pro4,2.60,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H270 Pro4,2.60,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H270M-ITX/ac,2.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H270M-ITX/ac,2.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H270M-ITX/ac,2.50,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -959,8 +972,8 @@ H270M-ITX/ac,2.50,NCT679x,temperature,0,CPU,,CPU,,same
 H270M-ITX/ac,2.50,NCT679x,temperature,3,M/B,,Motherboard,,same
 H270M-ITX/ac,2.50,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H270M-ITX/ac,2.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H270M-ITX/ac,2.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H270M-ITX/ac,2.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H270M-ITX/ac,2.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H270M-ITX/ac,2.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-DVS,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310CM-DVS,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310CM-DVS,4.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -972,8 +985,8 @@ H310CM-DVS,4.30,NCT679x,temperature,0,CPU,,CPU,,same
 H310CM-DVS,4.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310CM-DVS,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-DVS,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H310CM-DVS,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-DVS,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-DVS,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-DVS,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-HDV,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310CM-HDV,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310CM-HDV,4.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -985,8 +998,8 @@ H310CM-HDV,4.30,NCT679x,temperature,0,CPU,,CPU,,same
 H310CM-HDV,4.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310CM-HDV,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-HDV,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H310CM-HDV,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HDV,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-HDV,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-HDV,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-HDV/M.2,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310CM-HDV/M.2,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H310CM-HDV/M.2,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1001,9 +1014,9 @@ H310CM-HDV/M.2,4.20,NCT679x,temperature,2,M/B,,Motherboard,,same
 H310CM-HDV/M.2,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-HDV/M.2,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-HDV/M.2,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H310CM-HDV/M.2,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HDV/M.2,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HDV/M.2,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-HDV/M.2,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H310CM-HDV/M.2,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-HDV/M.2,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1018,9 +1031,9 @@ H310CM-HDV/M.2 SE,1.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-HDV/M.2 SE,1.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H310CM-HDV/M.2 SE,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HDV/M.2 SE,1.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HDV/M.2 SE,1.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-HDV/M.2 SE,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H310CM-HDV/M.2 SE,1.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-HDV/M.2 SE,1.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H310CM-HG4,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310CM-HG4,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310CM-HG4,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1032,8 +1045,8 @@ H310CM-HG4,4.20,NCT679x,temperature,0,CPU,,CPU,,same
 H310CM-HG4,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310CM-HG4,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-HG4,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H310CM-HG4,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-HG4,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-HG4,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-HG4,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-ITX/ac,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310CM-ITX/ac,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310CM-ITX/ac,4.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1046,9 +1059,9 @@ H310CM-ITX/ac,4.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310CM-ITX/ac,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310CM-ITX/ac,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H310CM-ITX/ac,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H310CM-ITX/ac,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-ITX/ac,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310CM-ITX/ac,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310CM-ITX/ac,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310CM-ITX/ac,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H310CM-ITX/ac,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H310M-HDV,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310M-HDV,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310M-HDV,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1060,8 +1073,8 @@ H310M-HDV,4.20,NCT679x,temperature,0,CPU,,CPU,,same
 H310M-HDV,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310M-HDV,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310M-HDV,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H310M-HDV,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-HDV,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310M-HDV,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310M-HDV,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310M-HDV/M.2,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310M-HDV/M.2,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H310M-HDV/M.2,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1076,9 +1089,9 @@ H310M-HDV/M.2,1.10,NCT679x,temperature,2,M/B,,Motherboard,,same
 H310M-HDV/M.2,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H310M-HDV/M.2,1.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H310M-HDV/M.2,1.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H310M-HDV/M.2,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-HDV/M.2,1.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-HDV/M.2,1.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310M-HDV/M.2,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H310M-HDV/M.2,1.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H310M-HDV/M.2,1.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H310M-HG4,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310M-HG4,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310M-HG4,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1090,8 +1103,8 @@ H310M-HG4,4.20,NCT679x,temperature,0,CPU,,CPU,,same
 H310M-HG4,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310M-HG4,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310M-HG4,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H310M-HG4,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-HG4,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310M-HG4,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310M-HG4,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H310M-ITX/ac,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H310M-ITX/ac,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310M-ITX/ac,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1104,9 +1117,9 @@ H310M-ITX/ac,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310M-ITX/ac,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H310M-ITX/ac,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H310M-ITX/ac,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H310M-ITX/ac,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-ITX/ac,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-ITX/ac,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310M-ITX/ac,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H310M-ITX/ac,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H310M-ITX/ac,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H310M-STX,4.40,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 H310M-STX,4.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H310M-STX,4.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1118,8 +1131,8 @@ H310M-STX,4.40,NCT679x,temperature,0,CPU,,CPU,,same
 H310M-STX,4.40,NCT679x,temperature,3,M/B,,Motherboard,,same
 H310M-STX,4.40,NCT679x,fan,0,CPU FAN 2,,CPU Fan #2,,same
 H310M-STX,4.40,NCT679x,fan,1,CPU FAN 1,,CPU Fan #1,,same
-H310M-STX,4.40,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H310M-STX,4.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H310M-STX,4.40,NCT679x,control,0,CPU FAN 2,,CPU Fan #2,,same
+H310M-STX,4.40,NCT679x,control,1,CPU FAN 1,,CPU Fan #1,,same
 H370 Performance,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H370 Performance,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H370 Performance,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1140,11 +1153,11 @@ H370 Performance,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H370 Performance,4.20,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 H370 Performance,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H370 Performance,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H370 Performance,4.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Performance,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Performance,4.20,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Performance,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Performance,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H370 Performance,4.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+H370 Performance,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H370 Performance,4.20,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+H370 Performance,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H370 Performance,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H370 Pro4,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H370 Pro4,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H370 Pro4,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1164,10 +1177,10 @@ H370 Pro4,4.10,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 H370 Pro4,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H370 Pro4,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H370 Pro4,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H370 Pro4,4.10,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Pro4,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Pro4,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370 Pro4,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H370 Pro4,4.10,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+H370 Pro4,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H370 Pro4,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H370 Pro4,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H370M Pro4,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H370M Pro4,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 H370M Pro4,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1187,10 +1200,10 @@ H370M Pro4,4.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 H370M Pro4,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H370M Pro4,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 H370M Pro4,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H370M Pro4,4.10,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M Pro4,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M Pro4,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M Pro4,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H370M Pro4,4.10,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+H370M Pro4,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H370M Pro4,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+H370M Pro4,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 H370M-HDV,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H370M-HDV,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H370M-HDV,1.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1202,8 +1215,8 @@ H370M-HDV,1.10,NCT679x,temperature,0,CPU,,CPU,,same
 H370M-HDV,1.10,NCT679x,temperature,3,M/B,,Motherboard,,same
 H370M-HDV,1.10,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H370M-HDV,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-H370M-HDV,1.10,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M-HDV,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H370M-HDV,1.10,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H370M-HDV,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 H370M-ITX/ac,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 H370M-ITX/ac,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 H370M-ITX/ac,4.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1216,9 +1229,9 @@ H370M-ITX/ac,4.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 H370M-ITX/ac,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 H370M-ITX/ac,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 H370M-ITX/ac,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-H370M-ITX/ac,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M-ITX/ac,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-H370M-ITX/ac,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H370M-ITX/ac,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+H370M-ITX/ac,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+H370M-ITX/ac,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Q270 Pro BTC+,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Q270 Pro BTC+,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Q270 Pro BTC+,1.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1231,9 +1244,9 @@ Q270 Pro BTC+,1.10,NCT679x,temperature,3,M/B,,Motherboard,,same
 Q270 Pro BTC+,1.10,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Q270 Pro BTC+,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Q270 Pro BTC+,1.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Q270 Pro BTC+,1.10,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Q270 Pro BTC+,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Q270 Pro BTC+,1.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Q270 Pro BTC+,1.10,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Q270 Pro BTC+,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Q270 Pro BTC+,1.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Q370M vPro,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Q370M vPro,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Q370M vPro,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1253,10 +1266,10 @@ Q370M vPro,1.10,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 Q370M vPro,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Q370M vPro,1.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Q370M vPro,1.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Q370M vPro,1.10,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Q370M vPro,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Q370M vPro,1.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Q370M vPro,1.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Q370M vPro,1.10,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+Q370M vPro,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Q370M vPro,1.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Q370M vPro,1.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Extreme4,7.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Extreme4,7.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Extreme4,7.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1276,11 +1289,12 @@ Z170 Extreme4,7.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170 Extreme4,7.50,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 Extreme4,7.50,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Extreme4,7.50,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z170 Extreme4,7.50,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme4,7.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme4,7.50,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme4,7.50,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme4,7.50,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Extreme4,7.50,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z170 Extreme4,7.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Extreme4,7.50,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 Extreme4,7.50,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Extreme4,7.50,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Extreme4,7.50,NCT679x,control,,Chassis Fan 4,,,,"output 5, but the page shows no speed for this header"
 Z170 Extreme6,1.80,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Extreme6,1.80,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Extreme6,1.80,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1301,12 +1315,12 @@ Z170 Extreme6,1.80,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 Extreme6,1.80,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Extreme6,1.80,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Extreme6,1.80,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Extreme6,1.80,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6,1.80,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6,1.80,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6,1.80,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6,1.80,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6,1.80,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Extreme6,1.80,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 Extreme6,1.80,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Extreme6,1.80,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 Extreme6,1.80,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Extreme6,1.80,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Extreme6,1.80,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Extreme6+,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Extreme6+,7.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Extreme6+,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1327,12 +1341,12 @@ Z170 Extreme6+,7.40,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 Extreme6+,7.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Extreme6+,7.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Extreme6+,7.40,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Extreme6+,7.40,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6+,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6+,7.40,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6+,7.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6+,7.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme6+,7.40,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Extreme6+,7.40,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 Extreme6+,7.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Extreme6+,7.40,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 Extreme6+,7.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Extreme6+,7.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Extreme6+,7.40,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Extreme7+,7.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Extreme7+,7.60,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Extreme7+,7.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1353,12 +1367,12 @@ Z170 Extreme7+,7.60,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 Extreme7+,7.60,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Extreme7+,7.60,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Extreme7+,7.60,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Extreme7+,7.60,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme7+,7.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme7+,7.60,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme7+,7.60,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme7+,7.60,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Extreme7+,7.60,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Extreme7+,7.60,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 Extreme7+,7.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Extreme7+,7.60,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 Extreme7+,7.60,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Extreme7+,7.60,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Extreme7+,7.60,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Gaming K4,7.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Gaming K4,7.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Gaming K4,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1379,12 +1393,12 @@ Z170 Gaming K4,7.30,NCT679x,fan,2,CPU Fan 1,,CPU Fan #1,,same
 Z170 Gaming K4,7.30,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Gaming K4,7.30,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Gaming K4,7.30,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Gaming K4,7.30,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K4,7.30,NCT679x,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K4,7.30,NCT679x,control,2,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K4,7.30,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K4,7.30,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K4,7.30,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Gaming K4,7.30,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 Gaming K4,7.30,NCT679x,control,1,CPU Fan 2,,CPU Fan #2,,same
+Z170 Gaming K4,7.30,NCT679x,control,2,CPU Fan 1,,CPU Fan #1,,same
+Z170 Gaming K4,7.30,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Gaming K4,7.30,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Gaming K4,7.30,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Gaming K6,7.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Gaming K6,7.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Gaming K6,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1405,12 +1419,12 @@ Z170 Gaming K6,7.20,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 Gaming K6,7.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Gaming K6,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Gaming K6,7.20,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Gaming K6,7.20,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K6,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K6,7.20,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K6,7.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K6,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming K6,7.20,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Gaming K6,7.20,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 Gaming K6,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Gaming K6,7.20,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 Gaming K6,7.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Gaming K6,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Gaming K6,7.20,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1428,9 +1442,9 @@ Z170 Gaming-ITX/ac,7.30,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,fan,0,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170 Gaming-ITX/ac,7.30,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
-Z170 Gaming-ITX/ac,7.30,NCT679x,control,0,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming-ITX/ac,7.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Gaming-ITX/ac,7.30,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Gaming-ITX/ac,7.30,NCT679x,control,0,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Gaming-ITX/ac,7.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Gaming-ITX/ac,7.30,NCT679x,control,2,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 OC Formula,7.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 OC Formula,7.60,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 OC Formula,7.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1451,12 +1465,12 @@ Z170 OC Formula,7.60,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z170 OC Formula,7.60,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 OC Formula,7.60,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 OC Formula,7.60,NCT679x,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 OC Formula,7.60,NCT679x,control,0,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 OC Formula,7.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 OC Formula,7.60,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 OC Formula,7.60,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 OC Formula,7.60,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 OC Formula,7.60,NCT679x,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 OC Formula,7.60,NCT679x,control,0,Chassis Fan 4,,Chassis Fan #4,,same
+Z170 OC Formula,7.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 OC Formula,7.60,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z170 OC Formula,7.60,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 OC Formula,7.60,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 OC Formula,7.60,NCT679x,control,5,Chassis Fan 3,,Chassis Fan #3,,same
 Z170 Pro4,7.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Pro4,7.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Pro4,7.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1475,10 +1489,10 @@ Z170 Pro4,7.50,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Pro4,7.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170 Pro4,7.50,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Pro4,7.50,NCT679x,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Pro4,7.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4,7.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4,7.50,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4,7.50,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Pro4,7.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Pro4,7.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Pro4,7.50,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Pro4,7.50,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the script found no fan setting for this output
 Z170 Pro4/D3,7.30,NCT6776F,voltage,0,CPU Vcore,1,Vcore,1,same
 Z170 Pro4/D3,7.30,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 Z170 Pro4/D3,7.30,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1490,8 +1504,8 @@ Z170 Pro4/D3,7.30,NCT6776F,temperature,0,CPU,,CPU,,same
 Z170 Pro4/D3,7.30,NCT6776F,temperature,3,M/B,,Motherboard,,same
 Z170 Pro4/D3,7.30,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Pro4/D3,7.30,NCT6776F,fan,1,CPU Fan,,CPU Fan,,same
-Z170 Pro4/D3,7.30,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4/D3,7.30,NCT6776F,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Pro4/D3,7.30,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Pro4/D3,7.30,NCT6776F,control,1,CPU Fan,,CPU Fan,,same
 Z170 Pro4S,7.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170 Pro4S,7.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170 Pro4S,7.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1510,10 +1524,10 @@ Z170 Pro4S,7.50,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170 Pro4S,7.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170 Pro4S,7.50,NCT679x,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 Z170 Pro4S,7.50,NCT679x,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
-Z170 Pro4S,7.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4S,7.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4S,7.50,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170 Pro4S,7.50,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170 Pro4S,7.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170 Pro4S,7.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170 Pro4S,7.50,NCT679x,control,2,Chassis Fan 2,,Chassis Fan #2,,same
+Z170 Pro4S,7.50,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the script found no fan setting for this output
 Z170A-X1,1.40,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 Z170A-X1,1.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z170A-X1,1.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1526,9 +1540,9 @@ Z170A-X1,1.40,NCT679x,temperature,3,M/B,,Motherboard,,same
 Z170A-X1,1.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170A-X1,1.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170A-X1,1.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z170A-X1,1.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170A-X1,1.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170A-X1,1.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170A-X1,1.40,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170A-X1,1.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170A-X1,1.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170A-X1/3.1,7.20,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
 Z170A-X1/3.1,7.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z170A-X1/3.1,7.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1541,9 +1555,9 @@ Z170A-X1/3.1,7.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 Z170A-X1/3.1,7.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170A-X1/3.1,7.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170A-X1/3.1,7.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z170A-X1/3.1,7.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170A-X1/3.1,7.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170A-X1/3.1,7.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170A-X1/3.1,7.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170A-X1/3.1,7.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170A-X1/3.1,7.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170M Extreme4,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170M Extreme4,7.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170M Extreme4,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1561,9 +1575,9 @@ Z170M Extreme4,7.40,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z170M Extreme4,7.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170M Extreme4,7.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170M Extreme4,7.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z170M Extreme4,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170M Extreme4,7.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170M Extreme4,7.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170M Extreme4,7.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170M Extreme4,7.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170M Extreme4,7.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170M Pro4S,7.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170M Pro4S,7.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z170M Pro4S,7.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1581,9 +1595,9 @@ Z170M Pro4S,7.40,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z170M Pro4S,7.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z170M Pro4S,7.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z170M Pro4S,7.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z170M Pro4S,7.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170M Pro4S,7.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170M Pro4S,7.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170M Pro4S,7.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z170M Pro4S,7.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z170M Pro4S,7.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z170M-ITX/ac,7.00,NCT6776F,voltage,0,CPU Vcore,2,Vcore,2,same
 Z170M-ITX/ac,7.00,NCT6776F,voltage,2,,,AVCC,2,supply inside the chip
 Z170M-ITX/ac,7.00,NCT6776F,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1595,8 +1609,8 @@ Z170M-ITX/ac,7.00,NCT6776F,temperature,0,CPU,,CPU,,same
 Z170M-ITX/ac,7.00,NCT6776F,temperature,3,M/B,,Motherboard,,same
 Z170M-ITX/ac,7.00,NCT6776F,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z170M-ITX/ac,7.00,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
-Z170M-ITX/ac,7.00,NCT6776F,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z170M-ITX/ac,7.00,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z170M-ITX/ac,7.00,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z170M-ITX/ac,7.00,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Extreme4,2.70,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Extreme4,2.70,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Extreme4,2.70,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1617,11 +1631,11 @@ Z270 Extreme4,2.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Extreme4,2.70,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270 Extreme4,2.70,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Extreme4,2.70,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Extreme4,2.70,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Extreme4,2.70,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Extreme4,2.70,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Extreme4,2.70,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Extreme4,2.70,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Extreme4,2.70,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Extreme4,2.70,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Extreme4,2.70,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z270 Extreme4,2.70,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Extreme4,2.70,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Gaming K4,2.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Gaming K4,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Gaming K4,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1641,10 +1655,10 @@ Z270 Gaming K4,2.30,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z270 Gaming K4,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Gaming K4,2.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Gaming K4,2.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Gaming K4,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K4,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K4,2.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K4,2.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Gaming K4,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Gaming K4,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Gaming K4,2.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Gaming K4,2.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Gaming K6,2.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Gaming K6,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Gaming K6,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1665,11 +1679,11 @@ Z270 Gaming K6,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Gaming K6,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270 Gaming K6,2.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Gaming K6,2.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Gaming K6,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K6,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K6,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K6,2.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming K6,2.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Gaming K6,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Gaming K6,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Gaming K6,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z270 Gaming K6,2.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Gaming K6,2.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1688,9 +1702,9 @@ Z270 Gaming-ITX/ac,2.50,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Gaming-ITX/ac,2.50,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
-Z270 Gaming-ITX/ac,2.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming-ITX/ac,2.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Gaming-ITX/ac,2.50,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Gaming-ITX/ac,2.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Gaming-ITX/ac,2.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Gaming-ITX/ac,2.50,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270 Killer SLI,1.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Killer SLI,1.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Killer SLI,1.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1710,10 +1724,10 @@ Z270 Killer SLI,1.10,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z270 Killer SLI,1.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Killer SLI,1.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Killer SLI,1.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Killer SLI,1.10,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI,1.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI,1.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI,1.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Killer SLI,1.10,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Killer SLI,1.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Killer SLI,1.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Killer SLI,1.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Killer SLI/ac,2.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Killer SLI/ac,2.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Killer SLI/ac,2.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1733,10 +1747,10 @@ Z270 Killer SLI/ac,2.10,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z270 Killer SLI/ac,2.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Killer SLI/ac,2.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Killer SLI/ac,2.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Killer SLI/ac,2.10,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI/ac,2.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI/ac,2.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Killer SLI/ac,2.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Killer SLI/ac,2.10,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Killer SLI/ac,2.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Killer SLI/ac,2.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Killer SLI/ac,2.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Pro4,2.70,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Pro4,2.70,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Pro4,2.70,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1756,10 +1770,10 @@ Z270 Pro4,2.70,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z270 Pro4,2.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Pro4,2.70,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Pro4,2.70,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Pro4,2.70,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Pro4,2.70,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Pro4,2.70,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Pro4,2.70,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Pro4,2.70,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Pro4,2.70,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Pro4,2.70,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Pro4,2.70,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Professional Gaming i7,2.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Professional Gaming i7,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Professional Gaming i7,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1780,11 +1794,11 @@ Z270 Professional Gaming i7,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Professional Gaming i7,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270 Professional Gaming i7,2.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Professional Gaming i7,2.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Professional Gaming i7,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Professional Gaming i7,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Professional Gaming i7,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Professional Gaming i7,2.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Professional Gaming i7,2.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Professional Gaming i7,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Professional Gaming i7,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Professional Gaming i7,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z270 Professional Gaming i7,2.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Professional Gaming i7,2.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270 Taichi,2.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270 Taichi,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270 Taichi,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1805,11 +1819,11 @@ Z270 Taichi,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270 Taichi,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270 Taichi,2.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270 Taichi,2.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270 Taichi,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Taichi,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Taichi,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Taichi,2.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270 Taichi,2.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270 Taichi,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270 Taichi,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270 Taichi,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z270 Taichi,2.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270 Taichi,2.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270M Extreme4,2.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270M Extreme4,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z270M Extreme4,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1830,11 +1844,11 @@ Z270M Extreme4,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z270M Extreme4,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z270M Extreme4,2.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z270M Extreme4,2.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z270M Extreme4,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270M Extreme4,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270M Extreme4,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270M Extreme4,2.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270M Extreme4,2.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270M Extreme4,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z270M Extreme4,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z270M Extreme4,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z270M Extreme4,2.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z270M Extreme4,2.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z270M-ITX/ac,2.60,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z270M-ITX/ac,2.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z270M-ITX/ac,2.60,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -1846,8 +1860,8 @@ Z270M-ITX/ac,2.60,NCT679x,temperature,0,CPU,,CPU,,same
 Z270M-ITX/ac,2.60,NCT679x,temperature,3,M/B,,Motherboard,,same
 Z270M-ITX/ac,2.60,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z270M-ITX/ac,2.60,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
-Z270M-ITX/ac,2.60,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z270M-ITX/ac,2.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z270M-ITX/ac,2.60,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z270M-ITX/ac,2.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Extreme4,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Extreme4,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Extreme4,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1868,11 +1882,11 @@ Z370 Extreme4,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Extreme4,4.20,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z370 Extreme4,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Extreme4,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Extreme4,4.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Extreme4,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Extreme4,4.20,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Extreme4,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Extreme4,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Extreme4,4.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Extreme4,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Extreme4,4.20,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z370 Extreme4,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Extreme4,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Gaming K6,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Gaming K6,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Gaming K6,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1893,11 +1907,11 @@ Z370 Gaming K6,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Gaming K6,4.20,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z370 Gaming K6,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Gaming K6,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Gaming K6,4.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming K6,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming K6,4.20,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming K6,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming K6,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Gaming K6,4.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Gaming K6,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Gaming K6,4.20,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z370 Gaming K6,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Gaming K6,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1916,9 +1930,9 @@ Z370 Gaming-ITX/ac,4.30,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Gaming-ITX/ac,4.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
-Z370 Gaming-ITX/ac,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming-ITX/ac,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Gaming-ITX/ac,4.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Gaming-ITX/ac,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Gaming-ITX/ac,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Gaming-ITX/ac,4.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z370 Killer SLI,3.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Killer SLI,3.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Killer SLI,3.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1938,10 +1952,10 @@ Z370 Killer SLI,3.20,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z370 Killer SLI,3.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Killer SLI,3.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Killer SLI,3.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Killer SLI,3.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI,3.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI,3.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI,3.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Killer SLI,3.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Killer SLI,3.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Killer SLI,3.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Killer SLI,3.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Killer SLI/ac,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Killer SLI/ac,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Killer SLI/ac,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1961,10 +1975,10 @@ Z370 Killer SLI/ac,4.30,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z370 Killer SLI/ac,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Killer SLI/ac,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Killer SLI/ac,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Killer SLI/ac,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI/ac,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI/ac,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Killer SLI/ac,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Killer SLI/ac,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Killer SLI/ac,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Killer SLI/ac,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Killer SLI/ac,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Pro4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Pro4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Pro4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -1984,10 +1998,10 @@ Z370 Pro4,4.30,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z370 Pro4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Pro4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Pro4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Pro4,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Pro4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Pro4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Pro4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Pro4,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Pro4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Pro4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Pro4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Professional Gaming i7,1.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Professional Gaming i7,1.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Professional Gaming i7,1.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2008,11 +2022,11 @@ Z370 Professional Gaming i7,1.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Professional Gaming i7,1.20,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z370 Professional Gaming i7,1.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Professional Gaming i7,1.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Professional Gaming i7,1.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Professional Gaming i7,1.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Professional Gaming i7,1.20,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Professional Gaming i7,1.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Professional Gaming i7,1.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Professional Gaming i7,1.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Professional Gaming i7,1.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Professional Gaming i7,1.20,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z370 Professional Gaming i7,1.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Professional Gaming i7,1.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370 Taichi,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370 Taichi,4.20,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z370 Taichi,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2033,11 +2047,11 @@ Z370 Taichi,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370 Taichi,4.20,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z370 Taichi,4.20,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z370 Taichi,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370 Taichi,4.20,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Taichi,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Taichi,4.20,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Taichi,4.20,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370 Taichi,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370 Taichi,4.20,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z370 Taichi,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370 Taichi,4.20,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+Z370 Taichi,4.20,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z370 Taichi,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z370M-ITX/ac,4.20,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z370M-ITX/ac,4.20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z370M-ITX/ac,4.20,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -2050,9 +2064,9 @@ Z370M-ITX/ac,4.20,NCT679x,temperature,3,M/B,,Motherboard,,same
 Z370M-ITX/ac,4.20,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z370M-ITX/ac,4.20,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z370M-ITX/ac,4.20,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z370M-ITX/ac,4.20,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370M-ITX/ac,4.20,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z370M-ITX/ac,4.20,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z370M-ITX/ac,4.20,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z370M-ITX/ac,4.20,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z370M-ITX/ac,4.20,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Extreme4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Extreme4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Extreme4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2073,11 +2087,11 @@ Z390 Extreme4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Extreme4,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Extreme4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Extreme4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Extreme4,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Extreme4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Extreme4,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Extreme4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Extreme4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Extreme4,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Extreme4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Extreme4,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Extreme4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Extreme4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Phantom Gaming 4,4.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Phantom Gaming 4,4.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Phantom Gaming 4,4.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2097,10 +2111,10 @@ Z390 Phantom Gaming 4,4.40,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z390 Phantom Gaming 4,4.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Phantom Gaming 4,4.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Phantom Gaming 4,4.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Phantom Gaming 4,4.40,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4,4.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4,4.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4,4.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Phantom Gaming 4,4.40,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Phantom Gaming 4,4.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Phantom Gaming 4,4.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Phantom Gaming 4,4.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2121,11 +2135,11 @@ Z390 Phantom Gaming 4S,1.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Phantom Gaming 4S,1.40,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Phantom Gaming 4S,1.40,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4S,1.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4S,1.40,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4S,1.40,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 4S,1.40,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Phantom Gaming 4S,1.40,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Phantom Gaming 4S,1.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Phantom Gaming 4S,1.40,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Phantom Gaming 4S,1.40,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Phantom Gaming 4S,1.40,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Phantom Gaming 9,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Phantom Gaming 9,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Phantom Gaming 9,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2146,11 +2160,17 @@ Z390 Phantom Gaming 9,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Phantom Gaming 9,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Phantom Gaming 9,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Phantom Gaming 9,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Phantom Gaming 9,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 9,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 9,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 9,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming 9,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Phantom Gaming 9,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Phantom Gaming 9,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Phantom Gaming 9,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Phantom Gaming 9,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Phantom Gaming 9,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z390 Phantom Gaming 9,4.30,NCT5567D,fan,0,Chassis Fan 5,,Chassis Fan #5,,"same, but only the graphical page has it"
+Z390 Phantom Gaming 9,4.30,NCT5567D,fan,1,Chassis Fan 6,,Chassis Fan #6,,"same, but only the graphical page has it"
+Z390 Phantom Gaming 9,4.30,NCT5567D,fan,4,Chassis Fan 4,,Chassis Fan #4,,"same, but only the graphical page has it"
+Z390 Phantom Gaming 9,4.30,NCT5567D,control,0,Chassis Fan 5,,Chassis Fan #5,,same
+Z390 Phantom Gaming 9,4.30,NCT5567D,control,1,Chassis Fan 6,,Chassis Fan #6,,same
+Z390 Phantom Gaming 9,4.30,NCT5567D,control,4,Chassis Fan 4,,Chassis Fan #4,,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2171,11 +2191,11 @@ Z390 Phantom Gaming SLI,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Phantom Gaming SLI,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Phantom Gaming SLI,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming SLI,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming SLI,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming SLI,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming SLI,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Phantom Gaming SLI,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Phantom Gaming SLI,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Phantom Gaming SLI,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Phantom Gaming SLI,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Phantom Gaming SLI,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2192,9 +2212,9 @@ Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,temperature,2,M/B,,Motherboard,,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
-Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Phantom Gaming-ITX/ac,4.40,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
 Z390 Pro4,4.70,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Pro4,4.70,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Pro4,4.70,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2214,10 +2234,10 @@ Z390 Pro4,4.70,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
 Z390 Pro4,4.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Pro4,4.70,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Pro4,4.70,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Pro4,4.70,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Pro4,4.70,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Pro4,4.70,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Pro4,4.70,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Pro4,4.70,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Pro4,4.70,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Pro4,4.70,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Pro4,4.70,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390 Taichi,4.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Taichi,4.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Taichi,4.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2238,11 +2258,17 @@ Z390 Taichi,4.10,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Taichi,4.10,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Taichi,4.10,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Taichi,4.10,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Taichi,4.10,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi,4.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi,4.10,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi,4.10,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi,4.10,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Taichi,4.10,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Taichi,4.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Taichi,4.10,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Taichi,4.10,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Taichi,4.10,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z390 Taichi,4.10,NCT5567D,fan,0,Chassis Fan 5,,Chassis Fan #5,,"same, but only the graphical page has it"
+Z390 Taichi,4.10,NCT5567D,fan,1,Chassis Fan 6,,Chassis Fan #6,,"same, but only the graphical page has it"
+Z390 Taichi,4.10,NCT5567D,fan,4,Chassis Fan 4,,Chassis Fan #4,,"same, but only the graphical page has it"
+Z390 Taichi,4.10,NCT5567D,control,0,Chassis Fan 5,,Chassis Fan #5,,same
+Z390 Taichi,4.10,NCT5567D,control,1,Chassis Fan 6,,Chassis Fan #6,,same
+Z390 Taichi,4.10,NCT5567D,control,4,Chassis Fan 4,,Chassis Fan #4,,same
 Z390 Taichi Ultimate,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390 Taichi Ultimate,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390 Taichi Ultimate,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2263,11 +2289,17 @@ Z390 Taichi Ultimate,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390 Taichi Ultimate,4.30,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
 Z390 Taichi Ultimate,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390 Taichi Ultimate,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390 Taichi Ultimate,4.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi Ultimate,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi Ultimate,4.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi Ultimate,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390 Taichi Ultimate,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390 Taichi Ultimate,4.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z390 Taichi Ultimate,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390 Taichi Ultimate,4.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+Z390 Taichi Ultimate,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390 Taichi Ultimate,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z390 Taichi Ultimate,4.30,NCT5567D,fan,0,Chassis Fan 5,,Chassis Fan #5,,"same, but only the graphical page has it"
+Z390 Taichi Ultimate,4.30,NCT5567D,fan,1,Chassis Fan 6,,Chassis Fan #6,,"same, but only the graphical page has it"
+Z390 Taichi Ultimate,4.30,NCT5567D,fan,4,Chassis Fan 4,,Chassis Fan #4,,"same, but only the graphical page has it"
+Z390 Taichi Ultimate,4.30,NCT5567D,control,0,Chassis Fan 5,,Chassis Fan #5,,same
+Z390 Taichi Ultimate,4.30,NCT5567D,control,1,Chassis Fan 6,,Chassis Fan #6,,same
+Z390 Taichi Ultimate,4.30,NCT5567D,control,4,Chassis Fan 4,,Chassis Fan #4,,same
 Z390M Pro4,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390M Pro4,4.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 Z390M Pro4,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -2287,10 +2319,10 @@ Z390M Pro4,4.30,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
 Z390M Pro4,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390M Pro4,4.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 Z390M Pro4,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390M Pro4,4.30,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390M Pro4,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390M Pro4,4.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390M Pro4,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390M Pro4,4.30,NCT679x,control,0,CPU Fan 2,,CPU Fan #2,,same
+Z390M Pro4,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390M Pro4,4.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z390M Pro4,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 Z390M-ITX/ac,4.30,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 Z390M-ITX/ac,4.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
 Z390M-ITX/ac,4.30,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
@@ -2303,6 +2335,6 @@ Z390M-ITX/ac,4.30,NCT679x,temperature,3,M/B,,Motherboard,,same
 Z390M-ITX/ac,4.30,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
 Z390M-ITX/ac,4.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 Z390M-ITX/ac,4.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-Z390M-ITX/ac,4.30,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390M-ITX/ac,4.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-Z390M-ITX/ac,4.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z390M-ITX/ac,4.30,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z390M-ITX/ac,4.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+Z390M-ITX/ac,4.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same

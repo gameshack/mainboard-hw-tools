@@ -7,6 +7,7 @@ The module AMITSE has a table with 8 bytes per fan: number (4), text (2), 0 (2).
 - or the code that takes the number from the table chooses the register itself (many boards with an Intel 300 series chipset, AM4 or AM5).
 This file tries them near the code that uses the table, and follows it (x86.py) with each fan. The right one reads a fan register, and another one for
 nearly every fan."""
+import contextlib
 import re
 import struct
 
@@ -17,17 +18,36 @@ SPEEDS = (*range(0x4C0, 0x4D0), *range(0x656, 0x660), *range(x86.SECOND_CHIP | 0
 
 
 class Reader(x86.Machine):
+    """found is the first fan register that the code asked for: (port of the chip, register)."""
+    def reset(self):
+        super().reset()
+        self.found = None
+
+    def read_port(self, port):
+        before = len(self.reads)
+        value = super().read_port(port)
+        if self.found is None and len(self.reads) > before and self.reads[-1] in SPEEDS:
+            self.found = port - 1, self.reads[-1]
+        return value
+
     def speed(self, address, number):
-        """The fan register that the function reads for this number, or None. Some functions have the number as the second or third argument."""
+        """What the function reads for this number, or None. Some functions have the number as the second or third argument."""
         self.reset()
         for register in ("rcx", "rdx", "r8"):
             self.set_register(register, number)
         self.run(address, 900)
-        return next((r for r in self.reads if r in SPEEDS), None)
+        return self.found
 
-    def drawn(self, address, table, rows, number):
-        """The same for code that takes the number from the table: every row gets this number, and the first fan register that is read counts."""
+    def drawn(self, address, table, rows, number, start=None):
+        """The same for code that takes the number from the table: every row gets this number. With start, the function's instructions before this code run
+        first, without jumps and calls: some of them set registers that the code needs."""
         self.reset()
+        while start and start < address:
+            i = self.instruction(start)
+            start += i.size
+            if i.mnemonic[0] != "j" and i.mnemonic not in ("call", "ret"):
+                with contextlib.suppress(x86.Stop):
+                    self.step(i)
         for row in range(rows):
             self.store(table + 8 * row, number, 4)
         back = []
@@ -48,8 +68,8 @@ class Reader(x86.Machine):
                 address = back.pop()
             else:
                 address = self.step(i)
-            if speed := next((r for r in self.reads if r in SPEEDS), None):
-                return speed
+            if self.found:
+                return self.found
         return None
 
 
@@ -90,10 +110,10 @@ def uses(body, table, reader):
 
 
 def fans(mods):
-    """[(name, register)]"""
+    """[(name, number of the chip, register)]. Chip 1 is a second NCT55xx or NCT679x, which has another port than the first."""
     best = []
     for body in graphical_modules(mods):
-        names = {n: t.rstrip(": ") for n, t in texts(body).items() if re.search("fan|pump", t, re.I) and len(t) < 24}
+        names = {n: t.rstrip(": ") for n, t in texts(body).items() if re.search("fan|pump|cpu_opt", t, re.I) and len(t) < 24}
         reader = Reader(body, lambda register: 1)
         for table, rows in tables(body, names):
             tried = set()
@@ -103,6 +123,9 @@ def fans(mods):
                 start = body.rfind(b"\xcc", max(0, at - 120), at) + 1       # the function around this code: 0xCC fills the space between functions
                 if start:
                     ways.append(lambda place, number: reader.speed(first - at + start, place))
+                begin = body.rfind(b"\xcc", max(0, at - 1500), at) + 1
+                if begin:
+                    ways.append(lambda place, number: reader.drawn(first, table, len(rows), number, first - at + begin))
                 for m in re.finditer(rb"\xe8(?=(....))", body[max(0, at - 300):at + 1800], re.S):
                     target = first + m.end() + 4 - min(at, 300) + struct.unpack("<i", m[1])[0]
                     if target not in tried:
@@ -116,4 +139,6 @@ def fans(mods):
                     found = [x for x in found if x[1] is not None]
                     if len(found) > len(best) and len({register for _, register in found}) >= max(2, len(found) - 1, min(len(found), len(rows) - 1)):
                         best = found
-    return best
+    ports = {port for _, (port, register) in best if 0x200 < port and register < x86.SECOND_CHIP}         # a small number: the code got its port elsewhere
+    first = 0x295 if 0x295 in ports else min(ports, default=0)
+    return [(name, int(register < x86.SECOND_CHIP and port in ports - {first}), register) for name, (port, register) in best]

@@ -16683,6 +16683,14 @@ ASRock,Z390 Phantom Gaming 4S,1.40,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z390 Phantom Gaming 4S,1.40,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
 ASRock,Z390 Phantom Gaming 4S,1.40,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
 ASRock,Z390 Phantom Gaming 4S,1.40,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z390 Phantom Gaming 9,4.30,NCT5567D,fan,0,,CHA_FAN5,only on the graphical page
+ASRock,Z390 Phantom Gaming 9,4.30,NCT5567D,fan,1,,CHA_FAN6,only on the graphical page
+ASRock,Z390 Phantom Gaming 9,4.30,NCT5567D,fan,4,,CHA_FAN4,only on the graphical page
 ASRock,Z390 Phantom Gaming SLI,4.30,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
 ASRock,Z390 Phantom Gaming SLI,4.30,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z390 Phantom Gaming SLI,4.30,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
@@ -16695,6 +16703,22 @@ ASRock,Z390 Pro4,4.70,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
 ASRock,Z390 Pro4,4.70,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z390 Pro4,4.70,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
 ASRock,Z390 Pro4,4.70,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z390 Taichi,4.10,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
+ASRock,Z390 Taichi,4.10,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
+ASRock,Z390 Taichi,4.10,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
+ASRock,Z390 Taichi,4.10,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
+ASRock,Z390 Taichi,4.10,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z390 Taichi,4.10,NCT5567D,fan,0,,CHA_FAN5,only on the graphical page
+ASRock,Z390 Taichi,4.10,NCT5567D,fan,1,,CHA_FAN6,only on the graphical page
+ASRock,Z390 Taichi,4.10,NCT5567D,fan,4,,CHA_FAN4,only on the graphical page
+ASRock,Z390 Taichi Ultimate,4.30,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
+ASRock,Z390 Taichi Ultimate,4.30,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
+ASRock,Z390 Taichi Ultimate,4.30,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
+ASRock,Z390 Taichi Ultimate,4.30,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
+ASRock,Z390 Taichi Ultimate,4.30,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z390 Taichi Ultimate,4.30,NCT5567D,fan,0,,CHA_FAN5,only on the graphical page
+ASRock,Z390 Taichi Ultimate,4.30,NCT5567D,fan,1,,CHA_FAN6,only on the graphical page
+ASRock,Z390 Taichi Ultimate,4.30,NCT5567D,fan,4,,CHA_FAN4,only on the graphical page
 ASRock,Z390M Pro4,4.30,NCT679x,fan,0,CPU Fan 2,CHA_FAN3,DIFFERENT
 ASRock,Z390M Pro4,4.30,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z390M Pro4,4.30,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
@@ -16863,6 +16887,16 @@ ASRock,Z490 Steel Legend,1.90,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
 ASRock,Z490 Steel Legend,1.90,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
 ASRock,Z490 Steel Legend,1.90,NCT679x,fan,5,Chassis Fan 5,CHA_FAN5,same
 ASRock,Z490 Steel Legend,1.90,NCT679x,fan,6,Chassis Fan 4,CHA_FAN4,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,3,Chassis Fan 1,CHA_FAN1,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,4,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,5,MOS Fan 2,MOS_FAN2,same
+ASRock,Z490 Taichi,1.70,NCT679x,fan,6,MOS Fan 1,MOS_FAN1,same
+ASRock,Z490 Taichi,1.70,second NCT55xx,fan,0,,CHA_FAN5,only on the graphical page
+ASRock,Z490 Taichi,1.70,second NCT55xx,fan,1,,CHA_FAN6,only on the graphical page
+ASRock,Z490 Taichi,1.70,second NCT55xx,fan,6,,CHA_FAN4,only on the graphical page
 ASRock,Z490M Pro4,1.60,NCT679x,fan,0,Chassis Fan 3,CHA_FAN3,same
 ASRock,Z490M Pro4,1.60,NCT679x,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z490M Pro4,1.60,NCT679x,fan,2,CPU Fan 2,CPU_FAN2,same
@@ -17565,6 +17599,10 @@ ASRock,Z370M Pro4,4.20,NCT6683D,fan,0,Chassis Fan 1,CHA_FAN1,same
 ASRock,Z370M Pro4,4.20,NCT6683D,fan,1,CPU Fan 1,CPU_FAN1,same
 ASRock,Z370M Pro4,4.20,NCT6683D,fan,2,CPU Fan 2,CPU_FAN2,same
 ASRock,Z370M Pro4,4.20,NCT6683D,fan,3,Chassis Fan 2,CHA_FAN2,same
+ASRock,Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,0,CPU Fan 1,CPU_FAN1,same
+ASRock,Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,1,Chassis Fan 1,CHA_FAN1,same
+ASRock,Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,2,CPU Optional Fan,CPU_OPT,same
+ASRock,Z490 Phantom Gaming-ITX/TB3,1.50,NCT6683D,fan,3,VR Fan 1,VR_FAN1,same
 ASRock,Z690 Taichi,18.01,NCT6686D,fan,0,CPU Fan 1,CPU_FAN1,same
 ASRock,Z690 Taichi,18.01,NCT6686D,fan,1,Chassis Fan 1,CHA_FAN1,same
 ASRock,Z690 Taichi,18.01,NCT6686D,fan,2,CPU Fan 2,CPU_FAN2,same

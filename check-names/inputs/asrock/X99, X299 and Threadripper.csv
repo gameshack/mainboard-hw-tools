@@ -12,7 +12,9 @@ X99 Extreme3,3.30,NCT6776F,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X99 Extreme3,3.30,NCT6776F,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme3,3.30,NCT6776F,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme3,3.30,NCT6776F,fan,4,Power Fan,,Power Fan,,same
-X99 Extreme3,3.30,NCT6776F,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme3,3.30,NCT6776F,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme3,3.30,NCT6776F,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme3,3.30,NCT6776F,control,2,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme4,3.80,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Extreme4,3.80,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Extreme4,3.80,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -30,12 +32,13 @@ X99 Extreme4,3.80,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme4,3.80,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme4,3.80,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 Extreme4,3.80,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 Extreme4,3.80,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4,3.80,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4,3.80,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4,3.80,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4,3.80,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4,3.80,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme4,3.80,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme4,3.80,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme4,3.80,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 Extreme4,3.80,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 Extreme4,3.80,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 Extreme4,3.80,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Extreme4,3.80,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme4/3.1,3.60,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Extreme4/3.1,3.60,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Extreme4/3.1,3.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -53,12 +56,13 @@ X99 Extreme4/3.1,3.60,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme4/3.1,3.60,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme4/3.1,3.60,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 Extreme4/3.1,3.60,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 Extreme4/3.1,3.60,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4/3.1,3.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4/3.1,3.60,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4/3.1,3.60,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4/3.1,3.60,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme4/3.1,3.60,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme4/3.1,3.60,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme4/3.1,3.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme4/3.1,3.60,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 Extreme4/3.1,3.60,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 Extreme4/3.1,3.60,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 Extreme4/3.1,3.60,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Extreme4/3.1,3.60,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme6,3.50,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Extreme6,3.50,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Extreme6,3.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -76,12 +80,13 @@ X99 Extreme6,3.50,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme6,3.50,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme6,3.50,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 Extreme6,3.50,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 Extreme6,3.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6,3.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6,3.50,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6,3.50,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6,3.50,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6,3.50,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme6,3.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme6,3.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme6,3.50,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 Extreme6,3.50,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 Extreme6,3.50,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 Extreme6,3.50,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Extreme6,3.50,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme6/ac,3.10,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Extreme6/ac,3.10,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Extreme6/ac,3.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -99,12 +104,13 @@ X99 Extreme6/ac,3.10,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme6/ac,3.10,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Extreme6/ac,3.10,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 Extreme6/ac,3.10,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 Extreme6/ac,3.10,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6/ac,3.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6/ac,3.10,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6/ac,3.10,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6/ac,3.10,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme6/ac,3.10,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme6/ac,3.10,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme6/ac,3.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme6/ac,3.10,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 Extreme6/ac,3.10,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 Extreme6/ac,3.10,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 Extreme6/ac,3.10,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Extreme6/ac,3.10,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Extreme11,3.40,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Extreme11,3.40,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Extreme11,3.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -124,12 +130,12 @@ X99 Extreme11,3.40,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 Extreme11,3.40,NCT679x,fan,5,SB Fan,,Chipset Fan,,same
 X99 Extreme11,3.40,NCT679x,fan,,CPU Fan 2,,,,LibreHardwareMonitor doesn't read a fan at register 4F1
 X99 Extreme11,3.40,NCT679x,fan,,CPU Fan 1,,,,LibreHardwareMonitor doesn't read a fan at register 4F1
-X99 Extreme11,3.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme11,3.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme11,3.40,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme11,3.40,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme11,3.40,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Extreme11,3.40,NCT679x,control,5,,,Chipset Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Extreme11,3.40,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 Extreme11,3.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Extreme11,3.40,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 Extreme11,3.40,NCT679x,control,2,SB Fan,,Chipset Fan,,same
+X99 Extreme11,3.40,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Extreme11,3.40,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 OC Formula,3.10,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 OC Formula,3.10,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 OC Formula,3.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -148,12 +154,13 @@ X99 OC Formula,3.10,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 OC Formula,3.10,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 OC Formula,3.10,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 OC Formula,3.10,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 OC Formula,3.10,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 OC Formula,3.10,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 OC Formula,3.10,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 OC Formula,3.10,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 OC Formula,3.10,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 OC Formula,3.10,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 OC Formula,3.10,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 OC Formula,3.10,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 OC Formula,3.10,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 OC Formula,3.10,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 OC Formula,3.10,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 OC Formula,3.10,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 OC Formula,3.10,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99 Professional Gaming i7,1.70,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Professional Gaming i7,1.70,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Professional Gaming i7,1.70,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -170,11 +177,10 @@ X99 Professional Gaming i7,1.70,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X99 Professional Gaming i7,1.70,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
 X99 Professional Gaming i7,1.70,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Professional Gaming i7,1.70,NCT679x,fan,4,CPU_OPT/W_PUMP,,CPU Optional Fan/Water Pump,,same
-X99 Professional Gaming i7,1.70,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Professional Gaming i7,1.70,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Professional Gaming i7,1.70,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Professional Gaming i7,1.70,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Professional Gaming i7,1.70,NCT679x,control,4,,,CPU Optional Fan/Water Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Professional Gaming i7,1.70,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X99 Professional Gaming i7,1.70,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Professional Gaming i7,1.70,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Professional Gaming i7,1.70,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X99 Taichi,1.80,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 Taichi,1.80,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 Taichi,1.80,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -191,11 +197,10 @@ X99 Taichi,1.80,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X99 Taichi,1.80,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
 X99 Taichi,1.80,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 Taichi,1.80,NCT679x,fan,4,CPU_OPT/W_PUMP,,CPU Optional Fan/Water Pump,,same
-X99 Taichi,1.80,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Taichi,1.80,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Taichi,1.80,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Taichi,1.80,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 Taichi,1.80,NCT679x,control,4,,,CPU Optional Fan/Water Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 Taichi,1.80,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X99 Taichi,1.80,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 Taichi,1.80,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 Taichi,1.80,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X99 WS,3.50,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99 WS,3.50,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99 WS,3.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -213,12 +218,13 @@ X99 WS,3.50,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99 WS,3.50,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99 WS,3.50,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99 WS,3.50,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99 WS,3.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 WS,3.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 WS,3.50,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 WS,3.50,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 WS,3.50,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99 WS,3.50,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99 WS,3.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99 WS,3.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99 WS,3.50,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99 WS,3.50,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99 WS,3.50,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99 WS,3.50,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99 WS,3.50,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X99E-ITX/ac,3.80,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99E-ITX/ac,3.80,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99E-ITX/ac,3.80,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -233,9 +239,9 @@ X99E-ITX/ac,3.80,NCT679x,temperature,2,M/B,,Motherboard,,same
 X99E-ITX/ac,3.80,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X99E-ITX/ac,3.80,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X99E-ITX/ac,3.80,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-X99E-ITX/ac,3.80,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99E-ITX/ac,3.80,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99E-ITX/ac,3.80,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99E-ITX/ac,3.80,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99E-ITX/ac,3.80,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X99E-ITX/ac,3.80,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 X99M Extreme4,3.50,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99M Extreme4,3.50,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99M Extreme4,3.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -252,11 +258,12 @@ X99M Extreme4,3.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X99M Extreme4,3.50,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99M Extreme4,3.50,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99M Extreme4,3.50,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99M Extreme4,3.50,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99M Extreme4,3.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99M Extreme4,3.50,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99M Extreme4,3.50,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99M Extreme4,3.50,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99M Extreme4,3.50,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99M Extreme4,3.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99M Extreme4,3.50,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99M Extreme4,3.50,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99M Extreme4,3.50,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99M Extreme4,3.50,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99X Killer,3.40,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X99X Killer,3.40,NCT679x,voltage,1,+ 12.00V,6.6,+12V,6.6,same
 X99X Killer,3.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -274,12 +281,13 @@ X99X Killer,3.40,NCT679x,fan,2,Chassis Fan 3,,Chassis Fan #3,,same
 X99X Killer,3.40,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X99X Killer,3.40,NCT679x,fan,4,Power Fan,,Power Fan,,same
 X99X Killer,3.40,NCT679x,fan,5,CPU Fan 2,,CPU Fan #2,,same
-X99X Killer,3.40,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99X Killer,3.40,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99X Killer,3.40,NCT679x,control,2,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99X Killer,3.40,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99X Killer,3.40,NCT679x,control,4,,,Power Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X99X Killer,3.40,NCT679x,control,5,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X99X Killer,3.40,NCT679x,control,0,Chassis Fan 1,,Chassis Fan #1,,same
+X99X Killer,3.40,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X99X Killer,3.40,NCT679x,control,1,CPU Fan 2,,CPU Fan #1,,two names for one input
+X99X Killer,3.40,NCT679x,control,2,CPU Fan 1,,CPU Fan #2,,two names for one input
+X99X Killer,3.40,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X99X Killer,3.40,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X99X Killer,3.40,NCT679x,control,4,Chassis Fan 3,,Chassis Fan #3,,same
 X299 Extreme4,1.90,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Extreme4,1.90,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Extreme4,1.90,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -301,11 +309,11 @@ X299 Extreme4,1.90,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299 Extreme4,1.90,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299 Extreme4,1.90,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Extreme4,1.90,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299 Extreme4,1.90,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Extreme4,1.90,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Extreme4,1.90,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Extreme4,1.90,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Extreme4,1.90,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Extreme4,1.90,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Extreme4,1.90,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Extreme4,1.90,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299 Extreme4,1.90,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Extreme4,1.90,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Gaming K6,2.00,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Gaming K6,2.00,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Gaming K6,2.00,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -327,11 +335,11 @@ X299 Gaming K6,2.00,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299 Gaming K6,2.00,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299 Gaming K6,2.00,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Gaming K6,2.00,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299 Gaming K6,2.00,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Gaming K6,2.00,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Gaming K6,2.00,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Gaming K6,2.00,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Gaming K6,2.00,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Gaming K6,2.00,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Gaming K6,2.00,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Gaming K6,2.00,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299 Gaming K6,2.00,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Gaming K6,2.00,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Professional Gaming i9,2.30,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Professional Gaming i9,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Professional Gaming i9,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -353,11 +361,11 @@ X299 Professional Gaming i9,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299 Professional Gaming i9,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299 Professional Gaming i9,2.30,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Professional Gaming i9,2.30,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299 Professional Gaming i9,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Professional Gaming i9,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Professional Gaming i9,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Professional Gaming i9,2.30,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Professional Gaming i9,2.30,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Professional Gaming i9,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Professional Gaming i9,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Professional Gaming i9,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299 Professional Gaming i9,2.30,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Professional Gaming i9,2.30,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Steel Legend,1.30,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Steel Legend,1.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Steel Legend,1.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -380,13 +388,13 @@ X299 Steel Legend,1.30,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Steel Legend,1.30,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Steel Legend,1.30,NCT679x,fan,5,Chassis Fan 5,,Chassis Fan #5,,same
 X299 Steel Legend,1.30,NCT679x,fan,6,Chassis Fan 4,,Chassis Fan #4,,same
-X299 Steel Legend,1.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,5,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Steel Legend,1.30,NCT679x,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Steel Legend,1.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Steel Legend,1.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Steel Legend,1.30,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X299 Steel Legend,1.30,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X299 Steel Legend,1.30,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Steel Legend,1.30,NCT679x,control,5,Chassis Fan 5,,Chassis Fan #5,,same
+X299 Steel Legend,1.30,NCT679x,control,6,Chassis Fan 4,,Chassis Fan #4,,same
 X299 Taichi,2.30,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Taichi,2.30,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Taichi,2.30,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -408,11 +416,11 @@ X299 Taichi,2.30,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299 Taichi,2.30,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299 Taichi,2.30,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Taichi,2.30,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299 Taichi,2.30,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi,2.30,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi,2.30,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi,2.30,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi,2.30,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Taichi,2.30,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Taichi,2.30,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Taichi,2.30,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299 Taichi,2.30,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Taichi,2.30,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Taichi CLX,1.60,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Taichi CLX,1.60,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Taichi CLX,1.60,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -435,13 +443,13 @@ X299 Taichi CLX,1.60,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X299 Taichi CLX,1.60,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Taichi CLX,1.60,NCT679x,fan,5,Chassis Fan 5,,Chassis Fan #5,,same
 X299 Taichi CLX,1.60,NCT679x,fan,6,Chassis Fan 4,,Chassis Fan #4,,same
-X299 Taichi CLX,1.60,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,5,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi CLX,1.60,NCT679x,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Taichi CLX,1.60,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Taichi CLX,1.60,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Taichi CLX,1.60,NCT679x,control,2,CPU Fan 2,,CPU Fan #2,,same
+X299 Taichi CLX,1.60,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X299 Taichi CLX,1.60,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Taichi CLX,1.60,NCT679x,control,5,Chassis Fan 5,,Chassis Fan #5,,same
+X299 Taichi CLX,1.60,NCT679x,control,6,Chassis Fan 4,,Chassis Fan #4,,same
 X299 Taichi XE,1.90,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299 Taichi XE,1.90,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299 Taichi XE,1.90,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -463,11 +471,11 @@ X299 Taichi XE,1.90,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299 Taichi XE,1.90,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299 Taichi XE,1.90,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299 Taichi XE,1.90,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299 Taichi XE,1.90,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi XE,1.90,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi XE,1.90,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi XE,1.90,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299 Taichi XE,1.90,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299 Taichi XE,1.90,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299 Taichi XE,1.90,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299 Taichi XE,1.90,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299 Taichi XE,1.90,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299 Taichi XE,1.90,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X299M Extreme4,1.50,NCT679x,voltage,0,CPU Input,2,CPU Input,2,same
 X299M Extreme4,1.50,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
 X299M Extreme4,1.50,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -489,11 +497,11 @@ X299M Extreme4,1.50,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X299M Extreme4,1.50,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X299M Extreme4,1.50,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
 X299M Extreme4,1.50,NCT679x,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
-X299M Extreme4,1.50,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299M Extreme4,1.50,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299M Extreme4,1.50,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299M Extreme4,1.50,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X299M Extreme4,1.50,NCT679x,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X299M Extreme4,1.50,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X299M Extreme4,1.50,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X299M Extreme4,1.50,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X299M Extreme4,1.50,NCT679x,control,3,Chassis Fan 2,,Chassis Fan #2,,same
+X299M Extreme4,1.50,NCT679x,control,4,Chassis Fan 1,,Chassis Fan #1,,same
 X399 Professional Gaming,4.03,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 X399 Professional Gaming,4.03,NCT679x,voltage,1,Chipset 1.05V,1,Chipset 1.05V,1,same
 X399 Professional Gaming,4.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -515,11 +523,11 @@ X399 Professional Gaming,4.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X399 Professional Gaming,4.03,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X399 Professional Gaming,4.03,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X399 Professional Gaming,4.03,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-X399 Professional Gaming,4.03,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Professional Gaming,4.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Professional Gaming,4.03,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Professional Gaming,4.03,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Professional Gaming,4.03,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X399 Professional Gaming,4.03,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X399 Professional Gaming,4.03,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X399 Professional Gaming,4.03,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X399 Professional Gaming,4.03,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X399 Professional Gaming,4.03,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 X399 Taichi,4.03,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 X399 Taichi,4.03,NCT679x,voltage,1,Chipset 1.05V,1,Chipset 1.05V,1,same
 X399 Taichi,4.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -541,11 +549,11 @@ X399 Taichi,4.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X399 Taichi,4.03,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X399 Taichi,4.03,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X399 Taichi,4.03,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-X399 Taichi,4.03,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Taichi,4.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Taichi,4.03,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Taichi,4.03,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399 Taichi,4.03,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X399 Taichi,4.03,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X399 Taichi,4.03,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X399 Taichi,4.03,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X399 Taichi,4.03,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X399 Taichi,4.03,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
 X399M Taichi,3.81,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
 X399M Taichi,3.81,NCT679x,voltage,1,Chipset 1.05V,1,Chipset 1.05V,1,same
 X399M Taichi,3.81,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
@@ -567,8 +575,8 @@ X399M Taichi,3.81,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
 X399M Taichi,3.81,NCT679x,fan,2,CPU Optional Fan,,CPU Optional Fan,,same
 X399M Taichi,3.81,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
 X399M Taichi,3.81,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
-X399M Taichi,3.81,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399M Taichi,3.81,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399M Taichi,3.81,NCT679x,control,2,,,CPU Optional Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399M Taichi,3.81,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
-X399M Taichi,3.81,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X399M Taichi,3.81,NCT679x,control,0,Chassis Fan 3,,Chassis Fan #3,,same
+X399M Taichi,3.81,NCT679x,control,1,CPU Fan 1,,CPU Fan #1,,same
+X399M Taichi,3.81,NCT679x,control,2,CPU Optional Fan,,CPU Optional Fan,,same
+X399M Taichi,3.81,NCT679x,control,3,Chassis Fan 1,,Chassis Fan #1,,same
+X399M Taichi,3.81,NCT679x,control,4,Chassis Fan 2,,Chassis Fan #2,,same
